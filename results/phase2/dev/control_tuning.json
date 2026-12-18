@@ -1,0 +1,123 @@
+{
+ "rule": "Development-only control-level tuning of the UQ twin (dev scenarios x dev seeds 100-109).\nPre-specified rule (fixed before looking at results): among grid points whose mean dev delivery >= policy D's mean dev\ndelivery - 0.01, choose the one with minimum mean energy per delivered message; if none qualifies, the highest delivery.\nalpha=0.1, trust quantile 0.1, K=3 are not tuned.",
+ "baseline_D_dev_delivery": 0.8583333333333333,
+ "grid": [
+  {
+   "params": {
+    "min_obs": 3,
+    "window_s": 1.0,
+    "fallback_width": 0.02
+   },
+   "delivery": 0.8125,
+   "energy": 2.5840523983068753
+  },
+  {
+   "params": {
+    "min_obs": 3,
+    "window_s": 1.0,
+    "fallback_width": 0.05
+   },
+   "delivery": 0.8166666666666667,
+   "energy": 2.838992693121689
+  },
+  {
+   "params": {
+    "min_obs": 3,
+    "window_s": 1.0,
+    "fallback_width": 0.1
+   },
+   "delivery": 0.8083333333333333,
+   "energy": 3.3131468237036965
+  },
+  {
+   "params": {
+    "min_obs": 3,
+    "window_s": 2.0,
+    "fallback_width": 0.02
+   },
+   "delivery": 0.8333333333333334,
+   "energy": 2.6615612781818148
+  },
+  {
+   "params": {
+    "min_obs": 3,
+    "window_s": 2.0,
+    "fallback_width": 0.05
+   },
+   "delivery": 0.8604166666666667,
+   "energy": 2.4829453587782546
+  },
+  {
+   "params": {
+    "min_obs": 3,
+    "window_s": 2.0,
+    "fallback_width": 0.1
+   },
+   "delivery": 0.8270833333333333,
+   "energy": 3.1378579202486345
+  },
+  {
+   "params": {
+    "min_obs": 8,
+    "window_s": 1.0,
+    "fallback_width": 0.02
+   },
+   "delivery": 0.8354166666666667,
+   "energy": 2.5761294433766193
+  },
+  {
+   "params": {
+    "min_obs": 8,
+    "window_s": 1.0,
+    "fallback_width": 0.05
+   },
+   "delivery": 0.83125,
+   "energy": 2.6271518507455474
+  },
+  {
+   "params": {
+    "min_obs": 8,
+    "window_s": 1.0,
+    "fallback_width": 0.1
+   },
+   "delivery": 0.8291666666666667,
+   "energy": 2.9850771983357323
+  },
+  {
+   "params": {
+    "min_obs": 8,
+    "window_s": 2.0,
+    "fallback_width": 0.02
+   },
+   "delivery": 0.84375,
+   "energy": 2.9998227446849386
+  },
+  {
+   "params": {
+    "min_obs": 8,
+    "window_s": 2.0,
+    "fallback_width": 0.05
+   },
+   "delivery": 0.8333333333333334,
+   "energy": 2.992285481212117
+  },
+  {
+   "params": {
+    "min_obs": 8,
+    "window_s": 2.0,
+    "fallback_width": 0.1
+   },
+   "delivery": 0.8479166666666667,
+   "energy": 2.9678500279594404
+  }
+ ],
+ "selected": {
+  "params": {
+   "min_obs": 3,
+   "window_s": 2.0,
+   "fallback_width": 0.05
+  },
+  "delivery": 0.8604166666666667,
+  "energy": 2.4829453587782546
+ }
+}

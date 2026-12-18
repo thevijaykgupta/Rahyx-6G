@@ -1,0 +1,20 @@
+{
+  "api|none": 0.96,
+  "api|jpeg90": 0.0,
+  "api|resize50": 0.0,
+  "api|median3": 0.0,
+  "api|psnr_db": 32.589966048132794,
+  "api|embed_ms": 1.7118020000634715,
+  "api|crypto_ms": 32.343629998504184,
+  "api|png_bytes": 8905.04,
+  "robust|none": 0.98,
+  "robust|jpeg90": 0.0,
+  "robust|resize50": 1.0,
+  "robust|median3": 0.0,
+  "robust|psnr_db": 22.187179935023533,
+  "robust|embed_ms": 1.8484319985145703,
+  "robust|crypto_ms": 32.001462000771426,
+  "robust|png_bytes": 10146.54,
+  "n_covers": 50,
+  "covers": "BOSSBase 9201..9250 (test split)"
+}

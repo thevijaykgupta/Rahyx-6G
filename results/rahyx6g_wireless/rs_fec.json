@@ -1,0 +1,46 @@
+{
+  "code": "RS(239,223) blocks, nsym=16 (t=8 bytes/block)",
+  "packet_bytes": 1024,
+  "coded_bytes": 1104,
+  "overhead_pct": 7.8125,
+  "encode_ms": 2.509744997951202,
+  "n_packets_per_point": 400,
+  "results": [
+    {
+      "ber": 1e-06,
+      "packet_success_uncoded": 0.9875,
+      "packet_success_rs": 1.0,
+      "decode_ms": 1.884942748292815
+    },
+    {
+      "ber": 1e-05,
+      "packet_success_uncoded": 0.9325,
+      "packet_success_rs": 1.0,
+      "decode_ms": 1.9780879982863553
+    },
+    {
+      "ber": 0.0001,
+      "packet_success_uncoded": 0.425,
+      "packet_success_rs": 1.0,
+      "decode_ms": 2.3424384991812985
+    },
+    {
+      "ber": 0.0003,
+      "packet_success_uncoded": 0.0825,
+      "packet_success_rs": 1.0,
+      "decode_ms": 2.9978127490903717
+    },
+    {
+      "ber": 0.001,
+      "packet_success_uncoded": 0.0,
+      "packet_success_rs": 1.0,
+      "decode_ms": 5.909090501663741
+    },
+    {
+      "ber": 0.003,
+      "packet_success_uncoded": 0.0,
+      "packet_success_rs": 0.57,
+      "decode_ms": 3.9724427492183163
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "seeds": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+  ],
+  "horizon_s": 3.0,
+  "n_predictions": 8630,
+  "mae_trend": 0.11979840383812006,
+  "mae_persistence": 0.10563237274793519,
+  "warning_lead_s": {
+    "mean": 7.454545454545453,
+    "ci95": 4.447697554238057,
+    "n": 11
+  },
+  "target": "link loss probability at t+horizon (simulator ground truth)"
+}

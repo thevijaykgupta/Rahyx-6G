@@ -1,0 +1,13 @@
+# RAHYX-6G runtime dependencies (wireless API, simulator, experiments, tests).
+# Audited 2026-12-04 with Python 3.10.11 and the versions noted on the right.
+numpy               # 2.2.6
+scipy               # 1.15.3   (channel/fading, statistics)
+networkx            # 3.4.2    (topology, Dijkstra routing)
+matplotlib          # 3.10.8   (experiment figures)
+fastapi             # 0.138.2
+uvicorn             # 0.49.0
+# Stego-payload adapter (modules/rahyx6g/stego_payload): only the experiments/pipeline need these;
+# the wireless API itself does not import them.
+torch               # 2.11.0 (CPU is sufficient)
+opencv-python       # 4.13.0.92
+cryptography        # 46.0.7

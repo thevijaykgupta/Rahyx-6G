@@ -1,0 +1,155 @@
+{
+ "name": "conf1",
+ "cells": [
+  "grid16",
+  "grid36",
+  "grid64",
+  "rgg36_sparse",
+  "rgg36_mid",
+  "rgg36_dense",
+  "rgg16_mid",
+  "grid36_heavy",
+  "grid36_light"
+ ],
+ "cell_specs": {
+  "grid16": {
+   "kind": "grid",
+   "n": 16,
+   "radius": null,
+   "interval_s": 2.5
+  },
+  "grid36": {
+   "kind": "grid",
+   "n": 36,
+   "radius": null,
+   "interval_s": 2.5
+  },
+  "grid64": {
+   "kind": "grid",
+   "n": 64,
+   "radius": null,
+   "interval_s": 2.5
+  },
+  "rgg36_sparse": {
+   "kind": "rgg",
+   "n": 36,
+   "radius": 0.3,
+   "interval_s": 2.5
+  },
+  "rgg36_mid": {
+   "kind": "rgg",
+   "n": 36,
+   "radius": 0.45,
+   "interval_s": 2.5
+  },
+  "rgg36_dense": {
+   "kind": "rgg",
+   "n": 36,
+   "radius": 0.7,
+   "interval_s": 2.5
+  },
+  "rgg16_mid": {
+   "kind": "rgg",
+   "n": 16,
+   "radius": 0.45,
+   "interval_s": 2.5
+  },
+  "grid36_heavy": {
+   "kind": "grid",
+   "n": 36,
+   "radius": null,
+   "interval_s": 0.8
+  },
+  "grid36_light": {
+   "kind": "grid",
+   "n": 36,
+   "radius": null,
+   "interval_s": 5.0
+  }
+ },
+ "scenarios": [
+  "good_low",
+  "congested",
+  "poor_congested",
+  "malicious_relay",
+  "competing_flows",
+  "sudden_degradation",
+  "grey_hole",
+  "black_hole",
+  "poor_low",
+  "changing_quality",
+  "node_failure",
+  "poor_mid",
+  "grey_hole_poor",
+  "malicious_congested"
+ ],
+ "seeds": [
+  6000,
+  6001,
+  6002,
+  6003,
+  6004,
+  6005,
+  6006,
+  6007,
+  6008,
+  6009,
+  6010,
+  6011,
+  6012,
+  6013,
+  6014,
+  6015,
+  6016,
+  6017,
+  6018,
+  6019,
+  6020,
+  6021,
+  6022,
+  6023,
+  6024,
+  6025,
+  6026,
+  6027,
+  6028,
+  6029
+ ],
+ "configs": [
+  "D",
+  "U-noUQ-meanTrust"
+ ],
+ "n_runs": 7560,
+ "errors": 0,
+ "wall_s": 1294.5,
+ "code_sha256": {
+  "modules/rahyx6g/phase5/topo.py": "ef0cce48707d71a737a426861528bd03a19d7bc0114088fad00f5684dd74691e",
+  "experiments/phase5/run_cells.py": "e53654f529f8fbf334a913c15826a805425d57721ec89940de035b2663410a10",
+  "modules/rahyx6g/phase3/runner.py": "f75baf778bb55f7bd3f59e7d428da56dedb6ea828870053d278f957b8f820e2e"
+ },
+ "python": "3.10.11",
+ "argv": [
+  "experiments/phase5/run_cells.py",
+  "--name",
+  "conf1",
+  "--seeds",
+  "6000:6030",
+  "--cells",
+  "grid16",
+  "grid36",
+  "grid64",
+  "rgg36_sparse",
+  "rgg36_mid",
+  "rgg36_dense",
+  "rgg16_mid",
+  "grid36_heavy",
+  "grid36_light",
+  "--scenarios",
+  "all14",
+  "--configs",
+  "D",
+  "U-noUQ-meanTrust",
+  "--procs",
+  "6"
+ ]
+}

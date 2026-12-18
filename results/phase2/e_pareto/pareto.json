@@ -1,0 +1,158 @@
+{
+ "points": {
+  "D@0.9": {
+   "delivery": 0.9026041666666667,
+   "energy_per_offered_msg_j": 1.010263162500001
+  },
+  "D@0.95": {
+   "delivery": 0.9135416666666667,
+   "energy_per_offered_msg_j": 1.0233805916666674
+  },
+  "D@0.99": {
+   "delivery": 0.9330729166666667,
+   "energy_per_offered_msg_j": 1.0629275125000015
+  },
+  "D@0.999": {
+   "delivery": 0.9393229166666667,
+   "energy_per_offered_msg_j": 1.218263058333334
+  },
+  "D+@0.9": {
+   "delivery": 0.8796875,
+   "energy_per_offered_msg_j": 0.985785054166667
+  },
+  "D+@0.95": {
+   "delivery": 0.8994791666666667,
+   "energy_per_offered_msg_j": 0.996260691666667
+  },
+  "D+@0.99": {
+   "delivery": 0.9041666666666667,
+   "energy_per_offered_msg_j": 1.0718927166666674
+  },
+  "D+@0.999": {
+   "delivery": 0.921875,
+   "energy_per_offered_msg_j": 1.2067470124999995
+  },
+  "U-full@0.9": {
+   "delivery": 0.9354166666666667,
+   "energy_per_offered_msg_j": 1.454302670833331
+  },
+  "U-full@0.95": {
+   "delivery": 0.93671875,
+   "energy_per_offered_msg_j": 1.5293084208333307
+  },
+  "U-full@0.99": {
+   "delivery": 0.9385416666666667,
+   "energy_per_offered_msg_j": 1.6915441874999966
+  },
+  "U-full@0.999": {
+   "delivery": 0.9380208333333333,
+   "energy_per_offered_msg_j": 1.925797299999994
+  },
+  "U-noUQ@0.9": {
+   "delivery": 0.9278645833333333,
+   "energy_per_offered_msg_j": 1.098121625
+  },
+  "U-noUQ@0.95": {
+   "delivery": 0.93828125,
+   "energy_per_offered_msg_j": 1.1349061458333336
+  },
+  "U-noUQ@0.99": {
+   "delivery": 0.9390625,
+   "energy_per_offered_msg_j": 1.1999924458333342
+  },
+  "U-noUQ@0.999": {
+   "delivery": 0.9489583333333333,
+   "energy_per_offered_msg_j": 1.4173820374999997
+  },
+  "U-drift@0.9": {
+   "delivery": 0.9270833333333334,
+   "energy_per_offered_msg_j": 1.125280441666666
+  },
+  "U-drift@0.95": {
+   "delivery": 0.9322916666666667,
+   "energy_per_offered_msg_j": 1.1620997833333326
+  },
+  "U-drift@0.99": {
+   "delivery": 0.9359375,
+   "energy_per_offered_msg_j": 1.241008258333333
+  },
+  "U-drift@0.999": {
+   "delivery": 0.9411458333333333,
+   "energy_per_offered_msg_j": 1.4616601541666654
+  }
+ },
+ "pareto_front": [
+  "D@0.9",
+  "D@0.95",
+  "D@0.99",
+  "D@0.999",
+  "D+@0.9",
+  "D+@0.95",
+  "U-noUQ@0.95",
+  "U-noUQ@0.99",
+  "U-noUQ@0.999"
+ ],
+ "per_scenario_front": {
+  "black_hole": [
+   "D@0.9",
+   "D@0.95",
+   "D@0.99",
+   "D+@0.95",
+   "U-drift@0.95",
+   "U-noUQ@0.99"
+  ],
+  "competing_flows": [
+   "D@0.9",
+   "D@0.95",
+   "D@0.99",
+   "U-drift@0.999"
+  ],
+  "congested": [
+   "D@0.9",
+   "D@0.95",
+   "D@0.99",
+   "D@0.999",
+   "U-full@0.99",
+   "U-full@0.999",
+   "U-noUQ@0.99"
+  ],
+  "good_low": [
+   "D@0.9",
+   "D@0.95",
+   "D@0.99",
+   "D+@0.95",
+   "U-drift@0.99"
+  ],
+  "grey_hole": [
+   "D+@0.9",
+   "D+@0.95",
+   "D+@0.99",
+   "U-drift@0.99"
+  ],
+  "malicious_relay": [
+   "D@0.9",
+   "D@0.99",
+   "D+@0.95",
+   "U-noUQ@0.95",
+   "U-noUQ@0.99"
+  ],
+  "poor_congested": [
+   "D@0.95",
+   "D@0.99",
+   "D@0.999",
+   "D+@0.95",
+   "D+@0.99",
+   "D+@0.999",
+   "U-noUQ@0.9",
+   "U-noUQ@0.95",
+   "U-noUQ@0.999"
+  ],
+  "sudden_degradation": [
+   "D@0.99",
+   "D+@0.9",
+   "D+@0.95",
+   "D+@0.99",
+   "D+@0.999"
+  ]
+ }
+}

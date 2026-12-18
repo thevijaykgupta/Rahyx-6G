@@ -1,0 +1,165 @@
+{
+ "rule": "Development-only tuning of the uncertainty twin (dev scenarios x dev seeds 100-109; never the evaluation set).\nPre-specified rule: pick the grid point with minimum mean width subject to coverage_obs >= 0.88 (alpha = 0.1 fixed a priori);\nif none qualifies, the highest coverage. alpha, trust quantile and K are NOT tuned.",
+ "grid": [
+  {
+   "params": {
+    "q": 0.0005,
+    "gamma": 0.01,
+    "cal_window": 30
+   },
+   "coverage_obs": 0.8597106532222709,
+   "mean_width": 0.13765409283285554,
+   "n": 6656,
+   "kalman_mae_obs": 0.07232688216215799
+  },
+  {
+   "params": {
+    "q": 0.0005,
+    "gamma": 0.01,
+    "cal_window": 60
+   },
+   "coverage_obs": 0.8597106532222709,
+   "mean_width": 0.13765409283285554,
+   "n": 6656,
+   "kalman_mae_obs": 0.07232688216215799
+  },
+  {
+   "params": {
+    "q": 0.0005,
+    "gamma": 0.05,
+    "cal_window": 30
+   },
+   "coverage_obs": 0.8566418237615081,
+   "mean_width": 0.1364702632422017,
+   "n": 6656,
+   "kalman_mae_obs": 0.07232688216215799
+  },
+  {
+   "params": {
+    "q": 0.0005,
+    "gamma": 0.05,
+    "cal_window": 60
+   },
+   "coverage_obs": 0.8566418237615081,
+   "mean_width": 0.1364702632422017,
+   "n": 6656,
+   "kalman_mae_obs": 0.07232688216215799
+  },
+  {
+   "params": {
+    "q": 0.002,
+    "gamma": 0.01,
+    "cal_window": 30
+   },
+   "coverage_obs": 0.8627794826830337,
+   "mean_width": 0.13678884775938654,
+   "n": 6656,
+   "kalman_mae_obs": 0.07569045336541125
+  },
+  {
+   "params": {
+    "q": 0.002,
+    "gamma": 0.01,
+    "cal_window": 60
+   },
+   "coverage_obs": 0.8627794826830337,
+   "mean_width": 0.13678884775938654,
+   "n": 6656,
+   "kalman_mae_obs": 0.07569045336541125
+  },
+  {
+   "params": {
+    "q": 0.002,
+    "gamma": 0.05,
+    "cal_window": 30
+   },
+   "coverage_obs": 0.8597106532222709,
+   "mean_width": 0.13551590247075104,
+   "n": 6656,
+   "kalman_mae_obs": 0.07569045336541125
+  },
+  {
+   "params": {
+    "q": 0.002,
+    "gamma": 0.05,
+    "cal_window": 60
+   },
+   "coverage_obs": 0.8597106532222709,
+   "mean_width": 0.13551590247075104,
+   "n": 6656,
+   "kalman_mae_obs": 0.07569045336541125
+  },
+  {
+   "params": {
+    "q": 0.01,
+    "gamma": 0.01,
+    "cal_window": 30
+   },
+   "coverage_obs": 0.8636562911003945,
+   "mean_width": 0.1357734125478463,
+   "n": 6656,
+   "kalman_mae_obs": 0.08130081526312216
+  },
+  {
+   "params": {
+    "q": 0.01,
+    "gamma": 0.01,
+    "cal_window": 60
+   },
+   "coverage_obs": 0.8636562911003945,
+   "mean_width": 0.1357734125478463,
+   "n": 6656,
+   "kalman_mae_obs": 0.08130081526312216
+  },
+  {
+   "params": {
+    "q": 0.01,
+    "gamma": 0.05,
+    "cal_window": 30
+   },
+   "coverage_obs": 0.8614642700569926,
+   "mean_width": 0.13423409031494976,
+   "n": 6656,
+   "kalman_mae_obs": 0.08130081526312216
+  },
+  {
+   "params": {
+    "q": 0.01,
+    "gamma": 0.05,
+    "cal_window": 60
+   },
+   "coverage_obs": 0.8614642700569926,
+   "mean_width": 0.13423409031494976,
+   "n": 6656,
+   "kalman_mae_obs": 0.08130081526312216
+  }
+ ],
+ "selected": {
+  "params": {
+   "q": 0.01,
+   "gamma": 0.01,
+   "cal_window": 30
+  },
+  "coverage_obs": 0.8636562911003945,
+  "mean_width": 0.1357734125478463,
+  "n": 6656,
+  "kalman_mae_obs": 0.08130081526312216
+ },
+ "scenarios": [
+  "poor_low",
+  "changing_quality",
+  "node_failure"
+ ],
+ "seeds": [
+  100,
+  101,
+  102,
+  103,
+  104,
+  105,
+  106,
+  107,
+  108,
+  109
+ ]
+}

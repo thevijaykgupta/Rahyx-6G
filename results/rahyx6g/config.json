@@ -1,0 +1,137 @@
+{
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "messages_per_run": 16,
+  "interval_s": 2.5,
+  "policies": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "D+"
+  ],
+  "scenarios": {
+    "good_low": {
+      "link": {
+        "loss_good": 0.005,
+        "loss_bad": 0.05,
+        "ber_good": 1e-07,
+        "ber_bad": 1e-05
+      }
+    },
+    "poor_low": {
+      "link": {
+        "loss_good": 0.04,
+        "loss_bad": 0.45,
+        "ber_good": 2e-06,
+        "ber_bad": 0.0001,
+        "mean_good_s": 4.0,
+        "mean_bad_s": 1.5
+      }
+    },
+    "congested": {
+      "link": {
+        "loss_good": 0.005,
+        "loss_bad": 0.05,
+        "ber_good": 1e-07,
+        "ber_bad": 1e-05
+      },
+      "background": {
+        "rate_pps": 200,
+        "flows": 4
+      }
+    },
+    "poor_congested": {
+      "link": {
+        "loss_good": 0.04,
+        "loss_bad": 0.45,
+        "ber_good": 2e-06,
+        "ber_bad": 0.0001,
+        "mean_good_s": 4.0,
+        "mean_bad_s": 1.5
+      },
+      "background": {
+        "rate_pps": 200,
+        "flows": 4
+      }
+    },
+    "malicious_relay": {
+      "link": {
+        "loss_good": 0.005,
+        "loss_bad": 0.05,
+        "ber_good": 1e-07,
+        "ber_bad": 1e-05
+      },
+      "malicious": {
+        "count": 2,
+        "drop_prob": 0.9,
+        "start_s": 5.0
+      },
+      "unreliable": {
+        "count": 1
+      }
+    },
+    "node_failure": {
+      "link": {
+        "loss_good": 0.005,
+        "loss_bad": 0.05,
+        "ber_good": 1e-07,
+        "ber_bad": 1e-05
+      },
+      "failure": {
+        "at_s": 20.0
+      }
+    },
+    "changing_quality": {
+      "link": {
+        "loss_good": 0.005,
+        "loss_bad": 0.05,
+        "ber_good": 1e-07,
+        "ber_bad": 1e-05
+      },
+      "ramp": {
+        "t0": 12.0,
+        "t1": 30.0,
+        "factor": 40.0
+      }
+    },
+    "competing_flows": {
+      "link": {
+        "loss_good": 0.005,
+        "loss_bad": 0.05,
+        "ber_good": 1e-07,
+        "ber_bad": 1e-05
+      },
+      "background": {
+        "rate_pps": 120,
+        "flows": 8
+      }
+    }
+  },
+  "topology": "4x4 grid, src n0_0 -> dst n3_3",
+  "stego_coder": "api (backend best_*), password-encrypted body",
+  "covers": "BOSSBase test split 9001-10000",
+  "predictor_seeds": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+  ],
+  "elapsed_s": 221.1
+}

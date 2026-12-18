@@ -1,0 +1,4082 @@
+{
+  "good_low|A": {
+    "e2e_success": {
+      "mean": 0.9375,
+      "ci95": 0.036505404242657274,
+      "n": 10
+    },
+    "net_delivery": {
+      "mean": 0.975,
+      "ci95": 0.03126136052500809,
+      "n": 10
+    },
+    "pdr": {
+      "mean": 0.9248815809697574,
+      "ci95": 0.016186412557958465,
+      "n": 10
+    },
+    "latency_s": {
+      "mean": 0.1740030883333313,
+      "ci95": 0.014065565965671404,
+      "n": 10
+    },
+    "goodput_kbps": {
+      "mean": 494.1368374765758,
+      "ci95": 41.805462561182516,
+      "n": 10
+    },
+    "retransmissions": {
+      "mean": 1.55625,
+      "ci95": 0.3616615289120206,
+      "n": 10
+    },
+    "overhead_ratio": {
+      "mean": 6.6360353640887695,
+      "ci95": 0.08204198017525592,
+      "n": 10
+    },
+    "energy_mj_per_msg": {
+      "mean": 699.5865500000017,
+      "ci95": 20.27138640461081,
+      "n": 10
+    },
+    "packet_corrupt_rate": {
+      "mean": 0.030488795836880623,
+      "ci95": 0.007268297887005673,
+      "n": 10
+    },
+    "route_changes": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "recovery_time_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_tp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fn": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_precision": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_recall": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_f1": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_fpr": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_unreliable_flagged": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_detection_delay_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    }
+  },
+  "good_low|B": {
+    "e2e_success": {
+      "mean": 0.9375,
+      "ci95": 0.036505404242657274,
+      "n": 10
+    },
+    "net_delivery": {
+      "mean": 0.975,
+      "ci95": 0.03126136052500809,
+      "n": 10
+    },
+    "pdr": {
+      "mean": 0.9248815809697574,
+      "ci95": 0.016186412557958465,
+      "n": 10
+    },
+    "latency_s": {
+      "mean": 0.1740030883333313,
+      "ci95": 0.014065565965671404,
+      "n": 10
+    },
+    "goodput_kbps": {
+      "mean": 494.1368374765758,
+      "ci95": 41.805462561182516,
+      "n": 10
+    },
+    "retransmissions": {
+      "mean": 1.55625,
+      "ci95": 0.3616615289120206,
+      "n": 10
+    },
+    "overhead_ratio": {
+      "mean": 6.6360353640887695,
+      "ci95": 0.08204198017525592,
+      "n": 10
+    },
+    "energy_mj_per_msg": {
+      "mean": 699.5865500000017,
+      "ci95": 20.27138640461081,
+      "n": 10
+    },
+    "packet_corrupt_rate": {
+      "mean": 0.030488795836880623,
+      "ci95": 0.007268297887005673,
+      "n": 10
+    },
+    "route_changes": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "recovery_time_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_tp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fn": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_precision": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_recall": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_f1": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_fpr": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_unreliable_flagged": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_detection_delay_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    }
+  },
+  "good_low|C": {
+    "e2e_success": {
+      "mean": 0.95625,
+      "ci95": 0.030176819496569605,
+      "n": 10
+    },
+    "net_delivery": {
+      "mean": 0.99375,
+      "ci95": 0.01413848226783812,
+      "n": 10
+    },
+    "pdr": {
+      "mean": 0.9070226038629607,
+      "ci95": 0.02108178211277595,
+      "n": 10
+    },
+    "latency_s": {
+      "mean": 0.15429947428571447,
+      "ci95": 0.021497594812228498,
+      "n": 10
+    },
+    "goodput_kbps": {
+      "mean": 617.8909079276984,
+      "ci95": 69.39250875681273,
+      "n": 10
+    },
+    "retransmissions": {
+      "mean": 1.05625,
+      "ci95": 0.37255191413882066,
+      "n": 10
+    },
+    "overhead_ratio": {
+      "mean": 7.619511864623634,
+      "ci95": 0.3400725944636987,
+      "n": 10
+    },
+    "energy_mj_per_msg": {
+      "mean": 802.5964500000002,
+      "ci95": 46.07241627923481,
+      "n": 10
+    },
+    "packet_corrupt_rate": {
+      "mean": 0.04601734531174666,
+      "ci95": 0.010053900346923123,
+      "n": 10
+    },
+    "route_changes": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "recovery_time_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_tp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fn": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_precision": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_recall": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_f1": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_fpr": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_unreliable_flagged": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_detection_delay_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    }
+  },
+  "good_low|D": {
+    "e2e_success": {
+      "mean": 0.95625,
+      "ci95": 0.030176819496569605,
+      "n": 10
+    },
+    "net_delivery": {
+      "mean": 0.99375,
+      "ci95": 0.01413848226783812,
+      "n": 10
+    },
+    "pdr": {
+      "mean": 0.9070226038629607,
+      "ci95": 0.02108178211277595,
+      "n": 10
+    },
+    "latency_s": {
+      "mean": 0.15429947428571447,
+      "ci95": 0.021497594812228498,
+      "n": 10
+    },
+    "goodput_kbps": {
+      "mean": 617.8909079276984,
+      "ci95": 69.39250875681273,
+      "n": 10
+    },
+    "retransmissions": {
+      "mean": 1.05625,
+      "ci95": 0.37255191413882066,
+      "n": 10
+    },
+    "overhead_ratio": {
+      "mean": 7.619511864623634,
+      "ci95": 0.3400725944636987,
+      "n": 10
+    },
+    "energy_mj_per_msg": {
+      "mean": 802.5964500000002,
+      "ci95": 46.07241627923481,
+      "n": 10
+    },
+    "packet_corrupt_rate": {
+      "mean": 0.04601734531174666,
+      "ci95": 0.010053900346923123,
+      "n": 10
+    },
+    "route_changes": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "recovery_time_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_tp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fn": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_precision": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_recall": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_f1": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_fpr": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_unreliable_flagged": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_detection_delay_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    }
+  },
+  "good_low|D+": {
+    "e2e_success": {
+      "mean": 0.95625,
+      "ci95": 0.030176819496569605,
+      "n": 10
+    },
+    "net_delivery": {
+      "mean": 0.99375,
+      "ci95": 0.01413848226783812,
+      "n": 10
+    },
+    "pdr": {
+      "mean": 0.9129345889696161,
+      "ci95": 0.013969479733727827,
+      "n": 10
+    },
+    "latency_s": {
+      "mean": 0.13561000023809805,
+      "ci95": 0.012767159938004596,
+      "n": 10
+    },
+    "goodput_kbps": {
+      "mean": 683.2275738149228,
+      "ci95": 47.700967237266305,
+      "n": 10
+    },
+    "retransmissions": {
+      "mean": 0.925,
+      "ci95": 0.2208501531003893,
+      "n": 10
+    },
+    "overhead_ratio": {
+      "mean": 7.92615258793504,
+      "ci95": 0.36258903238174006,
+      "n": 10
+    },
+    "energy_mj_per_msg": {
+      "mean": 835.7683000000004,
+      "ci95": 45.44493665826221,
+      "n": 10
+    },
+    "packet_corrupt_rate": {
+      "mean": 0.041786946646099755,
+      "ci95": 0.010172224563482967,
+      "n": 10
+    },
+    "route_changes": {
+      "mean": 0.0625,
+      "ci95": 0.06990252720304663,
+      "n": 10
+    },
+    "recovery_time_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_tp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fn": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_precision": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_recall": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_f1": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_fpr": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_unreliable_flagged": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_detection_delay_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    }
+  },
+  "poor_low|A": {
+    "e2e_success": {
+      "mean": 0.1125,
+      "ci95": 0.05496053997992491,
+      "n": 10
+    },
+    "net_delivery": {
+      "mean": 0.1125,
+      "ci95": 0.05496053997992491,
+      "n": 10
+    },
+    "pdr": {
+      "mean": 0.27203526437078746,
+      "ci95": 0.05244109704923321,
+      "n": 10
+    },
+    "latency_s": {
+      "mean": 0.22967277777777736,
+      "ci95": 0.0531843693491513,
+      "n": 9
+    },
+    "goodput_kbps": {
+      "mean": 342.8369324886407,
+      "ci95": 139.12270768191044,
+      "n": 9
+    },
+    "retransmissions": {
+      "mean": 23.7875,
+      "ci95": 2.5961819477801242,
+      "n": 10
+    },
+    "overhead_ratio": {
+      "mean": 9.73576855287644,
+      "ci95": 0.3348933408808981,
+      "n": 10
+    },
+    "energy_mj_per_msg": {
+      "mean": 968.9478500000029,
+      "ci95": 34.91434613727172,
+      "n": 10
+    },
+    "packet_corrupt_rate": {
+      "mean": 0.415183184831697,
+      "ci95": 0.054734642547178934,
+      "n": 10
+    },
+    "route_changes": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "recovery_time_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_tp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fn": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_precision": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_recall": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_f1": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_fpr": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_unreliable_flagged": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_detection_delay_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    }
+  },
+  "poor_low|B": {
+    "e2e_success": {
+      "mean": 0.1375,
+      "ci95": 0.05886319564202687,
+      "n": 10
+    },
+    "net_delivery": {
+      "mean": 0.1375,
+      "ci95": 0.05886319564202687,
+      "n": 10
+    },
+    "pdr": {
+      "mean": 0.32905993649447607,
+      "ci95": 0.044514518160227466,
+      "n": 10
+    },
+    "latency_s": {
+      "mean": 0.2981687407407398,
+      "ci95": 0.03117422445319393,
+      "n": 9
+    },
+    "goodput_kbps": {
+      "mean": 239.06082935377052,
+      "ci95": 25.776551473915557,
+      "n": 9
+    },
+    "retransmissions": {
+      "mean": 22.25,
+      "ci95": 1.8784031846793106,
+      "n": 10
+    },
+    "overhead_ratio": {
+      "mean": 10.06348401632406,
+      "ci95": 0.5182135620267238,
+      "n": 10
+    },
+    "energy_mj_per_msg": {
+      "mean": 1015.8217750000025,
+      "ci95": 62.66688438124839,
+      "n": 10
+    },
+    "packet_corrupt_rate": {
+      "mean": 0.34167046597671846,
+      "ci95": 0.03530442026595182,
+      "n": 10
+    },
+    "route_changes": {
+      "mean": 0.68125,
+      "ci95": 0.13732050184045883,
+      "n": 10
+    },
+    "recovery_time_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_tp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fn": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_precision": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_recall": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_f1": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_fpr": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_unreliable_flagged": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_detection_delay_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    }
+  },
+  "poor_low|C": {
+    "e2e_success": {
+      "mean": 0.2625,
+      "ci95": 0.09840672563135115,
+      "n": 10
+    },
+    "net_delivery": {
+      "mean": 0.2625,
+      "ci95": 0.09840672563135115,
+      "n": 10
+    },
+    "pdr": {
+      "mean": 0.23791469369640755,
+      "ci95": 0.060624130731360505,
+      "n": 10
+    },
+    "latency_s": {
+      "mean": 0.3050898488888905,
+      "ci95": 0.05749035517747091,
+      "n": 10
+    },
+    "goodput_kbps": {
+      "mean": 300.8993824477302,
+      "ci95": 75.19910527122215,
+      "n": 10
+    },
+    "retransmissions": {
+      "mean": 23.59375,
+      "ci95": 2.655898830568322,
+      "n": 10
+    },
+    "overhead_ratio": {
+      "mean": 18.700451381756686,
+      "ci95": 1.08726590367067,
+      "n": 10
+    },
+    "energy_mj_per_msg": {
+      "mean": 1862.1476749999943,
+      "ci95": 106.07824231374241,
+      "n": 10
+    },
+    "packet_corrupt_rate": {
+      "mean": 0.532452682795675,
+      "ci95": 0.07680151227660084,
+      "n": 10
+    },
+    "route_changes": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "recovery_time_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_tp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fn": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_precision": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_recall": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_f1": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_fpr": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_unreliable_flagged": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_detection_delay_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    }
+  },
+  "poor_low|D": {
+    "e2e_success": {
+      "mean": 0.38125,
+      "ci95": 0.08284394591904148,
+      "n": 10
+    },
+    "net_delivery": {
+      "mean": 0.3875,
+      "ci95": 0.08108254883350532,
+      "n": 10
+    },
+    "pdr": {
+      "mean": 0.32645666563190207,
+      "ci95": 0.042964931705328155,
+      "n": 10
+    },
+    "latency_s": {
+      "mean": 0.3920588953968255,
+      "ci95": 0.05216708383030557,
+      "n": 10
+    },
+    "goodput_kbps": {
+      "mean": 249.5608094176335,
+      "ci95": 47.649384020513956,
+      "n": 10
+    },
+    "retransmissions": {
+      "mean": 27.725,
+      "ci95": 2.7607837973839993,
+      "n": 10
+    },
+    "overhead_ratio": {
+      "mean": 17.122121080589174,
+      "ci95": 1.1297421294700705,
+      "n": 10
+    },
+    "energy_mj_per_msg": {
+      "mean": 1719.404124999995,
+      "ci95": 123.64749825976016,
+      "n": 10
+    },
+    "packet_corrupt_rate": {
+      "mean": 0.3590827325655074,
+      "ci95": 0.051850985901453865,
+      "n": 10
+    },
+    "route_changes": {
+      "mean": 0.89375,
+      "ci95": 0.19889025130358529,
+      "n": 10
+    },
+    "recovery_time_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_tp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fn": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_precision": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_recall": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_f1": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_fpr": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_unreliable_flagged": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_detection_delay_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    }
+  },
+  "poor_low|D+": {
+    "e2e_success": {
+      "mean": 0.4875,
+      "ci95": 0.10495965028716436,
+      "n": 10
+    },
+    "net_delivery": {
+      "mean": 0.5,
+      "ci95": 0.10746900019992635,
+      "n": 10
+    },
+    "pdr": {
+      "mean": 0.34569703144870995,
+      "ci95": 0.061334512388448274,
+      "n": 10
+    },
+    "latency_s": {
+      "mean": 0.4318401765079374,
+      "ci95": 0.05152005274924538,
+      "n": 10
+    },
+    "goodput_kbps": {
+      "mean": 217.84509682555966,
+      "ci95": 48.283110437615285,
+      "n": 10
+    },
+    "retransmissions": {
+      "mean": 22.85,
+      "ci95": 4.137540403420039,
+      "n": 10
+    },
+    "overhead_ratio": {
+      "mean": 16.590653597845392,
+      "ci95": 1.567634216615413,
+      "n": 10
+    },
+    "energy_mj_per_msg": {
+      "mean": 1678.6542499999946,
+      "ci95": 163.70167865741263,
+      "n": 10
+    },
+    "packet_corrupt_rate": {
+      "mean": 0.3244087203624827,
+      "ci95": 0.055857220331713135,
+      "n": 10
+    },
+    "route_changes": {
+      "mean": 1.5875,
+      "ci95": 0.17148475974703217,
+      "n": 10
+    },
+    "recovery_time_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_tp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fn": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_precision": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_recall": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_f1": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_fpr": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_unreliable_flagged": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_detection_delay_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    }
+  },
+  "congested|A": {
+    "e2e_success": {
+      "mean": 0.5875,
+      "ci95": 0.3183862872787828,
+      "n": 10
+    },
+    "net_delivery": {
+      "mean": 0.625,
+      "ci95": 0.3332472229091364,
+      "n": 10
+    },
+    "pdr": {
+      "mean": 0.7272110238012172,
+      "ci95": 0.20014883969583835,
+      "n": 10
+    },
+    "latency_s": {
+      "mean": 0.29004019928200686,
+      "ci95": 0.17793974722278447,
+      "n": 8
+    },
+    "goodput_kbps": {
+      "mean": 387.6096352918301,
+      "ci95": 163.47843002191374,
+      "n": 8
+    },
+    "retransmissions": {
+      "mean": 13.15,
+      "ci95": 11.01584875066932,
+      "n": 10
+    },
+    "overhead_ratio": {
+      "mean": 8.250637733633312,
+      "ci95": 2.0733720669338362,
+      "n": 10
+    },
+    "energy_mj_per_msg": {
+      "mean": 849.2035000000017,
+      "ci95": 217.95626251182313,
+      "n": 10
+    },
+    "packet_corrupt_rate": {
+      "mean": 0.03128452302537808,
+      "ci95": 0.009965907695351089,
+      "n": 10
+    },
+    "route_changes": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "recovery_time_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_tp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fn": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_precision": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_recall": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_f1": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_fpr": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_unreliable_flagged": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_detection_delay_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    }
+  },
+  "congested|B": {
+    "e2e_success": {
+      "mean": 0.5875,
+      "ci95": 0.3183862872787828,
+      "n": 10
+    },
+    "net_delivery": {
+      "mean": 0.625,
+      "ci95": 0.3332472229091364,
+      "n": 10
+    },
+    "pdr": {
+      "mean": 0.7272110238012172,
+      "ci95": 0.20014883969583835,
+      "n": 10
+    },
+    "latency_s": {
+      "mean": 0.29004019928200686,
+      "ci95": 0.17793974722278447,
+      "n": 8
+    },
+    "goodput_kbps": {
+      "mean": 387.6096352918301,
+      "ci95": 163.47843002191374,
+      "n": 8
+    },
+    "retransmissions": {
+      "mean": 13.15,
+      "ci95": 11.01584875066932,
+      "n": 10
+    },
+    "overhead_ratio": {
+      "mean": 8.250637733633312,
+      "ci95": 2.0733720669338362,
+      "n": 10
+    },
+    "energy_mj_per_msg": {
+      "mean": 849.2035000000017,
+      "ci95": 217.95626251182313,
+      "n": 10
+    },
+    "packet_corrupt_rate": {
+      "mean": 0.03128452302537808,
+      "ci95": 0.009965907695351089,
+      "n": 10
+    },
+    "route_changes": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "recovery_time_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_tp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fn": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_precision": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_recall": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_f1": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_fpr": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_unreliable_flagged": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_detection_delay_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    }
+  },
+  "congested|C": {
+    "e2e_success": {
+      "mean": 0.71875,
+      "ci95": 0.22919076241366323,
+      "n": 10
+    },
+    "net_delivery": {
+      "mean": 0.75625,
+      "ci95": 0.2461973106647115,
+      "n": 10
+    },
+    "pdr": {
+      "mean": 0.7288363621791663,
+      "ci95": 0.18418684270818425,
+      "n": 10
+    },
+    "latency_s": {
+      "mean": 0.38626935094267323,
+      "ci95": 0.2229462672909524,
+      "n": 10
+    },
+    "goodput_kbps": {
+      "mean": 404.6841599511658,
+      "ci95": 200.04660682514668,
+      "n": 10
+    },
+    "retransmissions": {
+      "mean": 13.46875,
+      "ci95": 12.17700582925471,
+      "n": 10
+    },
+    "overhead_ratio": {
+      "mean": 10.180675053893061,
+      "ci95": 3.0054180364603904,
+      "n": 10
+    },
+    "energy_mj_per_msg": {
+      "mean": 1046.1480499999993,
+      "ci95": 314.89185923700904,
+      "n": 10
+    },
+    "packet_corrupt_rate": {
+      "mean": 0.040947736247072083,
+      "ci95": 0.009274346015216602,
+      "n": 10
+    },
+    "route_changes": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "recovery_time_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_tp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fn": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_precision": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_recall": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_f1": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_fpr": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_unreliable_flagged": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_detection_delay_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    }
+  },
+  "congested|D": {
+    "e2e_success": {
+      "mean": 0.71875,
+      "ci95": 0.22919076241366323,
+      "n": 10
+    },
+    "net_delivery": {
+      "mean": 0.75625,
+      "ci95": 0.2461973106647115,
+      "n": 10
+    },
+    "pdr": {
+      "mean": 0.7288363621791663,
+      "ci95": 0.18418684270818425,
+      "n": 10
+    },
+    "latency_s": {
+      "mean": 0.38626935094267323,
+      "ci95": 0.2229462672909524,
+      "n": 10
+    },
+    "goodput_kbps": {
+      "mean": 404.6841599511658,
+      "ci95": 200.04660682514668,
+      "n": 10
+    },
+    "retransmissions": {
+      "mean": 13.46875,
+      "ci95": 12.17700582925471,
+      "n": 10
+    },
+    "overhead_ratio": {
+      "mean": 10.180675053893061,
+      "ci95": 3.0054180364603904,
+      "n": 10
+    },
+    "energy_mj_per_msg": {
+      "mean": 1046.1480499999993,
+      "ci95": 314.89185923700904,
+      "n": 10
+    },
+    "packet_corrupt_rate": {
+      "mean": 0.040947736247072083,
+      "ci95": 0.009274346015216602,
+      "n": 10
+    },
+    "route_changes": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "recovery_time_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_tp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fn": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_precision": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_recall": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_f1": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_fpr": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_unreliable_flagged": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_detection_delay_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    }
+  },
+  "congested|D+": {
+    "e2e_success": {
+      "mean": 0.75,
+      "ci95": 0.17380048776930762,
+      "n": 10
+    },
+    "net_delivery": {
+      "mean": 0.775,
+      "ci95": 0.1899216825960018,
+      "n": 10
+    },
+    "pdr": {
+      "mean": 0.6969840869996016,
+      "ci95": 0.17655649446778324,
+      "n": 10
+    },
+    "latency_s": {
+      "mean": 0.3908123022366278,
+      "ci95": 0.2150376461107745,
+      "n": 10
+    },
+    "goodput_kbps": {
+      "mean": 366.8308045844107,
+      "ci95": 181.82553147228222,
+      "n": 10
+    },
+    "retransmissions": {
+      "mean": 12.6,
+      "ci95": 10.142749177825014,
+      "n": 10
+    },
+    "overhead_ratio": {
+      "mean": 11.37316918655198,
+      "ci95": 3.193834320074107,
+      "n": 10
+    },
+    "energy_mj_per_msg": {
+      "mean": 1166.3484749999986,
+      "ci95": 330.89814445856223,
+      "n": 10
+    },
+    "packet_corrupt_rate": {
+      "mean": 0.04518132370148187,
+      "ci95": 0.007687619047141236,
+      "n": 10
+    },
+    "route_changes": {
+      "mean": 0.09375,
+      "ci95": 0.07376741738230999,
+      "n": 10
+    },
+    "recovery_time_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_tp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fn": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_precision": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_recall": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_f1": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_fpr": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_unreliable_flagged": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_detection_delay_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    }
+  },
+  "poor_congested|A": {
+    "e2e_success": {
+      "mean": 0.05625,
+      "ci95": 0.049203362815675576,
+      "n": 10
+    },
+    "net_delivery": {
+      "mean": 0.05625,
+      "ci95": 0.049203362815675576,
+      "n": 10
+    },
+    "pdr": {
+      "mean": 0.21444138247226724,
+      "ci95": 0.06316887165102097,
+      "n": 10
+    },
+    "latency_s": {
+      "mean": 0.2519550069764934,
+      "ci95": 0.09981450095608188,
+      "n": 5
+    },
+    "goodput_kbps": {
+      "mean": 280.43910108586834,
+      "ci95": 93.68689585135706,
+      "n": 5
+    },
+    "retransmissions": {
+      "mean": 27.7625,
+      "ci95": 4.025527139431027,
+      "n": 10
+    },
+    "overhead_ratio": {
+      "mean": 9.523441334042037,
+      "ci95": 0.7510865931231617,
+      "n": 10
+    },
+    "energy_mj_per_msg": {
+      "mean": 936.3693000000027,
+      "ci95": 87.87437164137813,
+      "n": 10
+    },
+    "packet_corrupt_rate": {
+      "mean": 0.4391790358982718,
+      "ci95": 0.055110416885576365,
+      "n": 10
+    },
+    "route_changes": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "recovery_time_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_tp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fn": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_precision": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_recall": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_f1": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_fpr": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_unreliable_flagged": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_detection_delay_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    }
+  },
+  "poor_congested|B": {
+    "e2e_success": {
+      "mean": 0.0875,
+      "ci95": 0.05247982514358218,
+      "n": 10
+    },
+    "net_delivery": {
+      "mean": 0.0875,
+      "ci95": 0.05247982514358218,
+      "n": 10
+    },
+    "pdr": {
+      "mean": 0.2816771221261626,
+      "ci95": 0.06872288242662418,
+      "n": 10
+    },
+    "latency_s": {
+      "mean": 0.3185922534325666,
+      "ci95": 0.1161630917990379,
+      "n": 8
+    },
+    "goodput_kbps": {
+      "mean": 239.36829804442732,
+      "ci95": 58.54026225239971,
+      "n": 8
+    },
+    "retransmissions": {
+      "mean": 25.01875,
+      "ci95": 2.953484238601105,
+      "n": 10
+    },
+    "overhead_ratio": {
+      "mean": 9.721422597743194,
+      "ci95": 0.655629071343245,
+      "n": 10
+    },
+    "energy_mj_per_msg": {
+      "mean": 971.3615250000026,
+      "ci95": 83.62009787788362,
+      "n": 10
+    },
+    "packet_corrupt_rate": {
+      "mean": 0.36656149773486246,
+      "ci95": 0.043441097313135314,
+      "n": 10
+    },
+    "route_changes": {
+      "mean": 0.64375,
+      "ci95": 0.13667199525576848,
+      "n": 10
+    },
+    "recovery_time_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_tp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fn": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_precision": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_recall": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_f1": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_fpr": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_unreliable_flagged": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_detection_delay_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    }
+  },
+  "poor_congested|C": {
+    "e2e_success": {
+      "mean": 0.175,
+      "ci95": 0.08108254883350532,
+      "n": 10
+    },
+    "net_delivery": {
+      "mean": 0.175,
+      "ci95": 0.08108254883350532,
+      "n": 10
+    },
+    "pdr": {
+      "mean": 0.19275452254293485,
+      "ci95": 0.06401740354254074,
+      "n": 10
+    },
+    "latency_s": {
+      "mean": 0.3996379008985691,
+      "ci95": 0.1735614110655069,
+      "n": 9
+    },
+    "goodput_kbps": {
+      "mean": 278.9894527759551,
+      "ci95": 120.74485349367383,
+      "n": 9
+    },
+    "retransmissions": {
+      "mean": 29.8875,
+      "ci95": 4.5348959945782,
+      "n": 10
+    },
+    "overhead_ratio": {
+      "mean": 18.2006313123778,
+      "ci95": 1.5512693953039967,
+      "n": 10
+    },
+    "energy_mj_per_msg": {
+      "mean": 1790.5763499999946,
+      "ci95": 174.31716819514563,
+      "n": 10
+    },
+    "packet_corrupt_rate": {
+      "mean": 0.5366311182356055,
+      "ci95": 0.08043916643749671,
+      "n": 10
+    },
+    "route_changes": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "recovery_time_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_tp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fn": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_precision": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_recall": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_f1": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_fpr": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_unreliable_flagged": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_detection_delay_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    }
+  },
+  "poor_congested|D": {
+    "e2e_success": {
+      "mean": 0.3375,
+      "ci95": 0.09704305612304294,
+      "n": 10
+    },
+    "net_delivery": {
+      "mean": 0.3375,
+      "ci95": 0.09704305612304294,
+      "n": 10
+    },
+    "pdr": {
+      "mean": 0.28575707907103576,
+      "ci95": 0.06674967117436859,
+      "n": 10
+    },
+    "latency_s": {
+      "mean": 0.5445962954987609,
+      "ci95": 0.11151795914326697,
+      "n": 10
+    },
+    "goodput_kbps": {
+      "mean": 183.008737924459,
+      "ci95": 43.7727755585514,
+      "n": 10
+    },
+    "retransmissions": {
+      "mean": 33.45,
+      "ci95": 5.940585797870366,
+      "n": 10
+    },
+    "overhead_ratio": {
+      "mean": 18.004510770200238,
+      "ci95": 1.5729395968539412,
+      "n": 10
+    },
+    "energy_mj_per_msg": {
+      "mean": 1794.5979499999944,
+      "ci95": 147.82209617897797,
+      "n": 10
+    },
+    "packet_corrupt_rate": {
+      "mean": 0.3518621440539169,
+      "ci95": 0.05317982186650241,
+      "n": 10
+    },
+    "route_changes": {
+      "mean": 0.81875,
+      "ci95": 0.1323792872272533,
+      "n": 10
+    },
+    "recovery_time_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_tp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fn": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_precision": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_recall": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_f1": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_fpr": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_unreliable_flagged": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_detection_delay_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    }
+  },
+  "poor_congested|D+": {
+    "e2e_success": {
+      "mean": 0.4375,
+      "ci95": 0.16595577866109273,
+      "n": 10
+    },
+    "net_delivery": {
+      "mean": 0.44375,
+      "ci95": 0.17051059113957526,
+      "n": 10
+    },
+    "pdr": {
+      "mean": 0.31222746233818605,
+      "ci95": 0.07061036806992402,
+      "n": 10
+    },
+    "latency_s": {
+      "mean": 0.4540298779739199,
+      "ci95": 0.07968378734954677,
+      "n": 10
+    },
+    "goodput_kbps": {
+      "mean": 223.96436126255125,
+      "ci95": 45.48515622894791,
+      "n": 10
+    },
+    "retransmissions": {
+      "mean": 25.1,
+      "ci95": 4.338064844132962,
+      "n": 10
+    },
+    "overhead_ratio": {
+      "mean": 16.27889804030533,
+      "ci95": 1.1358192857928626,
+      "n": 10
+    },
+    "energy_mj_per_msg": {
+      "mean": 1622.7805999999944,
+      "ci95": 102.82426198102439,
+      "n": 10
+    },
+    "packet_corrupt_rate": {
+      "mean": 0.32782808503495026,
+      "ci95": 0.06646933612604163,
+      "n": 10
+    },
+    "route_changes": {
+      "mean": 1.44375,
+      "ci95": 0.09531103612368351,
+      "n": 10
+    },
+    "recovery_time_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_tp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fn": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_precision": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_recall": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_f1": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_fpr": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_unreliable_flagged": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_detection_delay_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    }
+  },
+  "malicious_relay|A": {
+    "e2e_success": {
+      "mean": 0.10625,
+      "ci95": 0.021596888401386363,
+      "n": 10
+    },
+    "net_delivery": {
+      "mean": 0.11875,
+      "ci95": 0.01413848226783812,
+      "n": 10
+    },
+    "pdr": {
+      "mean": 0.12422918769995606,
+      "ci95": 0.0057580989481390826,
+      "n": 10
+    },
+    "latency_s": {
+      "mean": 0.17645199999999892,
+      "ci95": 0.04480290459355378,
+      "n": 10
+    },
+    "goodput_kbps": {
+      "mean": 475.6771341984444,
+      "ci95": 118.6833193666646,
+      "n": 10
+    },
+    "retransmissions": {
+      "mean": 30.7625,
+      "ci95": 0.9952438215304182,
+      "n": 10
+    },
+    "overhead_ratio": {
+      "mean": 6.565141010807056,
+      "ci95": 0.034694815714110684,
+      "n": 10
+    },
+    "energy_mj_per_msg": {
+      "mean": 690.1697250000017,
+      "ci95": 19.741876407604273,
+      "n": 10
+    },
+    "packet_corrupt_rate": {
+      "mean": 0.034995445775564224,
+      "ci95": 0.03969654190718592,
+      "n": 10
+    },
+    "route_changes": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "recovery_time_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_tp": {
+      "mean": 2.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fn": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_precision": {
+      "mean": 1.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_recall": {
+      "mean": 1.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_f1": {
+      "mean": 1.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fpr": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_unreliable_flagged": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_detection_delay_s": {
+      "mean": 13.085693799999998,
+      "ci95": 1.9730127576066976,
+      "n": 10
+    }
+  },
+  "malicious_relay|B": {
+    "e2e_success": {
+      "mean": 0.9125,
+      "ci95": 0.03126136052500809,
+      "n": 10
+    },
+    "net_delivery": {
+      "mean": 0.95,
+      "ci95": 0.04108547694703209,
+      "n": 10
+    },
+    "pdr": {
+      "mean": 0.8863416854455475,
+      "ci95": 0.008102017047027912,
+      "n": 10
+    },
+    "latency_s": {
+      "mean": 0.18522228087911916,
+      "ci95": 0.00736072667444981,
+      "n": 10
+    },
+    "goodput_kbps": {
+      "mean": 477.3345974643247,
+      "ci95": 31.70291389819272,
+      "n": 10
+    },
+    "retransmissions": {
+      "mean": 3.5125,
+      "ci95": 0.2926510248878581,
+      "n": 10
+    },
+    "overhead_ratio": {
+      "mean": 6.869081359694476,
+      "ci95": 0.0386875627769812,
+      "n": 10
+    },
+    "energy_mj_per_msg": {
+      "mean": 722.8204250000018,
+      "ci95": 20.997481033180396,
+      "n": 10
+    },
+    "packet_corrupt_rate": {
+      "mean": 0.03214027921514629,
+      "ci95": 0.006892101639657391,
+      "n": 10
+    },
+    "route_changes": {
+      "mean": 0.0625,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "recovery_time_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_tp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fn": {
+      "mean": 2.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_precision": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_recall": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_f1": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fpr": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_unreliable_flagged": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_detection_delay_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    }
+  },
+  "malicious_relay|C": {
+    "e2e_success": {
+      "mean": 0.1125,
+      "ci95": 0.018851309690450825,
+      "n": 10
+    },
+    "net_delivery": {
+      "mean": 0.125,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "pdr": {
+      "mean": 0.11904021203195499,
+      "ci95": 0.007697639893545204,
+      "n": 10
+    },
+    "latency_s": {
+      "mean": 0.09683020000000017,
+      "ci95": 0.02544381410547883,
+      "n": 10
+    },
+    "goodput_kbps": {
+      "mean": 853.4627162130009,
+      "ci95": 146.43497328774288,
+      "n": 10
+    },
+    "retransmissions": {
+      "mean": 23.58125,
+      "ci95": 0.5737468186016466,
+      "n": 10
+    },
+    "overhead_ratio": {
+      "mean": 12.773424580853156,
+      "ci95": 0.1258805818424443,
+      "n": 10
+    },
+    "energy_mj_per_msg": {
+      "mean": 1343.1789499999968,
+      "ci95": 41.60886500757039,
+      "n": 10
+    },
+    "packet_corrupt_rate": {
+      "mean": 0.05262530653286955,
+      "ci95": 0.040484366857873884,
+      "n": 10
+    },
+    "route_changes": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "recovery_time_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_tp": {
+      "mean": 2.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fn": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_precision": {
+      "mean": 1.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_recall": {
+      "mean": 1.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_f1": {
+      "mean": 1.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fpr": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_unreliable_flagged": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_detection_delay_s": {
+      "mean": 10.579556600000004,
+      "ci95": 1.489247225672608,
+      "n": 10
+    }
+  },
+  "malicious_relay|D": {
+    "e2e_success": {
+      "mean": 0.95625,
+      "ci95": 0.021596888401386363,
+      "n": 10
+    },
+    "net_delivery": {
+      "mean": 0.99375,
+      "ci95": 0.01413848226783812,
+      "n": 10
+    },
+    "pdr": {
+      "mean": 0.8722580084571222,
+      "ci95": 0.012478870857944108,
+      "n": 10
+    },
+    "latency_s": {
+      "mean": 0.17026595833333452,
+      "ci95": 0.01794202699801125,
+      "n": 10
+    },
+    "goodput_kbps": {
+      "mean": 588.22044489936,
+      "ci95": 54.09892163916216,
+      "n": 10
+    },
+    "retransmissions": {
+      "mean": 2.2625,
+      "ci95": 0.26391833566631157,
+      "n": 10
+    },
+    "overhead_ratio": {
+      "mean": 8.073191523683487,
+      "ci95": 0.28787648205028143,
+      "n": 10
+    },
+    "energy_mj_per_msg": {
+      "mean": 848.1154500000002,
+      "ci95": 42.03390545935207,
+      "n": 10
+    },
+    "packet_corrupt_rate": {
+      "mean": 0.04082580430727683,
+      "ci95": 0.012230379379229387,
+      "n": 10
+    },
+    "route_changes": {
+      "mean": 0.0625,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "recovery_time_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_tp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fn": {
+      "mean": 2.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_precision": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_recall": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_f1": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fpr": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_unreliable_flagged": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_detection_delay_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    }
+  },
+  "malicious_relay|D+": {
+    "e2e_success": {
+      "mean": 0.95625,
+      "ci95": 0.021596888401386363,
+      "n": 10
+    },
+    "net_delivery": {
+      "mean": 0.99375,
+      "ci95": 0.01413848226783812,
+      "n": 10
+    },
+    "pdr": {
+      "mean": 0.8566108579166091,
+      "ci95": 0.025682916951443206,
+      "n": 10
+    },
+    "latency_s": {
+      "mean": 0.17192200166666916,
+      "ci95": 0.022542208382533544,
+      "n": 10
+    },
+    "goodput_kbps": {
+      "mean": 599.9236394168662,
+      "ci95": 76.03684769175229,
+      "n": 10
+    },
+    "retransmissions": {
+      "mean": 2.44375,
+      "ci95": 0.26945670640905345,
+      "n": 10
+    },
+    "overhead_ratio": {
+      "mean": 8.43750428171957,
+      "ci95": 0.3037580627756852,
+      "n": 10
+    },
+    "energy_mj_per_msg": {
+      "mean": 886.8467750000002,
+      "ci95": 38.58541581942838,
+      "n": 10
+    },
+    "packet_corrupt_rate": {
+      "mean": 0.04231237495446353,
+      "ci95": 0.011622092727382592,
+      "n": 10
+    },
+    "route_changes": {
+      "mean": 0.13125,
+      "ci95": 0.05352742996518339,
+      "n": 10
+    },
+    "recovery_time_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_tp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fn": {
+      "mean": 2.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_precision": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_recall": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_f1": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fpr": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_unreliable_flagged": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_detection_delay_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    }
+  },
+  "node_failure|A": {
+    "e2e_success": {
+      "mean": 0.725,
+      "ci95": 0.02308804486239421,
+      "n": 10
+    },
+    "net_delivery": {
+      "mean": 0.75625,
+      "ci95": 0.032989791958288946,
+      "n": 10
+    },
+    "pdr": {
+      "mean": 0.6968017390083803,
+      "ci95": 0.01758715501561191,
+      "n": 10
+    },
+    "latency_s": {
+      "mean": 0.19106641212121253,
+      "ci95": 0.020983201433991634,
+      "n": 10
+    },
+    "goodput_kbps": {
+      "mean": 461.2062151631202,
+      "ci95": 51.48576576157673,
+      "n": 10
+    },
+    "retransmissions": {
+      "mean": 10.3625,
+      "ci95": 0.5310250318350669,
+      "n": 10
+    },
+    "overhead_ratio": {
+      "mean": 7.5183758904715985,
+      "ci95": 0.10472117345542906,
+      "n": 10
+    },
+    "energy_mj_per_msg": {
+      "mean": 769.3032500000021,
+      "ci95": 23.7421107611434,
+      "n": 10
+    },
+    "packet_corrupt_rate": {
+      "mean": 0.03070470625828009,
+      "ci95": 0.005276676682094264,
+      "n": 10
+    },
+    "route_changes": {
+      "mean": 0.11875,
+      "ci95": 0.02537935237835236,
+      "n": 10
+    },
+    "recovery_time_s": {
+      "mean": 10.01724079999999,
+      "ci95": 1.230728571153142,
+      "n": 10
+    },
+    "det_tp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fn": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_precision": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_recall": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_f1": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_fpr": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_unreliable_flagged": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_detection_delay_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    }
+  },
+  "node_failure|B": {
+    "e2e_success": {
+      "mean": 0.93125,
+      "ci95": 0.03914768473048939,
+      "n": 10
+    },
+    "net_delivery": {
+      "mean": 0.96875,
+      "ci95": 0.043450121942326905,
+      "n": 10
+    },
+    "pdr": {
+      "mean": 0.8929212549129939,
+      "ci95": 0.015804100366778946,
+      "n": 10
+    },
+    "latency_s": {
+      "mean": 0.18482651901098696,
+      "ci95": 0.014990083641879537,
+      "n": 10
+    },
+    "goodput_kbps": {
+      "mean": 478.9716746726155,
+      "ci95": 32.32185116896522,
+      "n": 10
+    },
+    "retransmissions": {
+      "mean": 2.75,
+      "ci95": 0.4113950126615745,
+      "n": 10
+    },
+    "overhead_ratio": {
+      "mean": 6.854166018495286,
+      "ci95": 0.0743341533366513,
+      "n": 10
+    },
+    "energy_mj_per_msg": {
+      "mean": 719.6657000000018,
+      "ci95": 22.243663204188778,
+      "n": 10
+    },
+    "packet_corrupt_rate": {
+      "mean": 0.0322635177801271,
+      "ci95": 0.005830441601031022,
+      "n": 10
+    },
+    "route_changes": {
+      "mean": 0.0625,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "recovery_time_s": {
+      "mean": 1.7928051999999894,
+      "ci95": 0.7239656828997131,
+      "n": 10
+    },
+    "det_tp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fn": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_precision": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_recall": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_f1": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_fpr": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_unreliable_flagged": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_detection_delay_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    }
+  },
+  "node_failure|C": {
+    "e2e_success": {
+      "mean": 0.8125,
+      "ci95": 0.036505404242657274,
+      "n": 10
+    },
+    "net_delivery": {
+      "mean": 0.84375,
+      "ci95": 0.031614607449561426,
+      "n": 10
+    },
+    "pdr": {
+      "mean": 0.6854404195224686,
+      "ci95": 0.027403692441354908,
+      "n": 10
+    },
+    "latency_s": {
+      "mean": 0.17890127069597442,
+      "ci95": 0.01934444941468999,
+      "n": 10
+    },
+    "goodput_kbps": {
+      "mean": 586.7081681633706,
+      "ci95": 63.73033225478646,
+      "n": 10
+    },
+    "retransmissions": {
+      "mean": 8.7875,
+      "ci95": 1.454913257077631,
+      "n": 10
+    },
+    "overhead_ratio": {
+      "mean": 10.553591630666677,
+      "ci95": 0.3317496928796204,
+      "n": 10
+    },
+    "energy_mj_per_msg": {
+      "mean": 1080.4513999999986,
+      "ci95": 46.39254519348536,
+      "n": 10
+    },
+    "packet_corrupt_rate": {
+      "mean": 0.05467900721389388,
+      "ci95": 0.011932115355034668,
+      "n": 10
+    },
+    "route_changes": {
+      "mean": 0.18125,
+      "ci95": 0.049203362815675576,
+      "n": 10
+    },
+    "recovery_time_s": {
+      "mean": 7.366444800000002,
+      "ci95": 1.4601407690441157,
+      "n": 10
+    },
+    "det_tp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fn": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_precision": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_recall": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_f1": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_fpr": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_unreliable_flagged": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_detection_delay_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    }
+  },
+  "node_failure|D": {
+    "e2e_success": {
+      "mean": 0.95,
+      "ci95": 0.035267571076819264,
+      "n": 10
+    },
+    "net_delivery": {
+      "mean": 0.9875,
+      "ci95": 0.018851309690450825,
+      "n": 10
+    },
+    "pdr": {
+      "mean": 0.8743074817188816,
+      "ci95": 0.015888149345184024,
+      "n": 10
+    },
+    "latency_s": {
+      "mean": 0.16494363809523876,
+      "ci95": 0.016710578480688555,
+      "n": 10
+    },
+    "goodput_kbps": {
+      "mean": 609.1845563842772,
+      "ci95": 48.78497981338466,
+      "n": 10
+    },
+    "retransmissions": {
+      "mean": 2.4375,
+      "ci95": 0.5968754532881199,
+      "n": 10
+    },
+    "overhead_ratio": {
+      "mean": 7.912117470032202,
+      "ci95": 0.24249045934272642,
+      "n": 10
+    },
+    "energy_mj_per_msg": {
+      "mean": 829.5015250000006,
+      "ci95": 37.2870246794964,
+      "n": 10
+    },
+    "packet_corrupt_rate": {
+      "mean": 0.046791010401996486,
+      "ci95": 0.007458002777786946,
+      "n": 10
+    },
+    "route_changes": {
+      "mean": 0.0625,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "recovery_time_s": {
+      "mean": 1.3884423999999957,
+      "ci95": 0.07108877274487961,
+      "n": 10
+    },
+    "det_tp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fn": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_precision": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_recall": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_f1": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_fpr": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_unreliable_flagged": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_detection_delay_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    }
+  },
+  "node_failure|D+": {
+    "e2e_success": {
+      "mean": 0.95625,
+      "ci95": 0.030176819496569605,
+      "n": 10
+    },
+    "net_delivery": {
+      "mean": 0.99375,
+      "ci95": 0.01413848226783812,
+      "n": 10
+    },
+    "pdr": {
+      "mean": 0.8856974337128836,
+      "ci95": 0.024807760474286983,
+      "n": 10
+    },
+    "latency_s": {
+      "mean": 0.1423397023809551,
+      "ci95": 0.011754849041559068,
+      "n": 10
+    },
+    "goodput_kbps": {
+      "mean": 672.8687940919981,
+      "ci95": 47.39988663460153,
+      "n": 10
+    },
+    "retransmissions": {
+      "mean": 1.65625,
+      "ci95": 0.4417254478068667,
+      "n": 10
+    },
+    "overhead_ratio": {
+      "mean": 8.108073674938206,
+      "ci95": 0.4575697293477237,
+      "n": 10
+    },
+    "energy_mj_per_msg": {
+      "mean": 852.9441000000006,
+      "ci95": 51.90826362496804,
+      "n": 10
+    },
+    "packet_corrupt_rate": {
+      "mean": 0.043468570421850004,
+      "ci95": 0.014114496482749353,
+      "n": 10
+    },
+    "route_changes": {
+      "mean": 0.13125,
+      "ci95": 0.05352742996518339,
+      "n": 10
+    },
+    "recovery_time_s": {
+      "mean": 1.2724807999999985,
+      "ci95": 0.09266824646101872,
+      "n": 10
+    },
+    "det_tp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fn": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_precision": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_recall": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_f1": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_fpr": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_unreliable_flagged": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_detection_delay_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    }
+  },
+  "changing_quality|A": {
+    "e2e_success": {
+      "mean": 0.4,
+      "ci95": 0.07657438195145427,
+      "n": 10
+    },
+    "net_delivery": {
+      "mean": 0.4125,
+      "ci95": 0.07657438195145427,
+      "n": 10
+    },
+    "pdr": {
+      "mean": 0.5301703522771761,
+      "ci95": 0.05270255452087923,
+      "n": 10
+    },
+    "latency_s": {
+      "mean": 0.18849052634920663,
+      "ci95": 0.02535115330242038,
+      "n": 10
+    },
+    "goodput_kbps": {
+      "mean": 470.3128223948362,
+      "ci95": 55.76875410952102,
+      "n": 10
+    },
+    "retransmissions": {
+      "mean": 15.18125,
+      "ci95": 2.1697900446444707,
+      "n": 10
+    },
+    "overhead_ratio": {
+      "mean": 8.116463216103188,
+      "ci95": 0.24839557230191392,
+      "n": 10
+    },
+    "energy_mj_per_msg": {
+      "mean": 819.8348000000024,
+      "ci95": 39.426810531773626,
+      "n": 10
+    },
+    "packet_corrupt_rate": {
+      "mean": 0.07235487304199414,
+      "ci95": 0.03269368155388722,
+      "n": 10
+    },
+    "route_changes": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "recovery_time_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_tp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fn": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_precision": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_recall": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_f1": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_fpr": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_unreliable_flagged": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_detection_delay_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    }
+  },
+  "changing_quality|B": {
+    "e2e_success": {
+      "mean": 0.65,
+      "ci95": 0.06731263946932542,
+      "n": 10
+    },
+    "net_delivery": {
+      "mean": 0.68125,
+      "ci95": 0.06813255568305095,
+      "n": 10
+    },
+    "pdr": {
+      "mean": 0.7464872884907556,
+      "ci95": 0.033277866111013424,
+      "n": 10
+    },
+    "latency_s": {
+      "mean": 0.20498541167832052,
+      "ci95": 0.020455908301865233,
+      "n": 10
+    },
+    "goodput_kbps": {
+      "mean": 431.9727995021361,
+      "ci95": 44.78277459566825,
+      "n": 10
+    },
+    "retransmissions": {
+      "mean": 7.25625,
+      "ci95": 1.0384167413264156,
+      "n": 10
+    },
+    "overhead_ratio": {
+      "mean": 7.746599119725016,
+      "ci95": 0.2185072448017384,
+      "n": 10
+    },
+    "energy_mj_per_msg": {
+      "mean": 803.7331500000023,
+      "ci95": 34.73738081144575,
+      "n": 10
+    },
+    "packet_corrupt_rate": {
+      "mean": 0.05901442099585776,
+      "ci95": 0.011647995505924935,
+      "n": 10
+    },
+    "route_changes": {
+      "mean": 0.1,
+      "ci95": 0.03126136052500809,
+      "n": 10
+    },
+    "recovery_time_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_tp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fn": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_precision": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_recall": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_f1": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_fpr": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_unreliable_flagged": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_detection_delay_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    }
+  },
+  "changing_quality|C": {
+    "e2e_success": {
+      "mean": 0.675,
+      "ci95": 0.09612319596838952,
+      "n": 10
+    },
+    "net_delivery": {
+      "mean": 0.69375,
+      "ci95": 0.09531103612368351,
+      "n": 10
+    },
+    "pdr": {
+      "mean": 0.5070056402001921,
+      "ci95": 0.04880842176492744,
+      "n": 10
+    },
+    "latency_s": {
+      "mean": 0.2574861857864377,
+      "ci95": 0.030854671032511567,
+      "n": 10
+    },
+    "goodput_kbps": {
+      "mean": 493.204000779599,
+      "ci95": 69.38175676298805,
+      "n": 10
+    },
+    "retransmissions": {
+      "mean": 11.15,
+      "ci95": 2.6839293564990103,
+      "n": 10
+    },
+    "overhead_ratio": {
+      "mean": 12.981791552683982,
+      "ci95": 0.8329912501281799,
+      "n": 10
+    },
+    "energy_mj_per_msg": {
+      "mean": 1306.5708749999974,
+      "ci95": 99.31881671251458,
+      "n": 10
+    },
+    "packet_corrupt_rate": {
+      "mean": 0.11060360758673202,
+      "ci95": 0.04202319341381261,
+      "n": 10
+    },
+    "route_changes": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "recovery_time_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_tp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fn": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_precision": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_recall": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_f1": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_fpr": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_unreliable_flagged": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_detection_delay_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    }
+  },
+  "changing_quality|D": {
+    "e2e_success": {
+      "mean": 0.9125,
+      "ci95": 0.03126136052500809,
+      "n": 10
+    },
+    "net_delivery": {
+      "mean": 0.95,
+      "ci95": 0.02827696453567624,
+      "n": 10
+    },
+    "pdr": {
+      "mean": 0.7482566349485971,
+      "ci95": 0.04462031900563731,
+      "n": 10
+    },
+    "latency_s": {
+      "mean": 0.2157466111355329,
+      "ci95": 0.02886059504963512,
+      "n": 10
+    },
+    "goodput_kbps": {
+      "mean": 487.9018777409912,
+      "ci95": 62.235771762038574,
+      "n": 10
+    },
+    "retransmissions": {
+      "mean": 4.59375,
+      "ci95": 1.162502738137108,
+      "n": 10
+    },
+    "overhead_ratio": {
+      "mean": 9.935019253423292,
+      "ci95": 0.5916220626322224,
+      "n": 10
+    },
+    "energy_mj_per_msg": {
+      "mean": 1032.686299999999,
+      "ci95": 74.82525883280428,
+      "n": 10
+    },
+    "packet_corrupt_rate": {
+      "mean": 0.06727108899325504,
+      "ci95": 0.014478732644287806,
+      "n": 10
+    },
+    "route_changes": {
+      "mean": 0.1,
+      "ci95": 0.03770261938090165,
+      "n": 10
+    },
+    "recovery_time_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_tp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fn": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_precision": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_recall": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_f1": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_fpr": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_unreliable_flagged": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_detection_delay_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    }
+  },
+  "changing_quality|D+": {
+    "e2e_success": {
+      "mean": 0.95625,
+      "ci95": 0.030176819496569605,
+      "n": 10
+    },
+    "net_delivery": {
+      "mean": 0.99375,
+      "ci95": 0.01413848226783812,
+      "n": 10
+    },
+    "pdr": {
+      "mean": 0.864386728194626,
+      "ci95": 0.021740360805497953,
+      "n": 10
+    },
+    "latency_s": {
+      "mean": 0.16392769761904966,
+      "ci95": 0.017714456005605825,
+      "n": 10
+    },
+    "goodput_kbps": {
+      "mean": 599.2704663582741,
+      "ci95": 61.35712272674519,
+      "n": 10
+    },
+    "retransmissions": {
+      "mean": 1.95,
+      "ci95": 0.47307022688948447,
+      "n": 10
+    },
+    "overhead_ratio": {
+      "mean": 8.46535300070919,
+      "ci95": 0.38194598102925553,
+      "n": 10
+    },
+    "energy_mj_per_msg": {
+      "mean": 885.7282000000002,
+      "ci95": 47.266156230114184,
+      "n": 10
+    },
+    "packet_corrupt_rate": {
+      "mean": 0.046525140412505384,
+      "ci95": 0.012555620065904672,
+      "n": 10
+    },
+    "route_changes": {
+      "mean": 0.23125,
+      "ci95": 0.08702794453236064,
+      "n": 10
+    },
+    "recovery_time_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_tp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fn": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_precision": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_recall": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_f1": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_fpr": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_unreliable_flagged": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_detection_delay_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    }
+  },
+  "competing_flows|A": {
+    "e2e_success": {
+      "mean": 0.71875,
+      "ci95": 0.27500468647588494,
+      "n": 10
+    },
+    "net_delivery": {
+      "mean": 0.75,
+      "ci95": 0.28589426667986123,
+      "n": 10
+    },
+    "pdr": {
+      "mean": 0.7533533635408111,
+      "ci95": 0.23778525322773006,
+      "n": 10
+    },
+    "latency_s": {
+      "mean": 0.21694346616598928,
+      "ci95": 0.05820610274138883,
+      "n": 8
+    },
+    "goodput_kbps": {
+      "mean": 402.63014201093654,
+      "ci95": 97.82448483695829,
+      "n": 8
+    },
+    "retransmissions": {
+      "mean": 10.00625,
+      "ci95": 10.195131148711368,
+      "n": 10
+    },
+    "overhead_ratio": {
+      "mean": 6.9364638727239285,
+      "ci95": 0.7345082668113926,
+      "n": 10
+    },
+    "energy_mj_per_msg": {
+      "mean": 707.6532750000017,
+      "ci95": 95.41038297199063,
+      "n": 10
+    },
+    "packet_corrupt_rate": {
+      "mean": 0.03474897711827218,
+      "ci95": 0.012837511346563349,
+      "n": 10
+    },
+    "route_changes": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "recovery_time_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_tp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fn": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_precision": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_recall": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_f1": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_fpr": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_unreliable_flagged": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_detection_delay_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    }
+  },
+  "competing_flows|B": {
+    "e2e_success": {
+      "mean": 0.71875,
+      "ci95": 0.27500468647588494,
+      "n": 10
+    },
+    "net_delivery": {
+      "mean": 0.75,
+      "ci95": 0.28589426667986123,
+      "n": 10
+    },
+    "pdr": {
+      "mean": 0.7533533635408111,
+      "ci95": 0.23778525322773006,
+      "n": 10
+    },
+    "latency_s": {
+      "mean": 0.21694346616598928,
+      "ci95": 0.05820610274138883,
+      "n": 8
+    },
+    "goodput_kbps": {
+      "mean": 402.63014201093654,
+      "ci95": 97.82448483695829,
+      "n": 8
+    },
+    "retransmissions": {
+      "mean": 10.00625,
+      "ci95": 10.195131148711368,
+      "n": 10
+    },
+    "overhead_ratio": {
+      "mean": 6.9364638727239285,
+      "ci95": 0.7345082668113926,
+      "n": 10
+    },
+    "energy_mj_per_msg": {
+      "mean": 707.6532750000017,
+      "ci95": 95.41038297199063,
+      "n": 10
+    },
+    "packet_corrupt_rate": {
+      "mean": 0.03474897711827218,
+      "ci95": 0.012837511346563349,
+      "n": 10
+    },
+    "route_changes": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "recovery_time_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_tp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fn": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_precision": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_recall": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_f1": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_fpr": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_unreliable_flagged": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_detection_delay_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    }
+  },
+  "competing_flows|C": {
+    "e2e_success": {
+      "mean": 0.75,
+      "ci95": 0.27236717741534733,
+      "n": 10
+    },
+    "net_delivery": {
+      "mean": 0.78125,
+      "ci95": 0.2845314670460528,
+      "n": 10
+    },
+    "pdr": {
+      "mean": 0.7408448083198621,
+      "ci95": 0.25225131611960594,
+      "n": 10
+    },
+    "latency_s": {
+      "mean": 0.2932143818108337,
+      "ci95": 0.230590215008072,
+      "n": 9
+    },
+    "goodput_kbps": {
+      "mean": 443.47480328465986,
+      "ci95": 161.70198335714835,
+      "n": 9
+    },
+    "retransmissions": {
+      "mean": 14.11875,
+      "ci95": 19.003420475793096,
+      "n": 10
+    },
+    "overhead_ratio": {
+      "mean": 8.221736793114475,
+      "ci95": 0.6706758245851002,
+      "n": 10
+    },
+    "energy_mj_per_msg": {
+      "mean": 828.4449500000003,
+      "ci95": 78.03464347926923,
+      "n": 10
+    },
+    "packet_corrupt_rate": {
+      "mean": 0.04337972492085559,
+      "ci95": 0.011981165005295483,
+      "n": 10
+    },
+    "route_changes": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "recovery_time_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_tp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fn": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_precision": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_recall": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_f1": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_fpr": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_unreliable_flagged": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_detection_delay_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    }
+  },
+  "competing_flows|D": {
+    "e2e_success": {
+      "mean": 0.75,
+      "ci95": 0.27236717741534733,
+      "n": 10
+    },
+    "net_delivery": {
+      "mean": 0.78125,
+      "ci95": 0.2845314670460528,
+      "n": 10
+    },
+    "pdr": {
+      "mean": 0.7408448083198621,
+      "ci95": 0.25225131611960594,
+      "n": 10
+    },
+    "latency_s": {
+      "mean": 0.2932143818108337,
+      "ci95": 0.230590215008072,
+      "n": 9
+    },
+    "goodput_kbps": {
+      "mean": 443.47480328465986,
+      "ci95": 161.70198335714835,
+      "n": 9
+    },
+    "retransmissions": {
+      "mean": 14.11875,
+      "ci95": 19.003420475793096,
+      "n": 10
+    },
+    "overhead_ratio": {
+      "mean": 8.221736793114475,
+      "ci95": 0.6706758245851002,
+      "n": 10
+    },
+    "energy_mj_per_msg": {
+      "mean": 828.4449500000003,
+      "ci95": 78.03464347926923,
+      "n": 10
+    },
+    "packet_corrupt_rate": {
+      "mean": 0.04337972492085559,
+      "ci95": 0.011981165005295483,
+      "n": 10
+    },
+    "route_changes": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "recovery_time_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_tp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fn": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_precision": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_recall": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_f1": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_fpr": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_unreliable_flagged": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_detection_delay_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    }
+  },
+  "competing_flows|D+": {
+    "e2e_success": {
+      "mean": 0.74375,
+      "ci95": 0.2653033026505358,
+      "n": 10
+    },
+    "net_delivery": {
+      "mean": 0.775,
+      "ci95": 0.278176609776255,
+      "n": 10
+    },
+    "pdr": {
+      "mean": 0.728129111202809,
+      "ci95": 0.24186200716428868,
+      "n": 10
+    },
+    "latency_s": {
+      "mean": 0.2729256265320624,
+      "ci95": 0.16326795430468036,
+      "n": 9
+    },
+    "goodput_kbps": {
+      "mean": 418.36680619940256,
+      "ci95": 122.56746984634668,
+      "n": 9
+    },
+    "retransmissions": {
+      "mean": 13.34375,
+      "ci95": 17.286394656797263,
+      "n": 10
+    },
+    "overhead_ratio": {
+      "mean": 8.806933585904215,
+      "ci95": 0.9698270859399246,
+      "n": 10
+    },
+    "energy_mj_per_msg": {
+      "mean": 889.76445,
+      "ci95": 107.7361382829214,
+      "n": 10
+    },
+    "packet_corrupt_rate": {
+      "mean": 0.041295909281815577,
+      "ci95": 0.013123260373889964,
+      "n": 10
+    },
+    "route_changes": {
+      "mean": 0.1,
+      "ci95": 0.07942197943613477,
+      "n": 10
+    },
+    "recovery_time_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_tp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fp": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_fn": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_precision": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_recall": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_f1": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    },
+    "det_fpr": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_unreliable_flagged": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 10
+    },
+    "det_detection_delay_s": {
+      "mean": null,
+      "ci95": null,
+      "n": 0
+    }
+  }
+}

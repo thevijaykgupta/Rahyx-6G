@@ -1,0 +1,670 @@
+{
+  "wireless_counts": {
+    "rows": 120,
+    "cells": 12,
+    "seeds": 10
+  },
+  "wireless_paired_mismatches": [],
+  "network_counts": {
+    "messages": 6400,
+    "runs": 400
+  },
+  "network_paired_mismatches": [],
+  "n_tests_total": 70,
+  "n_tests_e2e": 54,
+  "e2e_tests": [
+    {
+      "family": "wireless",
+      "cmp": "phy_mimo|D - phy_omni|D",
+      "metric": "e2e",
+      "diff": 0.95,
+      "ci95": 0.0283,
+      "p": 0.0,
+      "n": 10,
+      "holm_e2e": true,
+      "holm_all": true
+    },
+    {
+      "family": "wireless",
+      "cmp": "phy_mimo_ris|D - phy_mimo_blocked|D",
+      "metric": "e2e",
+      "diff": 0.7812,
+      "ci95": 0.1251,
+      "p": 0.0,
+      "n": 10,
+      "holm_e2e": true,
+      "holm_all": true
+    },
+    {
+      "family": "wireless",
+      "cmp": "thz_ris|D - thz_noris|D",
+      "metric": "e2e",
+      "diff": 0.8063,
+      "ci95": 0.0575,
+      "p": 0.0,
+      "n": 10,
+      "holm_e2e": true,
+      "holm_all": true
+    },
+    {
+      "family": "wireless",
+      "cmp": "mobility_tracking|D - mobility_fixed_beam|D",
+      "metric": "e2e",
+      "diff": 0.35,
+      "ci95": 0.0874,
+      "p": 0.0,
+      "n": 10,
+      "holm_e2e": true,
+      "holm_all": true
+    },
+    {
+      "family": "wireless",
+      "cmp": "mobility_ideal|D - mobility_tracking|D",
+      "metric": "e2e",
+      "diff": 0.0,
+      "ci95": 0.0211,
+      "p": 1.0,
+      "n": 10,
+      "holm_e2e": false,
+      "holm_all": false
+    },
+    {
+      "family": "wireless",
+      "cmp": "integrated|D - integrated|A",
+      "metric": "e2e",
+      "diff": 0.3937,
+      "ci95": 0.1136,
+      "p": 0.0,
+      "n": 10,
+      "holm_e2e": true,
+      "holm_all": true
+    },
+    {
+      "family": "network",
+      "cmp": "changing_quality|B-A",
+      "metric": "e2e",
+      "diff": 0.25,
+      "ci95": 0.1154,
+      "p": 0.0008,
+      "n": 10,
+      "holm_e2e": true,
+      "holm_all": true
+    },
+    {
+      "family": "network",
+      "cmp": "changing_quality|C-A",
+      "metric": "e2e",
+      "diff": 0.275,
+      "ci95": 0.0874,
+      "p": 0.0001,
+      "n": 10,
+      "holm_e2e": true,
+      "holm_all": true
+    },
+    {
+      "family": "network",
+      "cmp": "changing_quality|D-B",
+      "metric": "e2e",
+      "diff": 0.2625,
+      "ci95": 0.0589,
+      "p": 0.0,
+      "n": 10,
+      "holm_e2e": true,
+      "holm_all": true
+    },
+    {
+      "family": "network",
+      "cmp": "changing_quality|D-C",
+      "metric": "e2e",
+      "diff": 0.2375,
+      "ci95": 0.0838,
+      "p": 0.0001,
+      "n": 10,
+      "holm_e2e": true,
+      "holm_all": true
+    },
+    {
+      "family": "network",
+      "cmp": "changing_quality|D-A",
+      "metric": "e2e",
+      "diff": 0.5125,
+      "ci95": 0.0811,
+      "p": 0.0,
+      "n": 10,
+      "holm_e2e": true,
+      "holm_all": true
+    },
+    {
+      "family": "network",
+      "cmp": "changing_quality|D+-D",
+      "metric": "e2e",
+      "diff": 0.0437,
+      "ci95": 0.0216,
+      "p": 0.0013,
+      "n": 10,
+      "holm_e2e": true,
+      "holm_all": true
+    },
+    {
+      "family": "network",
+      "cmp": "competing_flows|B-A",
+      "metric": "e2e",
+      "diff": 0.0,
+      "ci95": 0.0,
+      "p": 1.0,
+      "n": 10,
+      "holm_e2e": false,
+      "holm_all": false
+    },
+    {
+      "family": "network",
+      "cmp": "competing_flows|C-A",
+      "metric": "e2e",
+      "diff": 0.0312,
+      "ci95": 0.0527,
+      "p": 0.2126,
+      "n": 10,
+      "holm_e2e": false,
+      "holm_all": false
+    },
+    {
+      "family": "network",
+      "cmp": "competing_flows|D-B",
+      "metric": "e2e",
+      "diff": 0.0312,
+      "ci95": 0.0527,
+      "p": 0.2126,
+      "n": 10,
+      "holm_e2e": false,
+      "holm_all": false
+    },
+    {
+      "family": "network",
+      "cmp": "competing_flows|D-C",
+      "metric": "e2e",
+      "diff": 0.0,
+      "ci95": 0.0,
+      "p": 1.0,
+      "n": 10,
+      "holm_e2e": false,
+      "holm_all": false
+    },
+    {
+      "family": "network",
+      "cmp": "competing_flows|D-A",
+      "metric": "e2e",
+      "diff": 0.0312,
+      "ci95": 0.0527,
+      "p": 0.2126,
+      "n": 10,
+      "holm_e2e": false,
+      "holm_all": false
+    },
+    {
+      "family": "network",
+      "cmp": "competing_flows|D+-D",
+      "metric": "e2e",
+      "diff": -0.0063,
+      "ci95": 0.0492,
+      "p": 0.7804,
+      "n": 10,
+      "holm_e2e": false,
+      "holm_all": false
+    },
+    {
+      "family": "network",
+      "cmp": "congested|B-A",
+      "metric": "e2e",
+      "diff": 0.0,
+      "ci95": 0.0,
+      "p": 1.0,
+      "n": 10,
+      "holm_e2e": false,
+      "holm_all": false
+    },
+    {
+      "family": "network",
+      "cmp": "congested|C-A",
+      "metric": "e2e",
+      "diff": 0.1313,
+      "ci95": 0.1104,
+      "p": 0.0248,
+      "n": 10,
+      "holm_e2e": false,
+      "holm_all": false
+    },
+    {
+      "family": "network",
+      "cmp": "congested|D-B",
+      "metric": "e2e",
+      "diff": 0.1313,
+      "ci95": 0.1104,
+      "p": 0.0248,
+      "n": 10,
+      "holm_e2e": false,
+      "holm_all": false
+    },
+    {
+      "family": "network",
+      "cmp": "congested|D-C",
+      "metric": "e2e",
+      "diff": 0.0,
+      "ci95": 0.0,
+      "p": 1.0,
+      "n": 10,
+      "holm_e2e": false,
+      "holm_all": false
+    },
+    {
+      "family": "network",
+      "cmp": "congested|D-A",
+      "metric": "e2e",
+      "diff": 0.1313,
+      "ci95": 0.1104,
+      "p": 0.0248,
+      "n": 10,
+      "holm_e2e": false,
+      "holm_all": false
+    },
+    {
+      "family": "network",
+      "cmp": "congested|D+-D",
+      "metric": "e2e",
+      "diff": 0.0312,
+      "ci95": 0.0948,
+      "p": 0.4751,
+      "n": 10,
+      "holm_e2e": false,
+      "holm_all": false
+    },
+    {
+      "family": "network",
+      "cmp": "good_low|B-A",
+      "metric": "e2e",
+      "diff": 0.0,
+      "ci95": 0.0,
+      "p": 1.0,
+      "n": 10,
+      "holm_e2e": false,
+      "holm_all": false
+    },
+    {
+      "family": "network",
+      "cmp": "good_low|C-A",
+      "metric": "e2e",
+      "diff": 0.0187,
+      "ci95": 0.0302,
+      "p": 0.1934,
+      "n": 10,
+      "holm_e2e": false,
+      "holm_all": false
+    },
+    {
+      "family": "network",
+      "cmp": "good_low|D-B",
+      "metric": "e2e",
+      "diff": 0.0187,
+      "ci95": 0.0302,
+      "p": 0.1934,
+      "n": 10,
+      "holm_e2e": false,
+      "holm_all": false
+    },
+    {
+      "family": "network",
+      "cmp": "good_low|D-C",
+      "metric": "e2e",
+      "diff": 0.0,
+      "ci95": 0.0,
+      "p": 1.0,
+      "n": 10,
+      "holm_e2e": false,
+      "holm_all": false
+    },
+    {
+      "family": "network",
+      "cmp": "good_low|D-A",
+      "metric": "e2e",
+      "diff": 0.0187,
+      "ci95": 0.0302,
+      "p": 0.1934,
+      "n": 10,
+      "holm_e2e": false,
+      "holm_all": false
+    },
+    {
+      "family": "network",
+      "cmp": "good_low|D+-D",
+      "metric": "e2e",
+      "diff": 0.0,
+      "ci95": 0.0,
+      "p": 1.0,
+      "n": 10,
+      "holm_e2e": false,
+      "holm_all": false
+    },
+    {
+      "family": "network",
+      "cmp": "malicious_relay|B-A",
+      "metric": "e2e",
+      "diff": 0.8063,
+      "ci95": 0.0254,
+      "p": 0.0,
+      "n": 10,
+      "holm_e2e": true,
+      "holm_all": true
+    },
+    {
+      "family": "network",
+      "cmp": "malicious_relay|C-A",
+      "metric": "e2e",
+      "diff": 0.0063,
+      "ci95": 0.0141,
+      "p": 0.3434,
+      "n": 10,
+      "holm_e2e": false,
+      "holm_all": false
+    },
+    {
+      "family": "network",
+      "cmp": "malicious_relay|D-B",
+      "metric": "e2e",
+      "diff": 0.0437,
+      "ci95": 0.0424,
+      "p": 0.0445,
+      "n": 10,
+      "holm_e2e": false,
+      "holm_all": false
+    },
+    {
+      "family": "network",
+      "cmp": "malicious_relay|D-C",
+      "metric": "e2e",
+      "diff": 0.8438,
+      "ci95": 0.0236,
+      "p": 0.0,
+      "n": 10,
+      "holm_e2e": true,
+      "holm_all": true
+    },
+    {
+      "family": "network",
+      "cmp": "malicious_relay|D-A",
+      "metric": "e2e",
+      "diff": 0.85,
+      "ci95": 0.0313,
+      "p": 0.0,
+      "n": 10,
+      "holm_e2e": true,
+      "holm_all": true
+    },
+    {
+      "family": "network",
+      "cmp": "malicious_relay|D+-D",
+      "metric": "e2e",
+      "diff": 0.0,
+      "ci95": 0.0,
+      "p": 1.0,
+      "n": 10,
+      "holm_e2e": false,
+      "holm_all": false
+    },
+    {
+      "family": "network",
+      "cmp": "node_failure|B-A",
+      "metric": "e2e",
+      "diff": 0.2062,
+      "ci95": 0.0368,
+      "p": 0.0,
+      "n": 10,
+      "holm_e2e": true,
+      "holm_all": true
+    },
+    {
+      "family": "network",
+      "cmp": "node_failure|C-A",
+      "metric": "e2e",
+      "diff": 0.0875,
+      "ci95": 0.0313,
+      "p": 0.0001,
+      "n": 10,
+      "holm_e2e": true,
+      "holm_all": true
+    },
+    {
+      "family": "network",
+      "cmp": "node_failure|D-B",
+      "metric": "e2e",
+      "diff": 0.0187,
+      "ci95": 0.0518,
+      "p": 0.4344,
+      "n": 10,
+      "holm_e2e": false,
+      "holm_all": false
+    },
+    {
+      "family": "network",
+      "cmp": "node_failure|D-C",
+      "metric": "e2e",
+      "diff": 0.1375,
+      "ci95": 0.0508,
+      "p": 0.0002,
+      "n": 10,
+      "holm_e2e": true,
+      "holm_all": true
+    },
+    {
+      "family": "network",
+      "cmp": "node_failure|D-A",
+      "metric": "e2e",
+      "diff": 0.225,
+      "ci95": 0.0377,
+      "p": 0.0,
+      "n": 10,
+      "holm_e2e": true,
+      "holm_all": true
+    },
+    {
+      "family": "network",
+      "cmp": "node_failure|D+-D",
+      "metric": "e2e",
+      "diff": 0.0063,
+      "ci95": 0.0141,
+      "p": 0.3434,
+      "n": 10,
+      "holm_e2e": false,
+      "holm_all": false
+    },
+    {
+      "family": "network",
+      "cmp": "poor_congested|B-A",
+      "metric": "e2e",
+      "diff": 0.0312,
+      "ci95": 0.038,
+      "p": 0.0957,
+      "n": 10,
+      "holm_e2e": false,
+      "holm_all": false
+    },
+    {
+      "family": "network",
+      "cmp": "poor_congested|C-A",
+      "metric": "e2e",
+      "diff": 0.1187,
+      "ci95": 0.0492,
+      "p": 0.0004,
+      "n": 10,
+      "holm_e2e": true,
+      "holm_all": true
+    },
+    {
+      "family": "network",
+      "cmp": "poor_congested|D-B",
+      "metric": "e2e",
+      "diff": 0.25,
+      "ci95": 0.0699,
+      "p": 0.0,
+      "n": 10,
+      "holm_e2e": true,
+      "holm_all": true
+    },
+    {
+      "family": "network",
+      "cmp": "poor_congested|D-C",
+      "metric": "e2e",
+      "diff": 0.1625,
+      "ci95": 0.0705,
+      "p": 0.0006,
+      "n": 10,
+      "holm_e2e": true,
+      "holm_all": true
+    },
+    {
+      "family": "network",
+      "cmp": "poor_congested|D-A",
+      "metric": "e2e",
+      "diff": 0.2812,
+      "ci95": 0.0707,
+      "p": 0.0,
+      "n": 10,
+      "holm_e2e": true,
+      "holm_all": true
+    },
+    {
+      "family": "network",
+      "cmp": "poor_congested|D+-D",
+      "metric": "e2e",
+      "diff": 0.1,
+      "ci95": 0.0924,
+      "p": 0.0368,
+      "n": 10,
+      "holm_e2e": false,
+      "holm_all": false
+    },
+    {
+      "family": "network",
+      "cmp": "poor_low|B-A",
+      "metric": "e2e",
+      "diff": 0.025,
+      "ci95": 0.0377,
+      "p": 0.1679,
+      "n": 10,
+      "holm_e2e": false,
+      "holm_all": false
+    },
+    {
+      "family": "network",
+      "cmp": "poor_low|C-A",
+      "metric": "e2e",
+      "diff": 0.15,
+      "ci95": 0.0639,
+      "p": 0.0005,
+      "n": 10,
+      "holm_e2e": true,
+      "holm_all": true
+    },
+    {
+      "family": "network",
+      "cmp": "poor_low|D-B",
+      "metric": "e2e",
+      "diff": 0.2437,
+      "ci95": 0.0613,
+      "p": 0.0,
+      "n": 10,
+      "holm_e2e": true,
+      "holm_all": true
+    },
+    {
+      "family": "network",
+      "cmp": "poor_low|D-C",
+      "metric": "e2e",
+      "diff": 0.1187,
+      "ci95": 0.0855,
+      "p": 0.0119,
+      "n": 10,
+      "holm_e2e": false,
+      "holm_all": false
+    },
+    {
+      "family": "network",
+      "cmp": "poor_low|D-A",
+      "metric": "e2e",
+      "diff": 0.2687,
+      "ci95": 0.0668,
+      "p": 0.0,
+      "n": 10,
+      "holm_e2e": true,
+      "holm_all": true
+    },
+    {
+      "family": "network",
+      "cmp": "poor_low|D+-D",
+      "metric": "e2e",
+      "diff": 0.1062,
+      "ci95": 0.0818,
+      "p": 0.0165,
+      "n": 10,
+      "holm_e2e": false,
+      "holm_all": false
+    }
+  ],
+  "uncorrected_sig_e2e": 32,
+  "holm_sig_e2e": 25,
+  "sinr_bias_context": [
+    {
+      "cell": "integrated|A",
+      "outage_frac": 0.08636518316488119,
+      "reported_sinr": 23.366971205693588
+    },
+    {
+      "cell": "integrated|D",
+      "outage_frac": 0.07500657760631282,
+      "reported_sinr": 23.09917524344643
+    },
+    {
+      "cell": "mobility_fixed_beam|D",
+      "outage_frac": 0.15151800750432382,
+      "reported_sinr": 23.867294010542157
+    },
+    {
+      "cell": "mobility_ideal|D",
+      "outage_frac": 0.013582302093782254,
+      "reported_sinr": 24.342341971006885
+    },
+    {
+      "cell": "mobility_tracking|D",
+      "outage_frac": 0.056260974445420185,
+      "reported_sinr": 24.156182364497553
+    },
+    {
+      "cell": "phy_mimo_blocked|D",
+      "outage_frac": 0.269403959221573,
+      "reported_sinr": 24.251090308447665
+    },
+    {
+      "cell": "phy_mimo_ris|D",
+      "outage_frac": 0.09387118491822741,
+      "reported_sinr": 22.650033188289637
+    },
+    {
+      "cell": "phy_mimo|D",
+      "outage_frac": 0.008555987535019044,
+      "reported_sinr": 24.122305955996193
+    },
+    {
+      "cell": "phy_omni|D",
+      "outage_frac": 0.9887323943661972,
+      "reported_sinr": 10.546792385224652
+    },
+    {
+      "cell": "thz_noris|D",
+      "outage_frac": 0.30384315458085837,
+      "reported_sinr": 17.304849312364595
+    },
+    {
+      "cell": "thz_ris|D",
+      "outage_frac": 0.09641494126891267,
+      "reported_sinr": 17.139739521181447
+    }
+  ]
+}

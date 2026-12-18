@@ -1,0 +1,23 @@
+{
+ "name": "s_main",
+ "variant": "mobility_tracking",
+ "seeds": [
+  1000,
+  1030
+ ],
+ "n_runs": 120,
+ "errors": 0,
+ "wall_s": 94,
+ "n_mmtc": 8,
+ "mmtc_interval_s": 4.0,
+ "mmtc_nodes": [
+  "n0_1",
+  "n0_2",
+  "n0_3",
+  "n1_0",
+  "n1_1",
+  "n1_2",
+  "n2_0",
+  "n2_2"
+ ]
+}

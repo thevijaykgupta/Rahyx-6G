@@ -1,0 +1,22 @@
+[
+  {
+    "coder": "robust",
+    "transcode_q": null,
+    "recovered_of_20": 17
+  },
+  {
+    "coder": "robust",
+    "transcode_q": 90,
+    "recovered_of_20": 18
+  },
+  {
+    "coder": "api",
+    "transcode_q": null,
+    "recovered_of_20": 17
+  },
+  {
+    "coder": "api",
+    "transcode_q": 90,
+    "recovered_of_20": 0
+  }
+]

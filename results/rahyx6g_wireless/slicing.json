@@ -1,0 +1,982 @@
+{
+  "agnostic": {
+    "eMBB": {
+      "qos_success_rate": {
+        "mean": 0.9916666666666666,
+        "ci95": 0.018851309690450836,
+        "n": 10
+      },
+      "delivered_rate": {
+        "mean": 0.9916666666666666,
+        "ci95": 0.018851309690450836,
+        "n": 10
+      },
+      "mean_latency_s": {
+        "mean": 0.06855419359401195,
+        "ci95": 0.009161182447582713,
+        "n": 10
+      },
+      "energy_j": {
+        "mean": 0.04278302791111115,
+        "ci95": 0.007811547233818879,
+        "n": 10
+      },
+      "rejected": {
+        "mean": 0.0,
+        "ci95": 0.0,
+        "n": 10
+      },
+      "offered": {
+        "mean": 11.6,
+        "ci95": 0.36940871779830736,
+        "n": 10
+      },
+      "dual_used": {
+        "mean": 0.0,
+        "ci95": 0.0,
+        "n": 10
+      },
+      "rs_used": {
+        "mean": 0.0,
+        "ci95": 0.0,
+        "n": 10
+      }
+    },
+    "URLLC": {
+      "qos_success_rate": {
+        "mean": 0.7603448275862069,
+        "ci95": 0.04445092281067153,
+        "n": 10
+      },
+      "delivered_rate": {
+        "mean": 0.9879310344827585,
+        "ci95": 0.013065746047190461,
+        "n": 10
+      },
+      "mean_latency_s": {
+        "mean": 0.013693214700697296,
+        "ci95": 0.003351887864735532,
+        "n": 10
+      },
+      "energy_j": {
+        "mean": 0.005106959644444447,
+        "ci95": 0.0009826147731030422,
+        "n": 10
+      },
+      "rejected": {
+        "mean": 0.0,
+        "ci95": 0.0,
+        "n": 10
+      },
+      "offered": {
+        "mean": 58.0,
+        "ci95": 0.0,
+        "n": 10
+      },
+      "dual_used": {
+        "mean": 0.0,
+        "ci95": 0.0,
+        "n": 10
+      },
+      "rs_used": {
+        "mean": 0.0,
+        "ci95": 0.0,
+        "n": 10
+      }
+    },
+    "mMTC": {
+      "qos_success_rate": {
+        "mean": 0.9965517241379309,
+        "ci95": 0.007800541940876195,
+        "n": 10
+      },
+      "delivered_rate": {
+        "mean": 0.9965517241379309,
+        "ci95": 0.007800541940876195,
+        "n": 10
+      },
+      "mean_latency_s": {
+        "mean": 0.011892865318829876,
+        "ci95": 0.0037542975804029806,
+        "n": 10
+      },
+      "energy_j": {
+        "mean": 0.0012333653333333335,
+        "ci95": 0.000291303130308023,
+        "n": 10
+      },
+      "rejected": {
+        "mean": 0.0,
+        "ci95": 0.0,
+        "n": 10
+      },
+      "offered": {
+        "mean": 29.0,
+        "ci95": 0.0,
+        "n": 10
+      },
+      "dual_used": {
+        "mean": 0.0,
+        "ci95": 0.0,
+        "n": 10
+      },
+      "rs_used": {
+        "mean": 0.0,
+        "ci95": 0.0,
+        "n": 10
+      }
+    }
+  },
+  "agnostic_raw": [
+    {
+      "eMBB": {
+        "offered": 11,
+        "admitted": 11,
+        "rejected": 0,
+        "qos_success_rate": 1.0,
+        "delivered_rate": 1.0,
+        "mean_latency_s": 0.08074496149235276,
+        "energy_j": 0.04223283200000005,
+        "dual_used": 0,
+        "rs_used": 0
+      },
+      "URLLC": {
+        "offered": 58,
+        "admitted": 58,
+        "rejected": 0,
+        "qos_success_rate": 0.7413793103448276,
+        "delivered_rate": 0.9827586206896551,
+        "mean_latency_s": 0.01415957982105108,
+        "energy_j": 0.004393742222222222,
+        "dual_used": 0,
+        "rs_used": 0
+      },
+      "mMTC": {
+        "offered": 29,
+        "admitted": 29,
+        "rejected": 0,
+        "qos_success_rate": 1.0,
+        "delivered_rate": 1.0,
+        "mean_latency_s": 0.007483905037210583,
+        "energy_j": 0.0008882986666666667,
+        "dual_used": 0,
+        "rs_used": 0
+      }
+    },
+    {
+      "eMBB": {
+        "offered": 11,
+        "admitted": 11,
+        "rejected": 0,
+        "qos_success_rate": 1.0,
+        "delivered_rate": 1.0,
+        "mean_latency_s": 0.0753168775651853,
+        "energy_j": 0.04807257600000004,
+        "dual_used": 0,
+        "rs_used": 0
+      },
+      "URLLC": {
+        "offered": 58,
+        "admitted": 58,
+        "rejected": 0,
+        "qos_success_rate": 0.7586206896551724,
+        "delivered_rate": 0.9827586206896551,
+        "mean_latency_s": 0.012761364741241276,
+        "energy_j": 0.0060547982222222225,
+        "dual_used": 0,
+        "rs_used": 0
+      },
+      "mMTC": {
+        "offered": 29,
+        "admitted": 29,
+        "rejected": 0,
+        "qos_success_rate": 1.0,
+        "delivered_rate": 1.0,
+        "mean_latency_s": 0.015075844604754751,
+        "energy_j": 0.0015221546666666665,
+        "dual_used": 0,
+        "rs_used": 0
+      }
+    },
+    {
+      "eMBB": {
+        "offered": 12,
+        "admitted": 12,
+        "rejected": 0,
+        "qos_success_rate": 1.0,
+        "delivered_rate": 1.0,
+        "mean_latency_s": 0.06590745169931951,
+        "energy_j": 0.027017728000000026,
+        "dual_used": 0,
+        "rs_used": 0
+      },
+      "URLLC": {
+        "offered": 58,
+        "admitted": 58,
+        "rejected": 0,
+        "qos_success_rate": 0.7931034482758621,
+        "delivered_rate": 1.0,
+        "mean_latency_s": 0.01130370442396072,
+        "energy_j": 0.003033002666666666,
+        "dual_used": 0,
+        "rs_used": 0
+      },
+      "mMTC": {
+        "offered": 29,
+        "admitted": 29,
+        "rejected": 0,
+        "qos_success_rate": 1.0,
+        "delivered_rate": 1.0,
+        "mean_latency_s": 0.011198654663352466,
+        "energy_j": 0.0006238719999999998,
+        "dual_used": 0,
+        "rs_used": 0
+      }
+    },
+    {
+      "eMBB": {
+        "offered": 12,
+        "admitted": 12,
+        "rejected": 0,
+        "qos_success_rate": 1.0,
+        "delivered_rate": 1.0,
+        "mean_latency_s": 0.06477079147742199,
+        "energy_j": 0.034844672000000035,
+        "dual_used": 0,
+        "rs_used": 0
+      },
+      "URLLC": {
+        "offered": 58,
+        "admitted": 58,
+        "rejected": 0,
+        "qos_success_rate": 0.8103448275862069,
+        "delivered_rate": 1.0,
+        "mean_latency_s": 0.010441852241728463,
+        "energy_j": 0.003791537777777779,
+        "dual_used": 0,
+        "rs_used": 0
+      },
+      "mMTC": {
+        "offered": 29,
+        "admitted": 29,
+        "rejected": 0,
+        "qos_success_rate": 1.0,
+        "delivered_rate": 1.0,
+        "mean_latency_s": 0.02092575688424517,
+        "energy_j": 0.0011963733333333329,
+        "dual_used": 0,
+        "rs_used": 0
+      }
+    },
+    {
+      "eMBB": {
+        "offered": 12,
+        "admitted": 12,
+        "rejected": 0,
+        "qos_success_rate": 1.0,
+        "delivered_rate": 1.0,
+        "mean_latency_s": 0.058369362566181825,
+        "energy_j": 0.04516736000000005,
+        "dual_used": 0,
+        "rs_used": 0
+      },
+      "URLLC": {
+        "offered": 58,
+        "admitted": 58,
+        "rejected": 0,
+        "qos_success_rate": 0.6206896551724138,
+        "delivered_rate": 1.0,
+        "mean_latency_s": 0.025266921457089597,
+        "energy_j": 0.006600156444444449,
+        "dual_used": 0,
+        "rs_used": 0
+      },
+      "mMTC": {
+        "offered": 29,
+        "admitted": 29,
+        "rejected": 0,
+        "qos_success_rate": 1.0,
+        "delivered_rate": 1.0,
+        "mean_latency_s": 0.010600719740551224,
+        "energy_j": 0.001766229333333334,
+        "dual_used": 0,
+        "rs_used": 0
+      }
+    },
+    {
+      "eMBB": {
+        "offered": 12,
+        "admitted": 12,
+        "rejected": 0,
+        "qos_success_rate": 0.9166666666666666,
+        "delivered_rate": 0.9166666666666666,
+        "mean_latency_s": 0.09165586298674165,
+        "energy_j": 0.053977927111111185,
+        "dual_used": 0,
+        "rs_used": 0
+      },
+      "URLLC": {
+        "offered": 58,
+        "admitted": 58,
+        "rejected": 0,
+        "qos_success_rate": 0.7586206896551724,
+        "delivered_rate": 0.9482758620689655,
+        "mean_latency_s": 0.011182116132840763,
+        "energy_j": 0.005924302222222226,
+        "dual_used": 0,
+        "rs_used": 0
+      },
+      "mMTC": {
+        "offered": 29,
+        "admitted": 29,
+        "rejected": 0,
+        "qos_success_rate": 0.9655172413793104,
+        "delivered_rate": 0.9655172413793104,
+        "mean_latency_s": 0.013827571250774875,
+        "energy_j": 0.0014016213333333338,
+        "dual_used": 0,
+        "rs_used": 0
+      }
+    },
+    {
+      "eMBB": {
+        "offered": 12,
+        "admitted": 12,
+        "rejected": 0,
+        "qos_success_rate": 1.0,
+        "delivered_rate": 1.0,
+        "mean_latency_s": 0.047810740232327564,
+        "energy_j": 0.029986688000000022,
+        "dual_used": 0,
+        "rs_used": 0
+      },
+      "URLLC": {
+        "offered": 58,
+        "admitted": 58,
+        "rejected": 0,
+        "qos_success_rate": 0.8448275862068966,
+        "delivered_rate": 1.0,
+        "mean_latency_s": 0.009386998773539606,
+        "energy_j": 0.003567715555555558,
+        "dual_used": 0,
+        "rs_used": 0
+      },
+      "mMTC": {
+        "offered": 29,
+        "admitted": 29,
+        "rejected": 0,
+        "qos_success_rate": 1.0,
+        "delivered_rate": 1.0,
+        "mean_latency_s": 0.005339465719056704,
+        "energy_j": 0.0006073386666666669,
+        "dual_used": 0,
+        "rs_used": 0
+      }
+    },
+    {
+      "eMBB": {
+        "offered": 11,
+        "admitted": 11,
+        "rejected": 0,
+        "qos_success_rate": 1.0,
+        "delivered_rate": 1.0,
+        "mean_latency_s": 0.07110718283625933,
+        "energy_j": 0.06301017600000006,
+        "dual_used": 0,
+        "rs_used": 0
+      },
+      "URLLC": {
+        "offered": 58,
+        "admitted": 58,
+        "rejected": 0,
+        "qos_success_rate": 0.7931034482758621,
+        "delivered_rate": 1.0,
+        "mean_latency_s": 0.011305129585034674,
+        "energy_j": 0.007077781333333334,
+        "dual_used": 0,
+        "rs_used": 0
+      },
+      "mMTC": {
+        "offered": 29,
+        "admitted": 29,
+        "rejected": 0,
+        "qos_success_rate": 1.0,
+        "delivered_rate": 1.0,
+        "mean_latency_s": 0.005917392695082356,
+        "energy_j": 0.0015163733333333333,
+        "dual_used": 0,
+        "rs_used": 0
+      }
+    },
+    {
+      "eMBB": {
+        "offered": 12,
+        "admitted": 12,
+        "rejected": 0,
+        "qos_success_rate": 1.0,
+        "delivered_rate": 1.0,
+        "mean_latency_s": 0.05598863403501995,
+        "energy_j": 0.03806252800000004,
+        "dual_used": 0,
+        "rs_used": 0
+      },
+      "URLLC": {
+        "offered": 58,
+        "admitted": 58,
+        "rejected": 0,
+        "qos_success_rate": 0.7068965517241379,
+        "delivered_rate": 0.9655172413793104,
+        "mean_latency_s": 0.017652547166863455,
+        "energy_j": 0.004922083555555561,
+        "dual_used": 0,
+        "rs_used": 0
+      },
+      "mMTC": {
+        "offered": 29,
+        "admitted": 29,
+        "rejected": 0,
+        "qos_success_rate": 1.0,
+        "delivered_rate": 1.0,
+        "mean_latency_s": 0.01879532529254952,
+        "energy_j": 0.0012140799999999995,
+        "dual_used": 0,
+        "rs_used": 0
+      }
+    },
+    {
+      "eMBB": {
+        "offered": 11,
+        "admitted": 11,
+        "rejected": 0,
+        "qos_success_rate": 1.0,
+        "delivered_rate": 1.0,
+        "mean_latency_s": 0.07387007104930964,
+        "energy_j": 0.04545779200000005,
+        "dual_used": 0,
+        "rs_used": 0
+      },
+      "URLLC": {
+        "offered": 58,
+        "admitted": 58,
+        "rejected": 0,
+        "qos_success_rate": 0.7758620689655172,
+        "delivered_rate": 1.0,
+        "mean_latency_s": 0.01347193266362332,
+        "energy_j": 0.005704476444444448,
+        "dual_used": 0,
+        "rs_used": 0
+      },
+      "mMTC": {
+        "offered": 29,
+        "admitted": 29,
+        "rejected": 0,
+        "qos_success_rate": 1.0,
+        "delivered_rate": 1.0,
+        "mean_latency_s": 0.009764017300721108,
+        "energy_j": 0.0015973120000000007,
+        "dual_used": 0,
+        "rs_used": 0
+      }
+    }
+  ],
+  "aware": {
+    "eMBB": {
+      "qos_success_rate": {
+        "mean": 1.0,
+        "ci95": 0.0,
+        "n": 10
+      },
+      "delivered_rate": {
+        "mean": 1.0,
+        "ci95": 0.0,
+        "n": 10
+      },
+      "mean_latency_s": {
+        "mean": 0.07551622425050089,
+        "ci95": 0.011468984269350252,
+        "n": 10
+      },
+      "energy_j": {
+        "mean": 0.039924359111111155,
+        "ci95": 0.006759919650132386,
+        "n": 10
+      },
+      "rejected": {
+        "mean": 0.0,
+        "ci95": 0.0,
+        "n": 10
+      },
+      "offered": {
+        "mean": 11.6,
+        "ci95": 0.36940871779830736,
+        "n": 10
+      },
+      "dual_used": {
+        "mean": 0.0,
+        "ci95": 0.0,
+        "n": 10
+      },
+      "rs_used": {
+        "mean": 0.0,
+        "ci95": 0.0,
+        "n": 10
+      }
+    },
+    "URLLC": {
+      "qos_success_rate": {
+        "mean": 0.7724137931034483,
+        "ci95": 0.037590375549269466,
+        "n": 10
+      },
+      "delivered_rate": {
+        "mean": 0.7724137931034483,
+        "ci95": 0.037590375549269466,
+        "n": 10
+      },
+      "mean_latency_s": {
+        "mean": 0.00020644829622466424,
+        "ci95": 0.00011060918314773427,
+        "n": 10
+      },
+      "energy_j": {
+        "mean": 0.008114249244444448,
+        "ci95": 0.001389120339538745,
+        "n": 10
+      },
+      "rejected": {
+        "mean": 0.2,
+        "ci95": 0.3016209550472132,
+        "n": 10
+      },
+      "offered": {
+        "mean": 58.0,
+        "ci95": 0.0,
+        "n": 10
+      },
+      "dual_used": {
+        "mean": 0.0,
+        "ci95": 0.0,
+        "n": 10
+      },
+      "rs_used": {
+        "mean": 57.8,
+        "ci95": 0.3016209550472132,
+        "n": 10
+      }
+    },
+    "mMTC": {
+      "qos_success_rate": {
+        "mean": 0.9551724137931034,
+        "ci95": 0.02340162582262862,
+        "n": 10
+      },
+      "delivered_rate": {
+        "mean": 0.9551724137931034,
+        "ci95": 0.02340162582262862,
+        "n": 10
+      },
+      "mean_latency_s": {
+        "mean": 0.010146661416578594,
+        "ci95": 0.0038057194227110657,
+        "n": 10
+      },
+      "energy_j": {
+        "mean": 0.0007872448,
+        "ci95": 0.00012530339937735544,
+        "n": 10
+      },
+      "rejected": {
+        "mean": 0.1,
+        "ci95": 0.22621571628540993,
+        "n": 10
+      },
+      "offered": {
+        "mean": 29.0,
+        "ci95": 0.0,
+        "n": 10
+      },
+      "dual_used": {
+        "mean": 0.0,
+        "ci95": 0.0,
+        "n": 10
+      },
+      "rs_used": {
+        "mean": 0.0,
+        "ci95": 0.0,
+        "n": 10
+      }
+    }
+  },
+  "aware_raw": [
+    {
+      "eMBB": {
+        "offered": 11,
+        "admitted": 11,
+        "rejected": 0,
+        "qos_success_rate": 1.0,
+        "delivered_rate": 1.0,
+        "mean_latency_s": 0.07510100494015613,
+        "energy_j": 0.03799187200000005,
+        "dual_used": 0,
+        "rs_used": 0
+      },
+      "URLLC": {
+        "offered": 58,
+        "admitted": 57,
+        "rejected": 1,
+        "qos_success_rate": 0.7241379310344828,
+        "delivered_rate": 0.7241379310344828,
+        "mean_latency_s": 9.211435395488949e-05,
+        "energy_j": 0.008190464000000003,
+        "dual_used": 0,
+        "rs_used": 57
+      },
+      "mMTC": {
+        "offered": 29,
+        "admitted": 29,
+        "rejected": 0,
+        "qos_success_rate": 0.9655172413793104,
+        "delivered_rate": 0.9655172413793104,
+        "mean_latency_s": 0.0038914821064926497,
+        "energy_j": 0.0008200106666666666,
+        "dual_used": 0,
+        "rs_used": 0
+      }
+    },
+    {
+      "eMBB": {
+        "offered": 11,
+        "admitted": 11,
+        "rejected": 0,
+        "qos_success_rate": 1.0,
+        "delivered_rate": 1.0,
+        "mean_latency_s": 0.07731991498027325,
+        "energy_j": 0.042479808000000036,
+        "dual_used": 0,
+        "rs_used": 0
+      },
+      "URLLC": {
+        "offered": 58,
+        "admitted": 58,
+        "rejected": 0,
+        "qos_success_rate": 0.8103448275862069,
+        "delivered_rate": 0.8103448275862069,
+        "mean_latency_s": 0.00017723678337146722,
+        "energy_j": 0.008764010666666667,
+        "dual_used": 0,
+        "rs_used": 58
+      },
+      "mMTC": {
+        "offered": 29,
+        "admitted": 29,
+        "rejected": 0,
+        "qos_success_rate": 0.9310344827586207,
+        "delivered_rate": 0.9310344827586207,
+        "mean_latency_s": 0.00803799689577198,
+        "energy_j": 0.0008325333333333335,
+        "dual_used": 0,
+        "rs_used": 0
+      }
+    },
+    {
+      "eMBB": {
+        "offered": 12,
+        "admitted": 12,
+        "rejected": 0,
+        "qos_success_rate": 1.0,
+        "delivered_rate": 1.0,
+        "mean_latency_s": 0.06557411836150402,
+        "energy_j": 0.02499654400000002,
+        "dual_used": 0,
+        "rs_used": 0
+      },
+      "URLLC": {
+        "offered": 58,
+        "admitted": 58,
+        "rejected": 0,
+        "qos_success_rate": 0.7758620689655172,
+        "delivered_rate": 0.7758620689655172,
+        "mean_latency_s": 6.222745113943063e-05,
+        "energy_j": 0.005845219555555556,
+        "dual_used": 0,
+        "rs_used": 58
+      },
+      "mMTC": {
+        "offered": 29,
+        "admitted": 29,
+        "rejected": 0,
+        "qos_success_rate": 0.9310344827586207,
+        "delivered_rate": 0.9310344827586207,
+        "mean_latency_s": 0.008025254990571717,
+        "energy_j": 0.0005405866666666667,
+        "dual_used": 0,
+        "rs_used": 0
+      }
+    },
+    {
+      "eMBB": {
+        "offered": 12,
+        "admitted": 12,
+        "rejected": 0,
+        "qos_success_rate": 1.0,
+        "delivered_rate": 1.0,
+        "mean_latency_s": 0.06894302610084733,
+        "energy_j": 0.033869952000000036,
+        "dual_used": 0,
+        "rs_used": 0
+      },
+      "URLLC": {
+        "offered": 58,
+        "admitted": 58,
+        "rejected": 0,
+        "qos_success_rate": 0.8103448275862069,
+        "delivered_rate": 0.8103448275862069,
+        "mean_latency_s": 6.199646986681364e-05,
+        "energy_j": 0.005911800888888891,
+        "dual_used": 0,
+        "rs_used": 58
+      },
+      "mMTC": {
+        "offered": 29,
+        "admitted": 29,
+        "rejected": 0,
+        "qos_success_rate": 0.9310344827586207,
+        "delivered_rate": 0.9310344827586207,
+        "mean_latency_s": 0.018176167051075807,
+        "energy_j": 0.0007602773333333335,
+        "dual_used": 0,
+        "rs_used": 0
+      }
+    },
+    {
+      "eMBB": {
+        "offered": 12,
+        "admitted": 12,
+        "rejected": 0,
+        "qos_success_rate": 1.0,
+        "delivered_rate": 1.0,
+        "mean_latency_s": 0.08157802929250935,
+        "energy_j": 0.043689984000000064,
+        "dual_used": 0,
+        "rs_used": 0
+      },
+      "URLLC": {
+        "offered": 58,
+        "admitted": 58,
+        "rejected": 0,
+        "qos_success_rate": 0.6896551724137931,
+        "delivered_rate": 0.6896551724137931,
+        "mean_latency_s": 0.0004914969659381485,
+        "energy_j": 0.008002993777777778,
+        "dual_used": 0,
+        "rs_used": 58
+      },
+      "mMTC": {
+        "offered": 29,
+        "admitted": 29,
+        "rejected": 0,
+        "qos_success_rate": 1.0,
+        "delivered_rate": 1.0,
+        "mean_latency_s": 0.0149345900455236,
+        "energy_j": 0.0008078933333333331,
+        "dual_used": 0,
+        "rs_used": 0
+      }
+    },
+    {
+      "eMBB": {
+        "offered": 12,
+        "admitted": 12,
+        "rejected": 0,
+        "qos_success_rate": 1.0,
+        "delivered_rate": 1.0,
+        "mean_latency_s": 0.11625421567005052,
+        "energy_j": 0.05273600711111116,
+        "dual_used": 0,
+        "rs_used": 0
+      },
+      "URLLC": {
+        "offered": 58,
+        "admitted": 58,
+        "rejected": 0,
+        "qos_success_rate": 0.7413793103448276,
+        "delivered_rate": 0.7413793103448276,
+        "mean_latency_s": 0.0001872160449744522,
+        "energy_j": 0.008384291555555564,
+        "dual_used": 0,
+        "rs_used": 58
+      },
+      "mMTC": {
+        "offered": 29,
+        "admitted": 29,
+        "rejected": 0,
+        "qos_success_rate": 0.9310344827586207,
+        "delivered_rate": 0.9310344827586207,
+        "mean_latency_s": 0.01203846697735329,
+        "energy_j": 0.0007807146666666666,
+        "dual_used": 0,
+        "rs_used": 0
+      }
+    },
+    {
+      "eMBB": {
+        "offered": 12,
+        "admitted": 12,
+        "rejected": 0,
+        "qos_success_rate": 1.0,
+        "delivered_rate": 1.0,
+        "mean_latency_s": 0.05616236171903136,
+        "energy_j": 0.028470336000000016,
+        "dual_used": 0,
+        "rs_used": 0
+      },
+      "URLLC": {
+        "offered": 58,
+        "admitted": 58,
+        "rejected": 0,
+        "qos_success_rate": 0.8620689655172413,
+        "delivered_rate": 0.8620689655172413,
+        "mean_latency_s": 0.0001580704647175768,
+        "energy_j": 0.007410005333333341,
+        "dual_used": 0,
+        "rs_used": 58
+      },
+      "mMTC": {
+        "offered": 29,
+        "admitted": 28,
+        "rejected": 1,
+        "qos_success_rate": 0.9310344827586207,
+        "delivered_rate": 0.9310344827586207,
+        "mean_latency_s": 2.8326538913356655e-05,
+        "energy_j": 0.0005629866666666668,
+        "dual_used": 0,
+        "rs_used": 0
+      }
+    },
+    {
+      "eMBB": {
+        "offered": 11,
+        "admitted": 11,
+        "rejected": 0,
+        "qos_success_rate": 1.0,
+        "delivered_rate": 1.0,
+        "mean_latency_s": 0.06710718280432677,
+        "energy_j": 0.054368320000000074,
+        "dual_used": 0,
+        "rs_used": 0
+      },
+      "URLLC": {
+        "offered": 58,
+        "admitted": 58,
+        "rejected": 0,
+        "qos_success_rate": 0.8103448275862069,
+        "delivered_rate": 0.8103448275862069,
+        "mean_latency_s": 0.0003935216223179331,
+        "energy_j": 0.012851420444444449,
+        "dual_used": 0,
+        "rs_used": 58
+      },
+      "mMTC": {
+        "offered": 29,
+        "admitted": 29,
+        "rejected": 0,
+        "qos_success_rate": 1.0,
+        "delivered_rate": 1.0,
+        "mean_latency_s": 0.01122730044960779,
+        "energy_j": 0.0011849599999999997,
+        "dual_used": 0,
+        "rs_used": 0
+      }
+    },
+    {
+      "eMBB": {
+        "offered": 12,
+        "admitted": 12,
+        "rejected": 0,
+        "qos_success_rate": 1.0,
+        "delivered_rate": 1.0,
+        "mean_latency_s": 0.07050802652728481,
+        "energy_j": 0.037540160000000045,
+        "dual_used": 0,
+        "rs_used": 0
+      },
+      "URLLC": {
+        "offered": 58,
+        "admitted": 58,
+        "rejected": 0,
+        "qos_success_rate": 0.7241379310344828,
+        "delivered_rate": 0.7241379310344828,
+        "mean_latency_s": 7.846701575603674e-05,
+        "energy_j": 0.007450474666666672,
+        "dual_used": 0,
+        "rs_used": 58
+      },
+      "mMTC": {
+        "offered": 29,
+        "admitted": 29,
+        "rejected": 0,
+        "qos_success_rate": 0.9310344827586207,
+        "delivered_rate": 0.9310344827586207,
+        "mean_latency_s": 0.012034017612991676,
+        "energy_j": 0.0007560746666666669,
+        "dual_used": 0,
+        "rs_used": 0
+      }
+    },
+    {
+      "eMBB": {
+        "offered": 11,
+        "admitted": 11,
+        "rejected": 0,
+        "qos_success_rate": 1.0,
+        "delivered_rate": 1.0,
+        "mean_latency_s": 0.0766143621090253,
+        "energy_j": 0.043100608000000054,
+        "dual_used": 0,
+        "rs_used": 0
+      },
+      "URLLC": {
+        "offered": 58,
+        "admitted": 57,
+        "rejected": 1,
+        "qos_success_rate": 0.7758620689655172,
+        "delivered_rate": 0.7758620689655172,
+        "mean_latency_s": 0.0003621357902098943,
+        "energy_j": 0.008331811555555561,
+        "dual_used": 0,
+        "rs_used": 57
+      },
+      "mMTC": {
+        "offered": 29,
+        "admitted": 29,
+        "rejected": 0,
+        "qos_success_rate": 1.0,
+        "delivered_rate": 1.0,
+        "mean_latency_s": 0.013073011497484074,
+        "energy_j": 0.0008264106666666666,
+        "dual_used": 0,
+        "rs_used": 0
+      }
+    }
+  ],
+  "paired_aware_minus_agnostic": {
+    "eMBB": {
+      "diff_qos_success": 0.008333333333333337,
+      "ci95": 0.018851309690450836,
+      "n_pairs": 10,
+      "significant": false
+    },
+    "URLLC": {
+      "diff_qos_success": 0.01206896551724137,
+      "ci95": 0.02100360196829161,
+      "n_pairs": 10,
+      "significant": false
+    },
+    "mMTC": {
+      "diff_qos_success": -0.0413793103448276,
+      "ci95": 0.022667849350086675,
+      "n_pairs": 10,
+      "significant": true
+    }
+  }
+}

@@ -1,0 +1,31 @@
+# RAHYX-6G Phase 5 — Task 2: external baseline investigation (2026-12-05)
+
+**Outcome: no fair, independent external baseline could be implemented. None was fabricated.** The comparison remains relative to the project's own controller D (and, in earlier phases, its in-house variants A–C). The paper must say so, and its claims must be worded as "relative to D in this simulator".
+
+## 1. What a defensible baseline must satisfy (task criteria)
+(a) a clearly documented algorithm; (b) assumptions compatible with the simulator (multi-hop, bursty links, malicious/failed relays, ARQ rounds, FEC groups, energy accounting); (c) a reproducible implementation that does not require changing the unchanged simulation modules; (d) comparison conditions a reviewer would accept (same offered load, same feedback information, same metrics).
+
+## 2. What the simulator's transport can express (read from `modules/rahyx6g/transport.py`, `controller.py`)
+A transfer uses, per decision round, **one route plus optionally one node-disjoint second route** (`routes = [route] + [route2]` when `dual`), packet size ∈ {256, 512, 1024} B, an XOR parity group, and selective-repeat ARQ rounds. There is no fractional flow splitting over many paths, no per-packet path scheduling across more than two paths, and no network coding beyond the XOR group. Reproducing an algorithm that needs more would require **changing the transport**, which the project rules forbid and which would also make the comparison a statement about a new simulator.
+
+## 3. Candidates examined
+| candidate | documented algorithm? | what I actually read | assumption fit | implementable without changing the transport? | decision |
+|---|---|---|---|---|---|
+| **Capillary multipath routing + FEC** (Gabrielyan, ICCCAS'06; arXiv:cs/0607077; Gabrielyan & Hersch, ICDT'06) | Yes: iterative LP that minimises the maximal link load layer by layer, bottleneck hunting (§II of the paper), rated by the ROR metric (§III) | **Full text of the 5-page arXiv version of cs/0607077** (read in this phase). Not the ICDT paper | Streaming with sender-side FEC against *non-simultaneous link failures*; evaluated by ROR on random-walk MANET snapshots, not by delivery/energy; no ARQ, no malicious relays, no trust, no energy objective | **No.** The pattern splits traffic fractionally over many links; our transport sends on at most two routes. The *first layer* (equal split over two paths) is exactly the dual-path option D already contains, so it would not be an independent baseline | not implemented; blocker: transport expressiveness + assumption mismatch |
+| **Spread FEC scheduling** (Kurant, INFOCOM 2009 / IEEE JSAC 2011; arXiv:0901.1479) | Yes, but it is a *packet-scheduling rule over given paths* exploiting propagation-time differences | first pages of the arXiv version only (Phase 4); **the published JSAC/INFOCOM text was not accessible** | the gain depends on path propagation-time differences of 10–100 ms; our links have modelled delay but the transport schedules packets by round, not by per-path timed spreading | **No** without adding per-path packet scheduling to the transport | not implemented; I did not read enough to reproduce the algorithm faithfully |
+| **Joint scheduling and coding over parallel links** (Bedin, Chiariotti, Zanella, IEEE IoT Mag. 2022; arXiv:2208.11978) | Yes: MDP over parallel links | first pages of the arXiv version (Phase 4) | *parallel links with known statistics*, no multi-hop routes, no relays, no trust | **No**: the model is a different network abstraction (parallel links, not routes) | not implemented; model mismatch |
+| **Watchdog / pathrater** (Marti et al., MobiCom 2000) | Yes in the paper; **only metadata read here** (Crossref) | metadata only | routing-only misbehaviour handling; no redundancy | would give a *routing-only* baseline; D already contains watchdog-style observation (`transport.py`: relay drops observed by the previous hop) and trust-weighted routing | not implemented: the study's question is joint vs sequential route-and-redundancy selection, and a routing-only baseline answers a different question; I have not read the paper in full, so I could not claim fidelity |
+| **Standard routing protocols (AODV, OLSR) in ns-3** | Yes (RFCs/ns-3 models) | not applicable | MANET routing; ns-3 gives different link/PHY/MAC models | **No**: ns-3 is not installed in the project environment, and a re-implementation of the whole experiment in ns-3 is a separate study, not a baseline | not done; named as the principal future-work item |
+| **In-house variants A, B, C** (shortest/trust routing × static/adaptive redundancy; `controller.make_policy`) | the project's own definitions | code | fully compatible | yes, but **not independent**: same authors, same code, same information | already in Phase 2 results as references; not presented as external |
+
+## 4. Why not a "simple" substitute
+A static multipath-plus-fixed-FEC controller (say, two disjoint paths with a fixed XOR group) *could* be coded in a few lines, but it would be my own construction, not a documented published algorithm, and it would be weaker than D by design (D adapts redundancy and routes). Reporting a win over it would add no evidence and would risk being read as a comparison with the literature. **It was not built.**
+
+## 5. Consequences for the paper
+* The manuscript must state that all comparisons are against D (and A–C from Phase 2), that D is the authors' own controller, and that **no independent published scheme was reproduced**; therefore the paper cannot say the method "outperforms the state of the art".
+* The related-work section may cite R5–R8 (multipath + FEC) as context only.
+
+## 6. What would make an external comparison possible (not done)
+1. Extend the transport to fractional multipath splitting and per-packet path scheduling **as a separate, documented extension**, then implement capillary-routing patterns and Kurant's scheduler from the full published texts with their own parameter choices, and verify each against the figures reported in the source papers before using it as a baseline.
+2. Or re-implement the study in ns-3 with AODV/OLSR plus a published coding scheme.
+3. Full-text reading of R5–R8 and Marti et al. is a prerequisite; this requires publisher access that was not available here.

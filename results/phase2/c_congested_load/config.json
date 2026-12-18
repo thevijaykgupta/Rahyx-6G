@@ -1,0 +1,89 @@
+{
+ "name": "c_congested_load",
+ "split": "eval",
+ "scenarios": [
+  "congested",
+  "competing_flows"
+ ],
+ "seeds": [
+  300,
+  301,
+  302,
+  303,
+  304,
+  305,
+  306,
+  307,
+  308,
+  309,
+  310,
+  311,
+  312,
+  313,
+  314,
+  315,
+  316,
+  317,
+  318,
+  319,
+  320,
+  321,
+  322,
+  323,
+  324,
+  325,
+  326,
+  327,
+  328,
+  329
+ ],
+ "configs": [
+  "D",
+  "U-noUQ",
+  "U-full"
+ ],
+ "targets": [
+  0.99
+ ],
+ "phy": false,
+ "extra_kwargs": {
+  "interval_s": 1.0,
+  "n_messages": 24
+ },
+ "uq_default": {
+  "alpha": 0.1,
+  "gamma": 0.01,
+  "q": 0.01,
+  "cal_window": 30,
+  "min_cal": 8,
+  "fallback_width": 0.05,
+  "window_s": 2.0,
+  "min_obs": 3
+ },
+ "n_runs": 180,
+ "errors": 0,
+ "wall_s": 36.0,
+ "python": "3.10.11",
+ "argv": [
+  "experiments/phase2/run_experiment.py",
+  "--name",
+  "c_congested_load",
+  "--split",
+  "eval",
+  "--seed-base",
+  "300",
+  "--seeds",
+  "30",
+  "--scenarios",
+  "congested",
+  "competing_flows",
+  "--configs",
+  "D",
+  "U-noUQ",
+  "U-full",
+  "--kw",
+  "{\"interval_s\": 1.0, \"n_messages\": 24}",
+  "--procs",
+  "5"
+ ]
+}

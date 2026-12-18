@@ -1,0 +1,44 @@
+{
+  "cpu_encoder_ms": 3.098374500114005,
+  "cpu_decoder_ms": 0.7942624999850523,
+  "block4_decode_ms": 1.1962119996314868,
+  "redundancy": {
+    "block1|5B": {
+      "frame_bits": 104,
+      "slots": 4096,
+      "repetitions": 39,
+      "pixels_per_frame_bit": 39.38461538461539
+    },
+    "block1|20B": {
+      "frame_bits": 224,
+      "slots": 4096,
+      "repetitions": 18,
+      "pixels_per_frame_bit": 18.285714285714285
+    },
+    "block2|5B": {
+      "frame_bits": 104,
+      "slots": 1024,
+      "repetitions": 9,
+      "pixels_per_frame_bit": 39.38461538461539
+    },
+    "block2|20B": {
+      "frame_bits": 224,
+      "slots": 1024,
+      "repetitions": 4,
+      "pixels_per_frame_bit": 18.285714285714285
+    },
+    "block4|5B": {
+      "frame_bits": 104,
+      "slots": 256,
+      "repetitions": 2,
+      "pixels_per_frame_bit": 39.38461538461539
+    },
+    "block4|20B": {
+      "frame_bits": 224,
+      "slots": 256,
+      "repetitions": 1,
+      "pixels_per_frame_bit": 18.285714285714285
+    }
+  },
+  "note": "CPU, batch 1, same architecture for baseline and fine-tuned models"
+}

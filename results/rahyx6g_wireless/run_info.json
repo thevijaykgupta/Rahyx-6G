@@ -1,0 +1,67 @@
+{
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "messages_per_run": 16,
+  "cells": [
+    [
+      "ge_baseline",
+      "D"
+    ],
+    [
+      "phy_omni",
+      "D"
+    ],
+    [
+      "phy_mimo",
+      "D"
+    ],
+    [
+      "phy_mimo_blocked",
+      "D"
+    ],
+    [
+      "phy_mimo_ris",
+      "D"
+    ],
+    [
+      "thz_noris",
+      "D"
+    ],
+    [
+      "thz_ris",
+      "D"
+    ],
+    [
+      "mobility_fixed_beam",
+      "D"
+    ],
+    [
+      "mobility_tracking",
+      "D"
+    ],
+    [
+      "mobility_ideal",
+      "D"
+    ],
+    [
+      "integrated",
+      "A"
+    ],
+    [
+      "integrated",
+      "D"
+    ]
+  ],
+  "elapsed_s": 468.3,
+  "payload": "password-encrypted text, CNN-embedded (best_*) in BOSSBase test covers, PNG"
+}

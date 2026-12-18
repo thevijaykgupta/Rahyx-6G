@@ -1,0 +1,206 @@
+{
+  "phy_mimo|D - phy_omni|D": {
+    "label": "MIMO beamforming vs single antenna",
+    "e2e": {
+      "diff": 0.95,
+      "ci95": 0.02827696453567624,
+      "n_pairs": 10,
+      "significant": true
+    },
+    "pdr": {
+      "diff": 0.9632089132237158,
+      "ci95": 0.030963051599896232,
+      "n_pairs": 10,
+      "significant": true
+    },
+    "energy_mj": {
+      "diff": 3.454459033333336,
+      "ci95": 0.25624654304986244,
+      "n_pairs": 10,
+      "significant": true
+    }
+  },
+  "phy_mimo_ris|D - phy_mimo_blocked|D": {
+    "label": "RIS vs no RIS (28 GHz, blocked cut)",
+    "e2e": {
+      "diff": 0.78125,
+      "ci95": 0.12513422126783655,
+      "n_pairs": 10,
+      "significant": true
+    },
+    "pdr": {
+      "diff": 0.6351368273757364,
+      "ci95": 0.09615499480294282,
+      "n_pairs": 10,
+      "significant": true
+    },
+    "energy_mj": {
+      "diff": 0.04281138888889826,
+      "ci95": 0.6943990566162206,
+      "n_pairs": 10,
+      "significant": false
+    },
+    "latency_ms": {
+      "diff": -916.8925085333331,
+      "ci95": 10921.11371611617,
+      "n_pairs": 2,
+      "significant": false
+    },
+    "mean_sinr_db": {
+      "diff": -1.601057120158028,
+      "ci95": 0.8311590086576166,
+      "n_pairs": 10,
+      "significant": true
+    },
+    "goodput_mbps": {
+      "diff": 0.9947153221355604,
+      "ci95": 4.138949965185645,
+      "n_pairs": 2,
+      "significant": false
+    }
+  },
+  "thz_ris|D - thz_noris|D": {
+    "label": "RIS vs no RIS (300 GHz, blocked cut)",
+    "e2e": {
+      "diff": 0.80625,
+      "ci95": 0.05752739004147693,
+      "n_pairs": 10,
+      "significant": true
+    },
+    "pdr": {
+      "diff": 0.7399943663362781,
+      "ci95": 0.11356706560363311,
+      "n_pairs": 10,
+      "significant": true
+    },
+    "energy_mj": {
+      "diff": 0.0036576417777775235,
+      "ci95": 0.05473962615615473,
+      "n_pairs": 10,
+      "significant": false
+    },
+    "mean_sinr_db": {
+      "diff": -0.16510979118314725,
+      "ci95": 0.48402876757910634,
+      "n_pairs": 10,
+      "significant": false
+    }
+  },
+  "mobility_tracking|D - mobility_fixed_beam|D": {
+    "label": "beam tracking vs fixed beam",
+    "e2e": {
+      "diff": 0.35,
+      "ci95": 0.08740992710484109,
+      "n_pairs": 10,
+      "significant": true
+    },
+    "pdr": {
+      "diff": 0.2710416218457249,
+      "ci95": 0.06976452800134737,
+      "n_pairs": 10,
+      "significant": true
+    },
+    "energy_mj": {
+      "diff": -2.1881316999999934,
+      "ci95": 1.2315835908222532,
+      "n_pairs": 10,
+      "significant": true
+    },
+    "latency_ms": {
+      "diff": -649.1708846926675,
+      "ci95": 409.77049626779404,
+      "n_pairs": 10,
+      "significant": true
+    },
+    "mean_sinr_db": {
+      "diff": 0.2888883539553973,
+      "ci95": 0.2602925087688766,
+      "n_pairs": 10,
+      "significant": true
+    },
+    "goodput_mbps": {
+      "diff": 0.10525541319321463,
+      "ci95": 0.252972724576652,
+      "n_pairs": 10,
+      "significant": false
+    }
+  },
+  "mobility_ideal|D - mobility_tracking|D": {
+    "label": "genie beams vs tracking (tracking loss)",
+    "e2e": {
+      "diff": 0.0,
+      "ci95": 0.021076404966374283,
+      "n_pairs": 10,
+      "significant": false
+    },
+    "pdr": {
+      "diff": 0.16084172785882472,
+      "ci95": 0.024049264759390076,
+      "n_pairs": 10,
+      "significant": true
+    },
+    "energy_mj": {
+      "diff": -1.2744141666666668,
+      "ci95": 0.46761368726619745,
+      "n_pairs": 10,
+      "significant": true
+    },
+    "latency_ms": {
+      "diff": -41.104768807621134,
+      "ci95": 7.696784834465041,
+      "n_pairs": 10,
+      "significant": true
+    },
+    "mean_sinr_db": {
+      "diff": 0.18615960650933233,
+      "ci95": 0.15614722067452055,
+      "n_pairs": 10,
+      "significant": true
+    },
+    "goodput_mbps": {
+      "diff": 0.5136830674155781,
+      "ci95": 0.18095246678004767,
+      "n_pairs": 10,
+      "significant": true
+    }
+  },
+  "integrated|D - integrated|A": {
+    "label": "joint controller vs baseline policy, integrated wireless",
+    "e2e": {
+      "diff": 0.39375,
+      "ci95": 0.1135977169013837,
+      "n_pairs": 10,
+      "significant": true
+    },
+    "pdr": {
+      "diff": 0.1884903356768299,
+      "ci95": 0.08195059427589615,
+      "n_pairs": 10,
+      "significant": true
+    },
+    "energy_mj": {
+      "diff": 15.514675699115315,
+      "ci95": 9.198355421506411,
+      "n_pairs": 10,
+      "significant": true
+    },
+    "latency_ms": {
+      "diff": 210.5155083666926,
+      "ci95": 160.89117681875953,
+      "n_pairs": 10,
+      "significant": true
+    },
+    "mean_sinr_db": {
+      "diff": -0.2677959622471565,
+      "ci95": 0.6798795189615051,
+      "n_pairs": 10,
+      "significant": false
+    },
+    "goodput_mbps": {
+      "diff": 0.24030676653776384,
+      "ci95": 0.11470126262692025,
+      "n_pairs": 10,
+      "significant": true
+    }
+  }
+}

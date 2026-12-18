@@ -1,0 +1,64 @@
+{
+ "name": "d1_fallback_dense",
+ "scenarios": [
+  "good_low",
+  "grey_hole",
+  "congested",
+  "sudden_degradation"
+ ],
+ "seeds": [
+  400,
+  401,
+  402,
+  403,
+  404,
+  405,
+  406,
+  407,
+  408,
+  409
+ ],
+ "configs": [
+  "U-full"
+ ],
+ "targets": [
+  0.99
+ ],
+ "extra_kwargs": {
+  "interval_s": 0.5
+ },
+ "diag": true,
+ "n_runs": 40,
+ "errors": 0,
+ "wall_s": 9.6,
+ "uq_default": {
+  "alpha": 0.1,
+  "gamma": 0.01,
+  "q": 0.01,
+  "cal_window": 30,
+  "min_cal": 8,
+  "fallback_width": 0.05,
+  "window_s": 2.0,
+  "min_obs": 3
+ },
+ "python": "3.10.11",
+ "argv": [
+  "experiments/phase3/run_experiment3.py",
+  "--name",
+  "d1_fallback_dense",
+  "--seeds",
+  "400:410",
+  "--scenarios",
+  "good_low",
+  "grey_hole",
+  "congested",
+  "sudden_degradation",
+  "--configs",
+  "U-full",
+  "--diag",
+  "--kw",
+  "{\"interval_s\": 0.5}",
+  "--procs",
+  "8"
+ ]
+}

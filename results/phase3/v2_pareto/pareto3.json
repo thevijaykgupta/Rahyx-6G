@@ -1,0 +1,130 @@
+{
+ "points": {
+  "U-noUQ-meanTrust@0.9": {
+   "delivery": 0.8839285714285714,
+   "energy_per_offered_msg": 1.172800738095239
+  },
+  "U-noUQ-meanTrust@0.95": {
+   "delivery": 0.9013392857142858,
+   "energy_per_offered_msg": 1.1979200619047625
+  },
+  "U-noUQ-meanTrust@0.99": {
+   "delivery": 0.915922619047619,
+   "energy_per_offered_msg": 1.2493331523809534
+  },
+  "U-noUQ-meanTrust@0.999": {
+   "delivery": 0.9238095238095237,
+   "energy_per_offered_msg": 1.4061569738095243
+  },
+  "U-noUQ-meanTrust@0.9999": {
+   "delivery": 0.9242559523809522,
+   "energy_per_offered_msg": 1.5160057095238095
+  },
+  "D@0.9": {
+   "delivery": 0.8656249999999999,
+   "energy_per_offered_msg": 1.1475810714285717
+  },
+  "D@0.95": {
+   "delivery": 0.8776785714285716,
+   "energy_per_offered_msg": 1.173744869047619
+  },
+  "D@0.99": {
+   "delivery": 0.8955357142857144,
+   "energy_per_offered_msg": 1.20914740952381
+  },
+  "D@0.999": {
+   "delivery": 0.9059523809523807,
+   "energy_per_offered_msg": 1.3540679142857146
+  },
+  "D@0.9999": {
+   "delivery": 0.9026785714285712,
+   "energy_per_offered_msg": 1.4500209238095236
+  }
+ },
+ "matched": [
+  {
+   "point": "U-noUQ-meanTrust@0.9",
+   "delivery": 0.8839285714285714,
+   "energy": 1.172800738095239,
+   "b_delivery_at_same_energy": 0.8772436135513499,
+   "delivery_gain": 0.0066849578772214535,
+   "gain_ci95": [
+    -0.003740225955183362,
+    0.015347662857174111
+   ],
+   "n_boot_inside_range": 500,
+   "b_energy_at_same_delivery": 1.1861357582142855,
+   "energy_saving_at_matched_delivery": 0.013335020119046526,
+   "saving_ci95": [
+    -0.00786601690032958,
+    0.03953917739317761
+   ],
+   "n_boot_saving": 500
+  },
+  {
+   "point": "U-noUQ-meanTrust@0.95",
+   "delivery": 0.9013392857142858,
+   "energy": 1.1979200619047625,
+   "b_delivery_at_same_energy": 0.8898726079762967,
+   "delivery_gain": 0.01146667773798904,
+   "gain_ci95": [
+    -0.0007939827506463936,
+    0.020223485203914763
+   ],
+   "n_boot_inside_range": 500,
+   "b_energy_at_same_delivery": 1.326895319642862,
+   "energy_saving_at_matched_delivery": 0.12897525773809937,
+   "saving_ci95": [
+    -0.0020394550194802407,
+    0.16337501166666601
+   ],
+   "n_boot_saving": 404
+  },
+  {
+   "point": "U-noUQ-meanTrust@0.99",
+   "delivery": 0.915922619047619,
+   "energy": 1.2493331523809534,
+   "b_delivery_at_same_energy": 0.8984242046948734,
+   "delivery_gain": 0.017498414352745573,
+   "gain_ci95": [
+    0.011957886636106007,
+    0.02277564204295748
+   ],
+   "n_boot_inside_range": 500,
+   "b_energy_at_same_delivery": null,
+   "energy_saving_at_matched_delivery": null,
+   "saving_ci95": null,
+   "n_boot_saving": 3
+  },
+  {
+   "point": "U-noUQ-meanTrust@0.999",
+   "delivery": 0.9238095238095237,
+   "energy": 1.4061569738095243,
+   "b_delivery_at_same_energy": 0.9059523809523807,
+   "delivery_gain": 0.017857142857143016,
+   "gain_ci95": [
+    0.011975446428571629,
+    0.023618467681433886
+   ],
+   "n_boot_inside_range": 500,
+   "b_energy_at_same_delivery": null,
+   "energy_saving_at_matched_delivery": null,
+   "saving_ci95": null,
+   "n_boot_saving": 0
+  },
+  {
+   "point": "U-noUQ-meanTrust@0.9999",
+   "delivery": 0.9242559523809522,
+   "energy": 1.5160057095238095,
+   "b_delivery_at_same_energy": null,
+   "delivery_gain": null,
+   "gain_ci95": null,
+   "n_boot_inside_range": 0,
+   "b_energy_at_same_delivery": null,
+   "energy_saving_at_matched_delivery": null,
+   "saving_ci95": null,
+   "n_boot_saving": 0
+  }
+ ],
+ "n_targets_with_gain_ci_lower_gt0": 2
+}

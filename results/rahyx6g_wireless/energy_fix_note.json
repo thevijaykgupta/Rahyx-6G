@@ -1,0 +1,28 @@
+{
+  "date": "2026-11",
+  "rerun_cells": [
+    [
+      "integrated",
+      "A"
+    ],
+    [
+      "integrated",
+      "D"
+    ]
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "messages": 16,
+  "change": "unified airtime energy model for all links (satellite P_tx 33 dBm); congestion drops cost 0",
+  "non_energy_columns_reproduced_exactly": true
+}

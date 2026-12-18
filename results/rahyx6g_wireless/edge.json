@@ -1,0 +1,187 @@
+{
+  "measured_task_s": 0.11905231999699026,
+  "task_cycles": 357156959.9909708,
+  "input_bits": 63848,
+  "scenarios": [
+    {
+      "device": "IoT (mMTC, 0.1 GHz)",
+      "uplink_mbps": 5,
+      "near_edge_load": 0.0,
+      "choice": "edge-near",
+      "latency_s": 0.03462744799954855,
+      "local_latency_s": 3.571569599909708,
+      "energy_j": 0.011066986666666667,
+      "local_energy_j": 0.003571569599909708
+    },
+    {
+      "device": "IoT (mMTC, 0.1 GHz)",
+      "uplink_mbps": 5,
+      "near_edge_load": 0.5,
+      "choice": "edge-far",
+      "latency_s": 0.0429740845711706,
+      "local_latency_s": 3.571569599909708,
+      "energy_j": 0.011066986666666667,
+      "local_energy_j": 0.003571569599909708
+    },
+    {
+      "device": "IoT (mMTC, 0.1 GHz)",
+      "uplink_mbps": 5,
+      "near_edge_load": 0.9,
+      "choice": "edge-far",
+      "latency_s": 0.0429740845711706,
+      "local_latency_s": 3.571569599909708,
+      "energy_j": 0.011066986666666667,
+      "local_energy_j": 0.003571569599909708
+    },
+    {
+      "device": "IoT (mMTC, 0.1 GHz)",
+      "uplink_mbps": 50,
+      "near_edge_load": 0.0,
+      "choice": "edge-near",
+      "latency_s": 0.02313480799954854,
+      "local_latency_s": 3.571569599909708,
+      "energy_j": 0.0011066986666666667,
+      "local_energy_j": 0.003571569599909708
+    },
+    {
+      "device": "IoT (mMTC, 0.1 GHz)",
+      "uplink_mbps": 50,
+      "near_edge_load": 0.5,
+      "choice": "edge-far",
+      "latency_s": 0.031481444571170594,
+      "local_latency_s": 3.571569599909708,
+      "energy_j": 0.0011066986666666667,
+      "local_energy_j": 0.003571569599909708
+    },
+    {
+      "device": "IoT (mMTC, 0.1 GHz)",
+      "uplink_mbps": 50,
+      "near_edge_load": 0.9,
+      "choice": "edge-far",
+      "latency_s": 0.031481444571170594,
+      "local_latency_s": 3.571569599909708,
+      "energy_j": 0.0011066986666666667,
+      "local_energy_j": 0.003571569599909708
+    },
+    {
+      "device": "IoT (mMTC, 0.1 GHz)",
+      "uplink_mbps": 500,
+      "near_edge_load": 0.0,
+      "choice": "edge-near",
+      "latency_s": 0.02198554399954854,
+      "local_latency_s": 3.571569599909708,
+      "energy_j": 0.00011066986666666668,
+      "local_energy_j": 0.003571569599909708
+    },
+    {
+      "device": "IoT (mMTC, 0.1 GHz)",
+      "uplink_mbps": 500,
+      "near_edge_load": 0.5,
+      "choice": "edge-far",
+      "latency_s": 0.030332180571170597,
+      "local_latency_s": 3.571569599909708,
+      "energy_j": 0.00011066986666666668,
+      "local_energy_j": 0.003571569599909708
+    },
+    {
+      "device": "IoT (mMTC, 0.1 GHz)",
+      "uplink_mbps": 500,
+      "near_edge_load": 0.9,
+      "choice": "edge-far",
+      "latency_s": 0.030332180571170597,
+      "local_latency_s": 3.571569599909708,
+      "energy_j": 0.00011066986666666668,
+      "local_energy_j": 0.003571569599909708
+    },
+    {
+      "device": "smartphone (2 GHz)",
+      "uplink_mbps": 5,
+      "near_edge_load": 0.0,
+      "choice": "edge-near",
+      "latency_s": 0.03462744799954855,
+      "local_latency_s": 0.1785784799954854,
+      "energy_j": 0.011066986666666667,
+      "local_energy_j": 1.4286278399638832
+    },
+    {
+      "device": "smartphone (2 GHz)",
+      "uplink_mbps": 5,
+      "near_edge_load": 0.5,
+      "choice": "edge-far",
+      "latency_s": 0.0429740845711706,
+      "local_latency_s": 0.1785784799954854,
+      "energy_j": 0.011066986666666667,
+      "local_energy_j": 1.4286278399638832
+    },
+    {
+      "device": "smartphone (2 GHz)",
+      "uplink_mbps": 5,
+      "near_edge_load": 0.9,
+      "choice": "edge-far",
+      "latency_s": 0.0429740845711706,
+      "local_latency_s": 0.1785784799954854,
+      "energy_j": 0.011066986666666667,
+      "local_energy_j": 1.4286278399638832
+    },
+    {
+      "device": "smartphone (2 GHz)",
+      "uplink_mbps": 50,
+      "near_edge_load": 0.0,
+      "choice": "edge-near",
+      "latency_s": 0.02313480799954854,
+      "local_latency_s": 0.1785784799954854,
+      "energy_j": 0.0011066986666666667,
+      "local_energy_j": 1.4286278399638832
+    },
+    {
+      "device": "smartphone (2 GHz)",
+      "uplink_mbps": 50,
+      "near_edge_load": 0.5,
+      "choice": "edge-far",
+      "latency_s": 0.031481444571170594,
+      "local_latency_s": 0.1785784799954854,
+      "energy_j": 0.0011066986666666667,
+      "local_energy_j": 1.4286278399638832
+    },
+    {
+      "device": "smartphone (2 GHz)",
+      "uplink_mbps": 50,
+      "near_edge_load": 0.9,
+      "choice": "edge-far",
+      "latency_s": 0.031481444571170594,
+      "local_latency_s": 0.1785784799954854,
+      "energy_j": 0.0011066986666666667,
+      "local_energy_j": 1.4286278399638832
+    },
+    {
+      "device": "smartphone (2 GHz)",
+      "uplink_mbps": 500,
+      "near_edge_load": 0.0,
+      "choice": "edge-near",
+      "latency_s": 0.02198554399954854,
+      "local_latency_s": 0.1785784799954854,
+      "energy_j": 0.00011066986666666668,
+      "local_energy_j": 1.4286278399638832
+    },
+    {
+      "device": "smartphone (2 GHz)",
+      "uplink_mbps": 500,
+      "near_edge_load": 0.5,
+      "choice": "edge-far",
+      "latency_s": 0.030332180571170597,
+      "local_latency_s": 0.1785784799954854,
+      "energy_j": 0.00011066986666666668,
+      "local_energy_j": 1.4286278399638832
+    },
+    {
+      "device": "smartphone (2 GHz)",
+      "uplink_mbps": 500,
+      "near_edge_load": 0.9,
+      "choice": "edge-far",
+      "latency_s": 0.030332180571170597,
+      "local_latency_s": 0.1785784799954854,
+      "energy_j": 0.00011066986666666668,
+      "local_energy_j": 1.4286278399638832
+    }
+  ]
+}

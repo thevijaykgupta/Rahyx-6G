@@ -1,0 +1,18 @@
+{
+ "frozen_at_utc": "2026-12-17T21:28:34.912777Z",
+ "note": "local freeze, not an independent registration",
+ "files": {
+  "docs/PHASE6_CONFIRMATORY_PROTOCOL.md": "58891e77f0f103036e6e5722e3b7eee0561af133f1f776dad72b3e2f36664904",
+  "modules/rahyx6g/phase6/baselines.py": "aa217d76dd61d573c53243a69b168edee5ec9a7998c9e7985d2171d4a836a3d9",
+  "experiments/phase6/run_cells6.py": "78646993131bf5fe4cdba9b70f0f6b8ba325e4fa30abeae5309ec2253b564099",
+  "modules/rahyx6g/phase5/topo.py": "ef0cce48707d71a737a426861528bd03a19d7bc0114088fad00f5684dd74691e",
+  "modules/rahyx6g/phase3/runner.py": "f75baf778bb55f7bd3f59e7d428da56dedb6ea828870053d278f957b8f820e2e",
+  "modules/rahyx6g/controller.py": "d0f812f18afae52aece4b7b995b3a4f54ad564f8dceba998d2b923527700ef04",
+  "modules/rahyx6g/uadco/runner.py": "47e7e1f7380d4ea123253b043216a1f1c07ec233cde4d81b1d3462d03b7a8840",
+  "modules/rahyx6g/uadco/orchestrator.py": "1900152328363420c5774e39a6154f1537299589d939e02460872d59ee7bd370",
+  "modules/rahyx6g/sim.py": "a7050b600e24d624a94c2142209da7bf6a5c2f0e7396e0e93927ac5d3cfd0824",
+  "modules/rahyx6g/scenario.py": "7ae0b18ca00866fcd63a3102ff21616874557c60eb08472ac4179a48bbe51fa6",
+  "modules/rahyx6g/transport.py": "d23d7072ec0896ed201e67a438404fd0e2de69e50e11db56b7c060f1d8687271",
+  "modules/rahyx6g/trust.py": "83b9e5f44644ae6688fae13d5c9f82ed1a11f8ceab7a3072e13589ae2bee6348"
+ }
+}

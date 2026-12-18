@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "RAHYX-6G: An Integrated 6G-Inspired Wireless Communication and Network Simulation Framework"
+type: software
+authors:
+  - family-names: Gupta
+    given-names: Vijay Kumar
+    affiliation: "Department of Electronics and Communication Engineering, R.V. College of Engineering, Bengaluru"
+repository-code: "https://github.com/thevijaykgupta/Rahyx-6G"
+license: MIT

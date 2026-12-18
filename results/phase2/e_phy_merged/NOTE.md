@@ -1,0 +1,1 @@
+e_phy rows for scenario thz_ris failed with MemoryError (system paging file, 6 parallel procs); replaced by e_phy_thz_ris_rerun (2 procs). Other variants taken unchanged from e_phy. No row was selected by outcome.

@@ -1,0 +1,45 @@
+block,payload,body_bytes,repetitions,variant,n,exact_recovery,block_ber
+2,plain,6,9,none,100,0.99,0.0
+2,plain,6,9,jpeg_legacy,100,1.0,0.00494140625
+2,plain,6,9,jpeg_pil420,100,1.0,0.00390625
+2,plain,6,9,jpeg_pil444,100,0.96,0.000322265625
+2,plain,6,9,jpeg70_pil420,100,0.12,0.23119140625
+2,plain,21,4,none,100,1.0,0.0
+2,plain,21,4,jpeg_legacy,100,1.0,0.00509765625
+2,plain,21,4,jpeg_pil420,100,1.0,0.004140625
+2,plain,21,4,jpeg_pil444,100,1.0,0.000419921875
+2,plain,21,4,jpeg70_pil420,100,0.0,0.2294921875
+2,plain,41,2,none,100,1.0,0.0
+2,plain,41,2,jpeg_legacy,100,0.91,0.005439453125
+2,plain,41,2,jpeg_pil420,100,0.93,0.004052734375
+2,plain,41,2,jpeg_pil444,100,1.0,0.000283203125
+2,plain,41,2,jpeg70_pil420,100,0.0,0.224912109375
+2,plain,81,1,none,100,1.0,0.0
+2,plain,81,1,jpeg_legacy,100,0.02,0.004677734375
+2,plain,81,1,jpeg_pil420,100,0.05,0.003740234375
+2,plain,81,1,jpeg_pil444,100,0.81,0.00029296875
+2,plain,81,1,jpeg70_pil420,100,0.0,0.230380859375
+2,plain,111,1,none,100,1.0,0.0
+2,plain,111,1,jpeg_legacy,100,0.01,0.00513671875
+2,plain,111,1,jpeg_pil420,100,0.03,0.003984375
+2,plain,111,1,jpeg_pil444,100,0.78,0.0002734375
+2,plain,111,1,jpeg70_pil420,100,0.0,0.230859375
+2,fernet(hello),90,1,none,100,1.0,0.0
+2,fernet(hello),90,1,jpeg_legacy,100,0.01,0.005185546875
+2,fernet(hello),90,1,jpeg_pil420,100,0.05,0.0037890625
+2,fernet(hello),90,1,jpeg_pil444,100,0.87,0.00013671875
+2,fernet(hello),90,1,jpeg70_pil420,100,0.0,0.22572265625
+4,plain,6,2,none,100,1.0,0.0
+4,plain,6,2,jpeg_legacy,100,1.0,0.0
+4,plain,6,2,jpeg_pil420,100,1.0,0.0
+4,plain,6,2,jpeg_pil444,100,1.0,0.0
+4,plain,6,2,jpeg70_pil420,100,0.65,0.0248828125
+4,plain,21,1,none,100,1.0,0.0
+4,plain,21,1,jpeg_legacy,100,1.0,0.0
+4,plain,21,1,jpeg_pil420,100,1.0,0.0
+4,plain,21,1,jpeg_pil444,100,1.0,0.0
+4,plain,21,1,jpeg70_pil420,100,0.0,0.0243359375
+4,plain,,0,DOES NOT FIT,0,,
+4,plain,,0,DOES NOT FIT,0,,
+4,plain,,0,DOES NOT FIT,0,,
+4,fernet(hello),,0,DOES NOT FIT,0,,

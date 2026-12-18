@@ -1,0 +1,198 @@
+{
+  "_doc": "RAHYX-6G wireless experiment configuration. Units: Hz, dBm, dB, m, s. See docs/RAHYX6G_WIRELESS.md.",
+  "defaults": {
+    "f_hz": 28000000000.0,
+    "bandwidth_hz": 400000000.0,
+    "tx_power_dbm": 20.0,
+    "noise_figure_db": 9.0,
+    "n_elements": 1,
+    "ue_elements": 1,
+    "k_factor_db": 6.0,
+    "shadow_sigma_db": 4.0,
+    "ber_target": 1e-06,
+    "spacing_m": 60.0,
+    "blockage_fraction": 0.0,
+    "blockage_db": 25.0,
+    "ris_elements": 0,
+    "ris_bits": 2,
+    "ris_offset_m": 3.0,
+    "interferers": 0,
+    "interferer_activity": 0.3,
+    "energy_j": 1000.0,
+    "duration_s": 45.0,
+    "interval_s": 2.5,
+    "mobile_ue": false,
+    "ue_speed_mps": [
+      5.0,
+      15.0
+    ],
+    "beam_mode": "tracking",
+    "handover": {
+      "hysteresis_db": 3.0,
+      "ttt_s": 0.16,
+      "interruption_s": 0.03,
+      "q_out_db": 0.0,
+      "rlf_recovery_s": 0.5,
+      "ping_pong_s": 2.0
+    },
+    "rate_cap_bps": 100000000.0,
+    "policy_kw": {
+      "phy_aware": false,
+      "deadline_s": 6.0,
+      "retry_no_route_s": 0.1
+    },
+    "blockage_mode": "random"
+  },
+  "variants": {
+    "ge_baseline": {
+      "channel": "gilbert_elliott",
+      "ge_link": {
+        "loss_good": 0.005,
+        "loss_bad": 0.05,
+        "ber_good": 1e-07,
+        "ber_bad": 1e-05
+      }
+    },
+    "phy_omni": {
+      "n_elements": 1,
+      "interferers": 3
+    },
+    "phy_mimo": {
+      "n_elements": 16,
+      "interferers": 3
+    },
+    "phy_mimo_blocked": {
+      "n_elements": 16,
+      "interferers": 3,
+      "blockage_fraction": 0.3,
+      "blockage_mode": "cut"
+    },
+    "phy_mimo_ris": {
+      "n_elements": 16,
+      "interferers": 3,
+      "blockage_fraction": 0.3,
+      "ris_elements": 1024,
+      "blockage_mode": "cut"
+    },
+    "thz_noris": {
+      "f_hz": 300000000000.0,
+      "bandwidth_hz": 10000000000.0,
+      "tx_power_dbm": 10.0,
+      "noise_figure_db": 10.0,
+      "spacing_m": 15.0,
+      "n_elements": 256,
+      "interferers": 0,
+      "blockage_fraction": 0.3,
+      "blockage_db": 30.0,
+      "rate_cap_bps": 1000000000.0,
+      "blockage_mode": "cut"
+    },
+    "thz_ris": {
+      "f_hz": 300000000000.0,
+      "bandwidth_hz": 10000000000.0,
+      "tx_power_dbm": 10.0,
+      "noise_figure_db": 10.0,
+      "spacing_m": 15.0,
+      "n_elements": 256,
+      "interferers": 0,
+      "blockage_fraction": 0.3,
+      "blockage_db": 30.0,
+      "ris_elements": 16384,
+      "ris_offset_m": 1.0,
+      "rate_cap_bps": 1000000000.0,
+      "blockage_mode": "cut"
+    },
+    "mobility_fixed_beam": {
+      "n_elements": 16,
+      "ue_elements": 4,
+      "interferers": 3,
+      "mobile_ue": true,
+      "beam_mode": "fixed"
+    },
+    "mobility_tracking": {
+      "n_elements": 16,
+      "ue_elements": 4,
+      "interferers": 3,
+      "mobile_ue": true,
+      "beam_mode": "tracking"
+    },
+    "mobility_ideal": {
+      "n_elements": 16,
+      "ue_elements": 4,
+      "interferers": 3,
+      "mobile_ue": true,
+      "beam_mode": "ideal"
+    },
+    "integrated": {
+      "n_elements": 16,
+      "ue_elements": 4,
+      "interferers": 3,
+      "mobile_ue": true,
+      "beam_mode": "tracking",
+      "blockage_fraction": 0.3,
+      "ris_elements": 1024,
+      "malicious": "n1_1",
+      "ntn": {
+        "gateways": [
+          "n0_0",
+          "n3_3"
+        ],
+        "prop_s": 0.004,
+        "bandwidth_bps": 50000000.0,
+        "loss": 0.01,
+        "period_s": 20.0,
+        "outage_s": 8.0
+      },
+      "fail_node": [
+        "n2_2",
+        25.0
+      ],
+      "policy_kw": {
+        "phy_aware": true,
+        "rs_options": [
+          0,
+          16
+        ],
+        "dual_options": [
+          false,
+          true
+        ],
+        "latency_weight": 5.0,
+        "deadline_s": 6.0,
+        "retry_no_route_s": 0.1
+      },
+      "blockage_mode": "cut"
+    }
+  },
+  "slices": {
+    "eMBB": {
+      "payload_bytes": 9000,
+      "policy_kw": {
+        "target": 0.95,
+        "deadline_s": 1.0
+      }
+    },
+    "URLLC": {
+      "payload_bytes": 200,
+      "policy_kw": {
+        "target": 0.999,
+        "deadline_s": 0.05,
+        "dual_options": [
+          false,
+          true
+        ],
+        "rs_options": [
+          0,
+          16
+        ]
+      }
+    },
+    "mMTC": {
+      "payload_bytes": 64,
+      "policy_kw": {
+        "target": 0.9,
+        "deadline_s": 10.0
+      }
+    }
+  }
+}

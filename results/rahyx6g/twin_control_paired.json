@@ -1,0 +1,559 @@
+{
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "messages_per_run": [
+    16
+  ],
+  "comparisons": {
+    "changing_quality|Dtw-D": {
+      "label": "twin windowed estimator (no prediction) vs decayed estimator",
+      "e2e": {
+        "diff": 0.04375,
+        "ci95": 0.021596888401386363,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "net": {
+        "diff": 0.04375,
+        "ci95": 0.021596888401386363,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "pdr": {
+        "diff": 0.10576360624865785,
+        "ci95": 0.04725981013501657,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "energy_mj": {
+        "diff": -137.79954999999882,
+        "ci95": 74.01411125422428,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "overhead": {
+        "diff": -1.4048612283842297,
+        "ci95": 0.7341766754952096,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "retx": {
+        "diff": -2.475,
+        "ci95": 1.0293402019791698,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "latency_s": {
+        "diff": -0.03697926518315038,
+        "ci95": 0.024747042647125832,
+        "n_pairs": 10,
+        "significant": true
+      }
+    },
+    "changing_quality|D+-Dtw": {
+      "label": "prediction only (same twin estimator)",
+      "e2e": {
+        "diff": 0.0,
+        "ci95": 0.0,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "net": {
+        "diff": 0.0,
+        "ci95": 0.0,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "pdr": {
+        "diff": 0.010366486997371105,
+        "ci95": 0.013456823873974011,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "energy_mj": {
+        "diff": -9.158549999999924,
+        "ci95": 32.976374198982214,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "overhead": {
+        "diff": -0.0648050243298739,
+        "ci95": 0.3062370214826475,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "retx": {
+        "diff": -0.16875,
+        "ci95": 0.45889001720635286,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "latency_s": {
+        "diff": -0.014839648333332825,
+        "ci95": 0.016344594295000705,
+        "n_pairs": 10,
+        "significant": false
+      }
+    },
+    "changing_quality|D+-D": {
+      "label": "twin + prediction vs reactive",
+      "e2e": {
+        "diff": 0.04375,
+        "ci95": 0.021596888401386363,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "net": {
+        "diff": 0.04375,
+        "ci95": 0.021596888401386363,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "pdr": {
+        "diff": 0.11613009324602896,
+        "ci95": 0.046513976228725225,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "energy_mj": {
+        "diff": -146.95809999999875,
+        "ci95": 64.9431898090135,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "overhead": {
+        "diff": -1.4696662527141036,
+        "ci95": 0.6366646565452081,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "retx": {
+        "diff": -2.64375,
+        "ci95": 1.2180721642851795,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "latency_s": {
+        "diff": -0.05181891351648321,
+        "ci95": 0.03170093761914144,
+        "n_pairs": 10,
+        "significant": true
+      }
+    },
+    "node_failure|Dtw-D": {
+      "label": "twin windowed estimator (no prediction) vs decayed estimator",
+      "e2e": {
+        "diff": 0.0,
+        "ci95": 0.021076404966374283,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "net": {
+        "diff": 0.0,
+        "ci95": 0.021076404966374283,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "pdr": {
+        "diff": -0.007268219019147692,
+        "ci95": 0.013008007798733573,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "energy_mj": {
+        "diff": 43.18184999999977,
+        "ci95": 29.68532867944631,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "overhead": {
+        "diff": 0.4107414931602748,
+        "ci95": 0.2949992341474516,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "retx": {
+        "diff": -0.275,
+        "ci95": 0.4109628749239666,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "latency_s": {
+        "diff": -0.00441342523809284,
+        "ci95": 0.016028632564452947,
+        "n_pairs": 10,
+        "significant": false
+      }
+    },
+    "node_failure|D+-Dtw": {
+      "label": "prediction only (same twin estimator)",
+      "e2e": {
+        "diff": 0.00625,
+        "ci95": 0.01413848226783812,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "net": {
+        "diff": 0.00625,
+        "ci95": 0.01413848226783812,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "pdr": {
+        "diff": 0.018658171013149694,
+        "ci95": 0.02160152655196448,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "energy_mj": {
+        "diff": -19.73927499999969,
+        "ci95": 39.5188449356746,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "overhead": {
+        "diff": -0.21478528825427007,
+        "ci95": 0.3787411724246394,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "retx": {
+        "diff": -0.50625,
+        "ci95": 0.816680097092524,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "latency_s": {
+        "diff": -0.01819051047619085,
+        "ci95": 0.019362221008187894,
+        "n_pairs": 10,
+        "significant": false
+      }
+    },
+    "node_failure|D+-D": {
+      "label": "twin + prediction vs reactive",
+      "e2e": {
+        "diff": 0.00625,
+        "ci95": 0.01413848226783812,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "net": {
+        "diff": 0.00625,
+        "ci95": 0.01413848226783812,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "pdr": {
+        "diff": 0.011389951994002001,
+        "ci95": 0.022245134171379733,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "energy_mj": {
+        "diff": 23.44257500000008,
+        "ci95": 45.729494367031045,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "overhead": {
+        "diff": 0.19595620490600477,
+        "ci95": 0.4316394161874648,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "retx": {
+        "diff": -0.78125,
+        "ci95": 0.7741814266560447,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "latency_s": {
+        "diff": -0.02260393571428369,
+        "ci95": 0.0159747587354525,
+        "n_pairs": 10,
+        "significant": true
+      }
+    },
+    "poor_congested|Dtw-D": {
+      "label": "twin windowed estimator (no prediction) vs decayed estimator",
+      "e2e": {
+        "diff": 0.05625,
+        "ci95": 0.08548294696454771,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "net": {
+        "diff": 0.0625,
+        "ci95": 0.09186991934156427,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "pdr": {
+        "diff": 0.02945633947645112,
+        "ci95": 0.040278143454093335,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "energy_mj": {
+        "diff": -53.70247499999821,
+        "ci95": 119.8527353151511,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "overhead": {
+        "diff": -0.6774396256450446,
+        "ci95": 1.2017984237275638,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "retx": {
+        "diff": -2.8,
+        "ci95": 3.7503447622367765,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "latency_s": {
+        "diff": -0.036943753513219164,
+        "ci95": 0.09600234407828419,
+        "n_pairs": 10,
+        "significant": false
+      }
+    },
+    "poor_congested|D+-Dtw": {
+      "label": "prediction only (same twin estimator)",
+      "e2e": {
+        "diff": 0.04375,
+        "ci95": 0.09199072139156676,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "net": {
+        "diff": 0.04375,
+        "ci95": 0.09896937587486684,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "pdr": {
+        "diff": -0.0029859562093008662,
+        "ci95": 0.043651506591088254,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "energy_mj": {
+        "diff": -118.11487500000155,
+        "ci95": 120.50798761845725,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "overhead": {
+        "diff": -1.0481731042498645,
+        "ci95": 1.1953346261413547,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "retx": {
+        "diff": -5.55,
+        "ci95": 4.147384529521607,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "latency_s": {
+        "diff": -0.053622664011621746,
+        "ci95": 0.13860063617371074,
+        "n_pairs": 10,
+        "significant": false
+      }
+    },
+    "poor_congested|D+-D": {
+      "label": "twin + prediction vs reactive",
+      "e2e": {
+        "diff": 0.1,
+        "ci95": 0.09235217944957684,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "net": {
+        "diff": 0.10625,
+        "ci95": 0.09896937587486684,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "pdr": {
+        "diff": 0.026470383267150253,
+        "ci95": 0.026872206998797398,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "energy_mj": {
+        "diff": -171.81734999999975,
+        "ci95": 117.48845647640191,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "overhead": {
+        "diff": -1.7256127298949093,
+        "ci95": 1.1793798139348597,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "retx": {
+        "diff": -8.35,
+        "ci95": 4.682625104736623,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "latency_s": {
+        "diff": -0.09056641752484092,
+        "ci95": 0.09524100087011342,
+        "n_pairs": 10,
+        "significant": false
+      }
+    },
+    "poor_low|Dtw-D": {
+      "label": "twin windowed estimator (no prediction) vs decayed estimator",
+      "e2e": {
+        "diff": 0.1375,
+        "ci95": 0.12433292665850791,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "net": {
+        "diff": 0.14375,
+        "ci95": 0.11162538438411003,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "pdr": {
+        "diff": 0.050344227577846866,
+        "ci95": 0.054127153047343154,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "energy_mj": {
+        "diff": -10.550649999999859,
+        "ci95": 139.0252154051249,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "overhead": {
+        "diff": -0.24412913673222328,
+        "ci95": 1.3625108244428932,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "retx": {
+        "diff": -3.56875,
+        "ci95": 3.3865821706589085,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "latency_s": {
+        "diff": 0.034342511616163335,
+        "ci95": 0.07673592472186724,
+        "n_pairs": 10,
+        "significant": false
+      }
+    },
+    "poor_low|D+-Dtw": {
+      "label": "prediction only (same twin estimator)",
+      "e2e": {
+        "diff": -0.03125,
+        "ci95": 0.10590762422621809,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "net": {
+        "diff": -0.03125,
+        "ci95": 0.10162674439648553,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "pdr": {
+        "diff": -0.03110386176103902,
+        "ci95": 0.04037178886938473,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "energy_mj": {
+        "diff": -30.199225000000503,
+        "ci95": 108.4537355592048,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "overhead": {
+        "diff": -0.28733834601155656,
+        "ci95": 1.0785551097011545,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "retx": {
+        "diff": -1.30625,
+        "ci95": 3.6580437001182404,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "latency_s": {
+        "diff": 0.005438769494948625,
+        "ci95": 0.04242403827036457,
+        "n_pairs": 10,
+        "significant": false
+      }
+    },
+    "poor_low|D+-D": {
+      "label": "twin + prediction vs reactive",
+      "e2e": {
+        "diff": 0.10625,
+        "ci95": 0.08176449985730011,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "net": {
+        "diff": 0.1125,
+        "ci95": 0.0754052387618033,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "pdr": {
+        "diff": 0.019240365816807842,
+        "ci95": 0.03510580908402645,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "energy_mj": {
+        "diff": -40.74987500000036,
+        "ci95": 136.3402278146607,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "overhead": {
+        "diff": -0.5314674827437799,
+        "ci95": 1.3642469984576733,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "retx": {
+        "diff": -4.875,
+        "ci95": 2.681594662138808,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "latency_s": {
+        "diff": 0.03978128111111196,
+        "ci95": 0.07462530775485149,
+        "n_pairs": 10,
+        "significant": false
+      }
+    }
+  }
+}

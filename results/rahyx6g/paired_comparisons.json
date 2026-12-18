@@ -1,0 +1,2179 @@
+{
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "messages_per_run": [
+    16
+  ],
+  "comparisons": {
+    "changing_quality|B-A": {
+      "label": "trust-aware routing (fixed rel.)",
+      "e2e": {
+        "diff": 0.25,
+        "ci95": 0.11544022431197107,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "net": {
+        "diff": 0.26875,
+        "ci95": 0.11553638444885458,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "pdr": {
+        "diff": 0.21631693621357964,
+        "ci95": 0.07603033178901658,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "energy_mj": {
+        "diff": -16.101650000000085,
+        "ci95": 21.491860803556097,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "overhead": {
+        "diff": -0.36986409637817275,
+        "ci95": 0.21655229729694186,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "retx": {
+        "diff": -7.925,
+        "ci95": 2.669457945254302,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "latency_s": {
+        "diff": 0.016494885329113893,
+        "ci95": 0.018303805547326385,
+        "n_pairs": 10,
+        "significant": false
+      }
+    },
+    "changing_quality|C-A": {
+      "label": "adaptive reliability (shortest)",
+      "e2e": {
+        "diff": 0.275,
+        "ci95": 0.08740992710484109,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "net": {
+        "diff": 0.28125,
+        "ci95": 0.09003844148526544,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "pdr": {
+        "diff": -0.023164712076983944,
+        "ci95": 0.011972558292112028,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "energy_mj": {
+        "diff": 486.73607499999497,
+        "ci95": 69.38761899086931,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "overhead": {
+        "diff": 4.8653283365807924,
+        "ci95": 0.6509355273956264,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "retx": {
+        "diff": -4.03125,
+        "ci95": 1.493490474364349,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "latency_s": {
+        "diff": 0.06899565943723107,
+        "ci95": 0.03238676114993244,
+        "n_pairs": 10,
+        "significant": true
+      }
+    },
+    "changing_quality|D-B": {
+      "label": "adding adaptive reliability to trust routing",
+      "e2e": {
+        "diff": 0.2625,
+        "ci95": 0.05886319564202687,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "net": {
+        "diff": 0.26875,
+        "ci95": 0.05184110164873977,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "pdr": {
+        "diff": 0.001769346457841403,
+        "ci95": 0.0326486532831124,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "energy_mj": {
+        "diff": 228.95314999999673,
+        "ci95": 51.06952184617658,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "overhead": {
+        "diff": 2.1884201336982763,
+        "ci95": 0.48188340784835065,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "retx": {
+        "diff": -2.6625,
+        "ci95": 1.41842796147421,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "latency_s": {
+        "diff": 0.010761199457212342,
+        "ci95": 0.032761700994634164,
+        "n_pairs": 10,
+        "significant": false
+      }
+    },
+    "changing_quality|D-C": {
+      "label": "adding trust routing to adaptive",
+      "e2e": {
+        "diff": 0.2375,
+        "ci95": 0.08377705277487615,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "net": {
+        "diff": 0.25625,
+        "ci95": 0.09295148605946812,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "pdr": {
+        "diff": 0.241250994748405,
+        "ci95": 0.07266643760923168,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "energy_mj": {
+        "diff": -273.8845749999984,
+        "ci95": 66.18795315832828,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "overhead": {
+        "diff": -3.046772299260689,
+        "ci95": 0.7189681254363947,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "retx": {
+        "diff": -6.55625,
+        "ci95": 2.177249760964193,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "latency_s": {
+        "diff": -0.04173957465090483,
+        "ci95": 0.028083975099357214,
+        "n_pairs": 10,
+        "significant": true
+      }
+    },
+    "changing_quality|D-A": {
+      "label": "joint vs baseline",
+      "e2e": {
+        "diff": 0.5125,
+        "ci95": 0.08108254883350532,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "net": {
+        "diff": 0.5375,
+        "ci95": 0.07942197943613477,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "pdr": {
+        "diff": 0.21808628267142102,
+        "ci95": 0.07421587180257534,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "energy_mj": {
+        "diff": 212.85149999999663,
+        "ci95": 46.05738670686121,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "overhead": {
+        "diff": 1.8185560373201035,
+        "ci95": 0.4410372473956562,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "retx": {
+        "diff": -10.5875,
+        "ci95": 1.9769398222441636,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "latency_s": {
+        "diff": 0.027256084786326233,
+        "ci95": 0.031758443616695865,
+        "n_pairs": 10,
+        "significant": false
+      }
+    },
+    "changing_quality|D+-D": {
+      "label": "predictive twin vs reactive",
+      "e2e": {
+        "diff": 0.04375,
+        "ci95": 0.021596888401386363,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "net": {
+        "diff": 0.04375,
+        "ci95": 0.021596888401386363,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "pdr": {
+        "diff": 0.11613009324602896,
+        "ci95": 0.046513976228725225,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "energy_mj": {
+        "diff": -146.95809999999875,
+        "ci95": 64.9431898090135,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "overhead": {
+        "diff": -1.4696662527141036,
+        "ci95": 0.6366646565452081,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "retx": {
+        "diff": -2.64375,
+        "ci95": 1.2180721642851795,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "latency_s": {
+        "diff": -0.05181891351648321,
+        "ci95": 0.03170093761914144,
+        "n_pairs": 10,
+        "significant": true
+      }
+    },
+    "competing_flows|B-A": {
+      "label": "trust-aware routing (fixed rel.)",
+      "e2e": {
+        "diff": 0.0,
+        "ci95": 0.0,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "net": {
+        "diff": 0.0,
+        "ci95": 0.0,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "pdr": {
+        "diff": 0.0,
+        "ci95": 0.0,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "energy_mj": {
+        "diff": 0.0,
+        "ci95": 0.0,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "overhead": {
+        "diff": 0.0,
+        "ci95": 0.0,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "retx": {
+        "diff": 0.0,
+        "ci95": 0.0,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "latency_s": {
+        "diff": 0.0,
+        "ci95": 0.0,
+        "n_pairs": 8,
+        "significant": false
+      }
+    },
+    "competing_flows|C-A": {
+      "label": "adaptive reliability (shortest)",
+      "e2e": {
+        "diff": 0.03125,
+        "ci95": 0.05269101241593571,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "net": {
+        "diff": 0.03125,
+        "ci95": 0.06053736434657114,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "pdr": {
+        "diff": -0.012508555220948908,
+        "ci95": 0.017554469866410655,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "energy_mj": {
+        "diff": 120.79167499999862,
+        "ci95": 48.53374067088617,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "overhead": {
+        "diff": 1.2852729203905464,
+        "ci95": 0.6327538064561913,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "retx": {
+        "diff": 4.1125,
+        "ci95": 10.164942757700736,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "latency_s": {
+        "diff": -0.020861485137522513,
+        "ci95": 0.015469404000484877,
+        "n_pairs": 8,
+        "significant": true
+      }
+    },
+    "competing_flows|D-B": {
+      "label": "adding adaptive reliability to trust routing",
+      "e2e": {
+        "diff": 0.03125,
+        "ci95": 0.05269101241593571,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "net": {
+        "diff": 0.03125,
+        "ci95": 0.06053736434657114,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "pdr": {
+        "diff": -0.012508555220948908,
+        "ci95": 0.017554469866410655,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "energy_mj": {
+        "diff": 120.79167499999862,
+        "ci95": 48.53374067088617,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "overhead": {
+        "diff": 1.2852729203905464,
+        "ci95": 0.6327538064561913,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "retx": {
+        "diff": 4.1125,
+        "ci95": 10.164942757700736,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "latency_s": {
+        "diff": -0.020861485137522513,
+        "ci95": 0.015469404000484877,
+        "n_pairs": 8,
+        "significant": true
+      }
+    },
+    "competing_flows|D-C": {
+      "label": "adding trust routing to adaptive",
+      "e2e": {
+        "diff": 0.0,
+        "ci95": 0.0,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "net": {
+        "diff": 0.0,
+        "ci95": 0.0,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "pdr": {
+        "diff": 0.0,
+        "ci95": 0.0,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "energy_mj": {
+        "diff": 0.0,
+        "ci95": 0.0,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "overhead": {
+        "diff": 0.0,
+        "ci95": 0.0,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "retx": {
+        "diff": 0.0,
+        "ci95": 0.0,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "latency_s": {
+        "diff": 0.0,
+        "ci95": 0.0,
+        "n_pairs": 9,
+        "significant": false
+      }
+    },
+    "competing_flows|D-A": {
+      "label": "joint vs baseline",
+      "e2e": {
+        "diff": 0.03125,
+        "ci95": 0.05269101241593571,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "net": {
+        "diff": 0.03125,
+        "ci95": 0.06053736434657114,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "pdr": {
+        "diff": -0.012508555220948908,
+        "ci95": 0.017554469866410655,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "energy_mj": {
+        "diff": 120.79167499999862,
+        "ci95": 48.53374067088617,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "overhead": {
+        "diff": 1.2852729203905464,
+        "ci95": 0.6327538064561913,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "retx": {
+        "diff": 4.1125,
+        "ci95": 10.164942757700736,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "latency_s": {
+        "diff": -0.020861485137522513,
+        "ci95": 0.015469404000484877,
+        "n_pairs": 8,
+        "significant": true
+      }
+    },
+    "competing_flows|D+-D": {
+      "label": "predictive twin vs reactive",
+      "e2e": {
+        "diff": -0.00625,
+        "ci95": 0.049203362815675576,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "net": {
+        "diff": -0.00625,
+        "ci95": 0.0647906652041591,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "pdr": {
+        "diff": -0.012715697117053098,
+        "ci95": 0.05447093840600909,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "energy_mj": {
+        "diff": 61.3194999999997,
+        "ci95": 83.14466665833677,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "overhead": {
+        "diff": 0.5851967927897401,
+        "ci95": 0.8407000503803871,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "retx": {
+        "diff": -0.775,
+        "ci95": 2.634651785598297,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "latency_s": {
+        "diff": -0.020288755278771248,
+        "ci95": 0.07618591042709419,
+        "n_pairs": 9,
+        "significant": false
+      }
+    },
+    "congested|B-A": {
+      "label": "trust-aware routing (fixed rel.)",
+      "e2e": {
+        "diff": 0.0,
+        "ci95": 0.0,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "net": {
+        "diff": 0.0,
+        "ci95": 0.0,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "pdr": {
+        "diff": 0.0,
+        "ci95": 0.0,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "energy_mj": {
+        "diff": 0.0,
+        "ci95": 0.0,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "overhead": {
+        "diff": 0.0,
+        "ci95": 0.0,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "retx": {
+        "diff": 0.0,
+        "ci95": 0.0,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "latency_s": {
+        "diff": 0.0,
+        "ci95": 0.0,
+        "n_pairs": 8,
+        "significant": false
+      }
+    },
+    "congested|C-A": {
+      "label": "adaptive reliability (shortest)",
+      "e2e": {
+        "diff": 0.13125,
+        "ci95": 0.11042507655019465,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "net": {
+        "diff": 0.13125,
+        "ci95": 0.11042507655019465,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "pdr": {
+        "diff": 0.0016253383779491425,
+        "ci95": 0.021047623750167346,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "energy_mj": {
+        "diff": 196.9445499999977,
+        "ci95": 117.13132780575532,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "overhead": {
+        "diff": 1.9300373202597498,
+        "ci95": 1.1192446006816732,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "retx": {
+        "diff": 0.31875,
+        "ci95": 2.382701330943362,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "latency_s": {
+        "diff": 0.0003454893962833699,
+        "ci95": 0.05070049463098983,
+        "n_pairs": 8,
+        "significant": false
+      }
+    },
+    "congested|D-B": {
+      "label": "adding adaptive reliability to trust routing",
+      "e2e": {
+        "diff": 0.13125,
+        "ci95": 0.11042507655019465,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "net": {
+        "diff": 0.13125,
+        "ci95": 0.11042507655019465,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "pdr": {
+        "diff": 0.0016253383779491425,
+        "ci95": 0.021047623750167346,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "energy_mj": {
+        "diff": 196.9445499999977,
+        "ci95": 117.13132780575532,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "overhead": {
+        "diff": 1.9300373202597498,
+        "ci95": 1.1192446006816732,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "retx": {
+        "diff": 0.31875,
+        "ci95": 2.382701330943362,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "latency_s": {
+        "diff": 0.0003454893962833699,
+        "ci95": 0.05070049463098983,
+        "n_pairs": 8,
+        "significant": false
+      }
+    },
+    "congested|D-C": {
+      "label": "adding trust routing to adaptive",
+      "e2e": {
+        "diff": 0.0,
+        "ci95": 0.0,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "net": {
+        "diff": 0.0,
+        "ci95": 0.0,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "pdr": {
+        "diff": 0.0,
+        "ci95": 0.0,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "energy_mj": {
+        "diff": 0.0,
+        "ci95": 0.0,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "overhead": {
+        "diff": 0.0,
+        "ci95": 0.0,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "retx": {
+        "diff": 0.0,
+        "ci95": 0.0,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "latency_s": {
+        "diff": 0.0,
+        "ci95": 0.0,
+        "n_pairs": 10,
+        "significant": false
+      }
+    },
+    "congested|D-A": {
+      "label": "joint vs baseline",
+      "e2e": {
+        "diff": 0.13125,
+        "ci95": 0.11042507655019465,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "net": {
+        "diff": 0.13125,
+        "ci95": 0.11042507655019465,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "pdr": {
+        "diff": 0.0016253383779491425,
+        "ci95": 0.021047623750167346,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "energy_mj": {
+        "diff": 196.9445499999977,
+        "ci95": 117.13132780575532,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "overhead": {
+        "diff": 1.9300373202597498,
+        "ci95": 1.1192446006816732,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "retx": {
+        "diff": 0.31875,
+        "ci95": 2.382701330943362,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "latency_s": {
+        "diff": 0.0003454893962833699,
+        "ci95": 0.05070049463098983,
+        "n_pairs": 8,
+        "significant": false
+      }
+    },
+    "congested|D+-D": {
+      "label": "predictive twin vs reactive",
+      "e2e": {
+        "diff": 0.03125,
+        "ci95": 0.09484382234868426,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "net": {
+        "diff": 0.01875,
+        "ci95": 0.10548735421831612,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "pdr": {
+        "diff": -0.03185227517956481,
+        "ci95": 0.0652383845511903,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "energy_mj": {
+        "diff": 120.20042499999931,
+        "ci95": 130.5229017168088,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "overhead": {
+        "diff": 1.192494132658919,
+        "ci95": 1.3668561268510424,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "retx": {
+        "diff": -0.86875,
+        "ci95": 4.504262465398322,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "latency_s": {
+        "diff": 0.004542951293954517,
+        "ci95": 0.08551692964826839,
+        "n_pairs": 10,
+        "significant": false
+      }
+    },
+    "good_low|B-A": {
+      "label": "trust-aware routing (fixed rel.)",
+      "e2e": {
+        "diff": 0.0,
+        "ci95": 0.0,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "net": {
+        "diff": 0.0,
+        "ci95": 0.0,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "pdr": {
+        "diff": 0.0,
+        "ci95": 0.0,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "energy_mj": {
+        "diff": 0.0,
+        "ci95": 0.0,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "overhead": {
+        "diff": 0.0,
+        "ci95": 0.0,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "retx": {
+        "diff": 0.0,
+        "ci95": 0.0,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "latency_s": {
+        "diff": 0.0,
+        "ci95": 0.0,
+        "n_pairs": 10,
+        "significant": false
+      }
+    },
+    "good_low|C-A": {
+      "label": "adaptive reliability (shortest)",
+      "e2e": {
+        "diff": 0.01875,
+        "ci95": 0.030176819496569605,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "net": {
+        "diff": 0.01875,
+        "ci95": 0.030176819496569605,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "pdr": {
+        "diff": -0.01785897710679658,
+        "ci95": 0.013686460341077887,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "energy_mj": {
+        "diff": 103.00989999999865,
+        "ci95": 32.15219229257032,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "overhead": {
+        "diff": 0.9834765005348647,
+        "ci95": 0.29574574426286293,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "retx": {
+        "diff": -0.5,
+        "ci95": 0.2819830801464559,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "latency_s": {
+        "diff": -0.019703614047616863,
+        "ci95": 0.01580601164709553,
+        "n_pairs": 10,
+        "significant": true
+      }
+    },
+    "good_low|D-B": {
+      "label": "adding adaptive reliability to trust routing",
+      "e2e": {
+        "diff": 0.01875,
+        "ci95": 0.030176819496569605,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "net": {
+        "diff": 0.01875,
+        "ci95": 0.030176819496569605,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "pdr": {
+        "diff": -0.01785897710679658,
+        "ci95": 0.013686460341077887,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "energy_mj": {
+        "diff": 103.00989999999865,
+        "ci95": 32.15219229257032,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "overhead": {
+        "diff": 0.9834765005348647,
+        "ci95": 0.29574574426286293,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "retx": {
+        "diff": -0.5,
+        "ci95": 0.2819830801464559,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "latency_s": {
+        "diff": -0.019703614047616863,
+        "ci95": 0.01580601164709553,
+        "n_pairs": 10,
+        "significant": true
+      }
+    },
+    "good_low|D-C": {
+      "label": "adding trust routing to adaptive",
+      "e2e": {
+        "diff": 0.0,
+        "ci95": 0.0,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "net": {
+        "diff": 0.0,
+        "ci95": 0.0,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "pdr": {
+        "diff": 0.0,
+        "ci95": 0.0,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "energy_mj": {
+        "diff": 0.0,
+        "ci95": 0.0,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "overhead": {
+        "diff": 0.0,
+        "ci95": 0.0,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "retx": {
+        "diff": 0.0,
+        "ci95": 0.0,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "latency_s": {
+        "diff": 0.0,
+        "ci95": 0.0,
+        "n_pairs": 10,
+        "significant": false
+      }
+    },
+    "good_low|D-A": {
+      "label": "joint vs baseline",
+      "e2e": {
+        "diff": 0.01875,
+        "ci95": 0.030176819496569605,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "net": {
+        "diff": 0.01875,
+        "ci95": 0.030176819496569605,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "pdr": {
+        "diff": -0.01785897710679658,
+        "ci95": 0.013686460341077887,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "energy_mj": {
+        "diff": 103.00989999999865,
+        "ci95": 32.15219229257032,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "overhead": {
+        "diff": 0.9834765005348647,
+        "ci95": 0.29574574426286293,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "retx": {
+        "diff": -0.5,
+        "ci95": 0.2819830801464559,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "latency_s": {
+        "diff": -0.019703614047616863,
+        "ci95": 0.01580601164709553,
+        "n_pairs": 10,
+        "significant": true
+      }
+    },
+    "good_low|D+-D": {
+      "label": "predictive twin vs reactive",
+      "e2e": {
+        "diff": 0.0,
+        "ci95": 0.0,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "net": {
+        "diff": 0.0,
+        "ci95": 0.0,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "pdr": {
+        "diff": 0.00591198510665526,
+        "ci95": 0.0188914531731002,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "energy_mj": {
+        "diff": 33.17185000000021,
+        "ci95": 40.040780692241455,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "overhead": {
+        "diff": 0.3066407233114057,
+        "ci95": 0.37287491538914397,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "retx": {
+        "diff": -0.13125,
+        "ci95": 0.38716960093241354,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "latency_s": {
+        "diff": -0.018689474047616395,
+        "ci95": 0.023292678310186037,
+        "n_pairs": 10,
+        "significant": false
+      }
+    },
+    "malicious_relay|B-A": {
+      "label": "trust-aware routing (fixed rel.)",
+      "e2e": {
+        "diff": 0.80625,
+        "ci95": 0.02537935237835236,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "net": {
+        "diff": 0.83125,
+        "ci95": 0.03680835885006488,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "pdr": {
+        "diff": 0.7621124977455913,
+        "ci95": 0.005247847771261747,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "energy_mj": {
+        "diff": 32.65070000000013,
+        "ci95": 4.685375482445854,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "overhead": {
+        "diff": 0.3039403488874199,
+        "ci95": 0.0444194496491076,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "retx": {
+        "diff": -27.25,
+        "ci95": 0.8725733473866387,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "latency_s": {
+        "diff": 0.008770280879120232,
+        "ci95": 0.04499723130999534,
+        "n_pairs": 10,
+        "significant": false
+      }
+    },
+    "malicious_relay|C-A": {
+      "label": "adaptive reliability (shortest)",
+      "e2e": {
+        "diff": 0.00625,
+        "ci95": 0.01413848226783812,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "net": {
+        "diff": 0.00625,
+        "ci95": 0.01413848226783812,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "pdr": {
+        "diff": -0.005188975668001072,
+        "ci95": 0.006078514492661837,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "energy_mj": {
+        "diff": 653.0092249999951,
+        "ci95": 23.00600665598861,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "overhead": {
+        "diff": 6.208283570046101,
+        "ci95": 0.10841051744425108,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "retx": {
+        "diff": -7.18125,
+        "ci95": 0.7901403392699428,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "latency_s": {
+        "diff": -0.07962179999999876,
+        "ci95": 0.03542006992853251,
+        "n_pairs": 10,
+        "significant": true
+      }
+    },
+    "malicious_relay|D-B": {
+      "label": "adding adaptive reliability to trust routing",
+      "e2e": {
+        "diff": 0.04375,
+        "ci95": 0.04241544680351436,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "net": {
+        "diff": 0.04375,
+        "ci95": 0.04241544680351436,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "pdr": {
+        "diff": -0.014083676988425275,
+        "ci95": 0.011131737392144639,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "energy_mj": {
+        "diff": 125.29502499999849,
+        "ci95": 32.29376510877207,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "overhead": {
+        "diff": 1.2041101639890102,
+        "ci95": 0.2983649821329631,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "retx": {
+        "diff": -1.25,
+        "ci95": 0.259847371813925,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "latency_s": {
+        "diff": -0.014956322545784623,
+        "ci95": 0.014767709929827847,
+        "n_pairs": 10,
+        "significant": true
+      }
+    },
+    "malicious_relay|D-C": {
+      "label": "adding trust routing to adaptive",
+      "e2e": {
+        "diff": 0.84375,
+        "ci95": 0.023564137113063537,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "net": {
+        "diff": 0.86875,
+        "ci95": 0.01413848226783812,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "pdr": {
+        "diff": 0.7532177964251672,
+        "ci95": 0.008356286401795249,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "energy_mj": {
+        "diff": -495.06349999999645,
+        "ci95": 24.546333028502875,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "overhead": {
+        "diff": -4.700233057169671,
+        "ci95": 0.2078549227025767,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "retx": {
+        "diff": -21.31875,
+        "ci95": 0.45762986057648125,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "latency_s": {
+        "diff": 0.07343575833333436,
+        "ci95": 0.01764306044097189,
+        "n_pairs": 10,
+        "significant": true
+      }
+    },
+    "malicious_relay|D-A": {
+      "label": "joint vs baseline",
+      "e2e": {
+        "diff": 0.85,
+        "ci95": 0.03126136052500809,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "net": {
+        "diff": 0.875,
+        "ci95": 0.021076404966374283,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "pdr": {
+        "diff": 0.7480288207571661,
+        "ci95": 0.010708322342610087,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "energy_mj": {
+        "diff": 157.94572499999862,
+        "ci95": 30.44884996540663,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "overhead": {
+        "diff": 1.50805051287643,
+        "ci95": 0.27035078028444204,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "retx": {
+        "diff": -28.5,
+        "ci95": 0.8524878231139776,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "latency_s": {
+        "diff": -0.006186041666664391,
+        "ci95": 0.04184346558259245,
+        "n_pairs": 10,
+        "significant": false
+      }
+    },
+    "malicious_relay|D+-D": {
+      "label": "predictive twin vs reactive",
+      "e2e": {
+        "diff": 0.0,
+        "ci95": 0.0,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "net": {
+        "diff": 0.0,
+        "ci95": 0.0,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "pdr": {
+        "diff": -0.015647150540512977,
+        "ci95": 0.020780862672254156,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "energy_mj": {
+        "diff": 38.731324999999934,
+        "ci95": 22.273435206635767,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "overhead": {
+        "diff": 0.36431275803608176,
+        "ci95": 0.21559724194670418,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "retx": {
+        "diff": 0.18125,
+        "ci95": 0.3598144201613666,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "latency_s": {
+        "diff": 0.0016560433333346156,
+        "ci95": 0.017995484549700208,
+        "n_pairs": 10,
+        "significant": false
+      }
+    },
+    "node_failure|B-A": {
+      "label": "trust-aware routing (fixed rel.)",
+      "e2e": {
+        "diff": 0.20625,
+        "ci95": 0.03680835885006488,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "net": {
+        "diff": 0.2125,
+        "ci95": 0.043193776802772726,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "pdr": {
+        "diff": 0.19611951590461368,
+        "ci95": 0.011967959230595362,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "energy_mj": {
+        "diff": -49.637550000000296,
+        "ci95": 7.380975637598674,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "overhead": {
+        "diff": -0.6642098719763133,
+        "ci95": 0.08801336846680724,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "retx": {
+        "diff": -7.6125,
+        "ci95": 0.3201949195842508,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "latency_s": {
+        "diff": -0.006239893110225561,
+        "ci95": 0.011226595572880664,
+        "n_pairs": 10,
+        "significant": false
+      }
+    },
+    "node_failure|C-A": {
+      "label": "adaptive reliability (shortest)",
+      "e2e": {
+        "diff": 0.0875,
+        "ci95": 0.03126136052500809,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "net": {
+        "diff": 0.0875,
+        "ci95": 0.03126136052500809,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "pdr": {
+        "diff": -0.011361319485911759,
+        "ci95": 0.019873401651298018,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "energy_mj": {
+        "diff": 311.14814999999663,
+        "ci95": 35.69885312243495,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "overhead": {
+        "diff": 3.035215740195078,
+        "ci95": 0.3302985256989007,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "retx": {
+        "diff": -1.575,
+        "ci95": 1.0957298419763406,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "latency_s": {
+        "diff": -0.012165141425238113,
+        "ci95": 0.019277050773065324,
+        "n_pairs": 10,
+        "significant": false
+      }
+    },
+    "node_failure|D-B": {
+      "label": "adding adaptive reliability to trust routing",
+      "e2e": {
+        "diff": 0.01875,
+        "ci95": 0.05184110164873977,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "net": {
+        "diff": 0.01875,
+        "ci95": 0.05184110164873977,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "pdr": {
+        "diff": -0.018613773194112428,
+        "ci95": 0.008738520727038705,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "energy_mj": {
+        "diff": 109.8358249999987,
+        "ci95": 22.858979858039813,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "overhead": {
+        "diff": 1.0579514515369153,
+        "ci95": 0.20318903818857934,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "retx": {
+        "diff": -0.3125,
+        "ci95": 0.36988940598837755,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "latency_s": {
+        "diff": -0.019882880915748184,
+        "ci95": 0.013316481267848618,
+        "n_pairs": 10,
+        "significant": true
+      }
+    },
+    "node_failure|D-C": {
+      "label": "adding trust routing to adaptive",
+      "e2e": {
+        "diff": 0.1375,
+        "ci95": 0.05075870475670472,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "net": {
+        "diff": 0.14375,
+        "ci95": 0.04241544680351436,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "pdr": {
+        "diff": 0.18886706219641303,
+        "ci95": 0.02129681714624073,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "energy_mj": {
+        "diff": -250.9498749999982,
+        "ci95": 24.632445891358152,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "overhead": {
+        "diff": -2.641474160634476,
+        "ci95": 0.2624538368753392,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "retx": {
+        "diff": -6.35,
+        "ci95": 0.9578060871556432,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "latency_s": {
+        "diff": -0.01395763260073563,
+        "ci95": 0.014082584946511692,
+        "n_pairs": 10,
+        "significant": false
+      }
+    },
+    "node_failure|D-A": {
+      "label": "joint vs baseline",
+      "e2e": {
+        "diff": 0.225,
+        "ci95": 0.03770261938090165,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "net": {
+        "diff": 0.23125,
+        "ci95": 0.03680835885006488,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "pdr": {
+        "diff": 0.17750574271050126,
+        "ci95": 0.01456875423237764,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "energy_mj": {
+        "diff": 60.19827499999842,
+        "ci95": 27.48851309618059,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "overhead": {
+        "diff": 0.39374157956060196,
+        "ci95": 0.2607019549397328,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "retx": {
+        "diff": -7.925,
+        "ci95": 0.3531791738521612,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "latency_s": {
+        "diff": -0.026122774025973745,
+        "ci95": 0.016571659538127153,
+        "n_pairs": 10,
+        "significant": true
+      }
+    },
+    "node_failure|D+-D": {
+      "label": "predictive twin vs reactive",
+      "e2e": {
+        "diff": 0.00625,
+        "ci95": 0.01413848226783812,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "net": {
+        "diff": 0.00625,
+        "ci95": 0.01413848226783812,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "pdr": {
+        "diff": 0.011389951994002001,
+        "ci95": 0.022245134171379733,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "energy_mj": {
+        "diff": 23.44257500000008,
+        "ci95": 45.729494367031045,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "overhead": {
+        "diff": 0.19595620490600477,
+        "ci95": 0.4316394161874648,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "retx": {
+        "diff": -0.78125,
+        "ci95": 0.7741814266560447,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "latency_s": {
+        "diff": -0.02260393571428369,
+        "ci95": 0.0159747587354525,
+        "n_pairs": 10,
+        "significant": true
+      }
+    },
+    "poor_congested|B-A": {
+      "label": "trust-aware routing (fixed rel.)",
+      "e2e": {
+        "diff": 0.03125,
+        "ci95": 0.03799602940435318,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "net": {
+        "diff": 0.03125,
+        "ci95": 0.03799602940435318,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "pdr": {
+        "diff": 0.06723573965389527,
+        "ci95": 0.04064764721968354,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "energy_mj": {
+        "diff": 34.99222499999994,
+        "ci95": 29.3536108289754,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "overhead": {
+        "diff": 0.1979812637011566,
+        "ci95": 0.25605969147928154,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "retx": {
+        "diff": -2.74375,
+        "ci95": 2.4642680141762483,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "latency_s": {
+        "diff": -0.010991144822691456,
+        "ci95": 0.0669110494452908,
+        "n_pairs": 5,
+        "significant": false
+      }
+    },
+    "poor_congested|C-A": {
+      "label": "adaptive reliability (shortest)",
+      "e2e": {
+        "diff": 0.11875,
+        "ci95": 0.049203362815675576,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "net": {
+        "diff": 0.11875,
+        "ci95": 0.049203362815675576,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "pdr": {
+        "diff": -0.021686859929332412,
+        "ci95": 0.016361015334831207,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "energy_mj": {
+        "diff": 854.207049999992,
+        "ci95": 94.21657975458717,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "overhead": {
+        "diff": 8.677189978335765,
+        "ci95": 0.8904035597791826,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "retx": {
+        "diff": 2.125,
+        "ci95": 2.1564983714308394,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "latency_s": {
+        "diff": -0.002835450154898345,
+        "ci95": 0.1626266766043053,
+        "n_pairs": 5,
+        "significant": false
+      }
+    },
+    "poor_congested|D-B": {
+      "label": "adding adaptive reliability to trust routing",
+      "e2e": {
+        "diff": 0.25,
+        "ci95": 0.06990252720304663,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "net": {
+        "diff": 0.25,
+        "ci95": 0.06990252720304663,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "pdr": {
+        "diff": 0.0040799569448732404,
+        "ci95": 0.029584159554140205,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "energy_mj": {
+        "diff": 823.2364249999916,
+        "ci95": 127.10233305903918,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "overhead": {
+        "diff": 8.283088172457042,
+        "ci95": 1.3746647314882185,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "retx": {
+        "diff": 8.43125,
+        "ci95": 4.185163232963601,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "latency_s": {
+        "diff": 0.16124701594094523,
+        "ci95": 0.10195335274396103,
+        "n_pairs": 8,
+        "significant": true
+      }
+    },
+    "poor_congested|D-C": {
+      "label": "adding trust routing to adaptive",
+      "e2e": {
+        "diff": 0.1625,
+        "ci95": 0.07053514215363853,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "net": {
+        "diff": 0.1625,
+        "ci95": 0.07053514215363853,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "pdr": {
+        "diff": 0.09300255652810094,
+        "ci95": 0.053008686447826664,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "energy_mj": {
+        "diff": 4.02159999999958,
+        "ci95": 166.7373337258222,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "overhead": {
+        "diff": -0.19612054217756522,
+        "ci95": 1.536780869576284,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "retx": {
+        "diff": 3.5625,
+        "ci95": 3.584476281770084,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "latency_s": {
+        "diff": 0.129288649655609,
+        "ci95": 0.11930791698751482,
+        "n_pairs": 9,
+        "significant": true
+      }
+    },
+    "poor_congested|D-A": {
+      "label": "joint vs baseline",
+      "e2e": {
+        "diff": 0.28125,
+        "ci95": 0.0706924113391906,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "net": {
+        "diff": 0.28125,
+        "ci95": 0.0706924113391906,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "pdr": {
+        "diff": 0.07131569659876852,
+        "ci95": 0.05350644864561099,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "energy_mj": {
+        "diff": 858.2286499999916,
+        "ci95": 147.44171867910157,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "overhead": {
+        "diff": 8.481069436158199,
+        "ci95": 1.5446135097471207,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "retx": {
+        "diff": 5.6875,
+        "ci95": 4.7976490572178285,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "latency_s": {
+        "diff": 0.2259718721713587,
+        "ci95": 0.13332443071672553,
+        "n_pairs": 5,
+        "significant": true
+      }
+    },
+    "poor_congested|D+-D": {
+      "label": "predictive twin vs reactive",
+      "e2e": {
+        "diff": 0.1,
+        "ci95": 0.09235217944957684,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "net": {
+        "diff": 0.10625,
+        "ci95": 0.09896937587486684,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "pdr": {
+        "diff": 0.026470383267150253,
+        "ci95": 0.026872206998797398,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "energy_mj": {
+        "diff": -171.81734999999975,
+        "ci95": 117.48845647640191,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "overhead": {
+        "diff": -1.7256127298949093,
+        "ci95": 1.1793798139348597,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "retx": {
+        "diff": -8.35,
+        "ci95": 4.682625104736623,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "latency_s": {
+        "diff": -0.09056641752484092,
+        "ci95": 0.09524100087011342,
+        "n_pairs": 10,
+        "significant": false
+      }
+    },
+    "poor_low|B-A": {
+      "label": "trust-aware routing (fixed rel.)",
+      "e2e": {
+        "diff": 0.025,
+        "ci95": 0.03770261938090165,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "net": {
+        "diff": 0.025,
+        "ci95": 0.03770261938090165,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "pdr": {
+        "diff": 0.0570246721236886,
+        "ci95": 0.04593547817142815,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "energy_mj": {
+        "diff": 46.873924999999794,
+        "ci95": 58.49487535287681,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "overhead": {
+        "diff": 0.3277154634476188,
+        "ci95": 0.52590230877137,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "retx": {
+        "diff": -1.5375,
+        "ci95": 1.857141058103491,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "latency_s": {
+        "diff": 0.060115958333332734,
+        "ci95": 0.08123566158819204,
+        "n_pairs": 8,
+        "significant": false
+      }
+    },
+    "poor_low|C-A": {
+      "label": "adaptive reliability (shortest)",
+      "e2e": {
+        "diff": 0.15,
+        "ci95": 0.06392790146736227,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "net": {
+        "diff": 0.15,
+        "ci95": 0.06392790146736227,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "pdr": {
+        "diff": -0.0341205706743799,
+        "ci95": 0.015666082486585797,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "energy_mj": {
+        "diff": 893.1998249999915,
+        "ci95": 79.58893062313737,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "overhead": {
+        "diff": 8.964682828880242,
+        "ci95": 0.8321913559346711,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "retx": {
+        "diff": -0.19375,
+        "ci95": 1.7132213477039644,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "latency_s": {
+        "diff": 0.0569963876543235,
+        "ci95": 0.07110328689322246,
+        "n_pairs": 9,
+        "significant": false
+      }
+    },
+    "poor_low|D-B": {
+      "label": "adding adaptive reliability to trust routing",
+      "e2e": {
+        "diff": 0.24375,
+        "ci95": 0.06126675649396518,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "net": {
+        "diff": 0.25,
+        "ci95": 0.059613075499028334,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "pdr": {
+        "diff": -0.0026032708625739727,
+        "ci95": 0.02270392170174098,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "energy_mj": {
+        "diff": 703.5823499999924,
+        "ci95": 83.70511409977279,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "overhead": {
+        "diff": 7.058637064265113,
+        "ci95": 0.8272145046062094,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "retx": {
+        "diff": 5.475,
+        "ci95": 2.9336508441383162,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "latency_s": {
+        "diff": 0.0937100319223992,
+        "ci95": 0.07619888544069012,
+        "n_pairs": 9,
+        "significant": true
+      }
+    },
+    "poor_low|D-C": {
+      "label": "adding trust routing to adaptive",
+      "e2e": {
+        "diff": 0.11875,
+        "ci95": 0.08548294696454771,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "net": {
+        "diff": 0.125,
+        "ci95": 0.08162856543269088,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "pdr": {
+        "diff": 0.08854197193549454,
+        "ci95": 0.0540104279455176,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "energy_mj": {
+        "diff": -142.74354999999917,
+        "ci95": 145.31337760106803,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "overhead": {
+        "diff": -1.578330301167511,
+        "ci95": 1.4685740005401104,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "retx": {
+        "diff": 4.13125,
+        "ci95": 4.031021552873439,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "latency_s": {
+        "diff": 0.08696904650793494,
+        "ci95": 0.08644154858003847,
+        "n_pairs": 10,
+        "significant": true
+      }
+    },
+    "poor_low|D-A": {
+      "label": "joint vs baseline",
+      "e2e": {
+        "diff": 0.26875,
+        "ci95": 0.0668158604328448,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "net": {
+        "diff": 0.275,
+        "ci95": 0.06392790146736227,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "pdr": {
+        "diff": 0.05442140126111463,
+        "ci95": 0.05223634897062197,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "energy_mj": {
+        "diff": 750.4562749999923,
+        "ci95": 128.796294525741,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "overhead": {
+        "diff": 7.386352527712733,
+        "ci95": 1.2339227333675509,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "retx": {
+        "diff": 3.9375,
+        "ci95": 3.7608835293383733,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "latency_s": {
+        "diff": 0.16905008377425063,
+        "ci95": 0.05661221731461419,
+        "n_pairs": 9,
+        "significant": true
+      }
+    },
+    "poor_low|D+-D": {
+      "label": "predictive twin vs reactive",
+      "e2e": {
+        "diff": 0.10625,
+        "ci95": 0.08176449985730011,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "net": {
+        "diff": 0.1125,
+        "ci95": 0.0754052387618033,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "pdr": {
+        "diff": 0.019240365816807842,
+        "ci95": 0.03510580908402645,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "energy_mj": {
+        "diff": -40.74987500000036,
+        "ci95": 136.3402278146607,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "overhead": {
+        "diff": -0.5314674827437799,
+        "ci95": 1.3642469984576733,
+        "n_pairs": 10,
+        "significant": false
+      },
+      "retx": {
+        "diff": -4.875,
+        "ci95": 2.681594662138808,
+        "n_pairs": 10,
+        "significant": true
+      },
+      "latency_s": {
+        "diff": 0.03978128111111196,
+        "ci95": 0.07462530775485149,
+        "n_pairs": 10,
+        "significant": false
+      }
+    }
+  }
+}

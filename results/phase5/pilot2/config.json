@@ -1,0 +1,88 @@
+{
+ "name": "pilot2",
+ "cells": [
+  "rgg36_sparse",
+  "rgg36_mid",
+  "rgg36_dense",
+  "rgg16_mid"
+ ],
+ "cell_specs": {
+  "rgg36_sparse": {
+   "kind": "rgg",
+   "n": 36,
+   "radius": 0.3,
+   "interval_s": 2.5
+  },
+  "rgg36_mid": {
+   "kind": "rgg",
+   "n": 36,
+   "radius": 0.45,
+   "interval_s": 2.5
+  },
+  "rgg36_dense": {
+   "kind": "rgg",
+   "n": 36,
+   "radius": 0.7,
+   "interval_s": 2.5
+  },
+  "rgg16_mid": {
+   "kind": "rgg",
+   "n": 16,
+   "radius": 0.45,
+   "interval_s": 2.5
+  }
+ },
+ "scenarios": [
+  "good_low",
+  "congested",
+  "poor_congested",
+  "malicious_relay",
+  "competing_flows",
+  "sudden_degradation",
+  "grey_hole",
+  "black_hole",
+  "poor_low",
+  "changing_quality",
+  "node_failure",
+  "poor_mid",
+  "grey_hole_poor",
+  "malicious_congested"
+ ],
+ "seeds": [
+  5003,
+  5004,
+  5005
+ ],
+ "configs": [
+  "D",
+  "U-noUQ-meanTrust"
+ ],
+ "n_runs": 336,
+ "errors": 0,
+ "wall_s": 52.7,
+ "code_sha256": {
+  "modules/rahyx6g/phase5/topo.py": "ef0cce48707d71a737a426861528bd03a19d7bc0114088fad00f5684dd74691e",
+  "experiments/phase5/run_cells.py": "e53654f529f8fbf334a913c15826a805425d57721ec89940de035b2663410a10",
+  "modules/rahyx6g/phase3/runner.py": "f75baf778bb55f7bd3f59e7d428da56dedb6ea828870053d278f957b8f820e2e"
+ },
+ "python": "3.10.11",
+ "argv": [
+  "experiments/phase5/run_cells.py",
+  "--name",
+  "pilot2",
+  "--seeds",
+  "5003:5006",
+  "--cells",
+  "rgg36_sparse",
+  "rgg36_mid",
+  "rgg36_dense",
+  "rgg16_mid",
+  "--scenarios",
+  "all14",
+  "--configs",
+  "D",
+  "U-noUQ-meanTrust",
+  "--procs",
+  "6"
+ ]
+}

@@ -1,0 +1,23 @@
+# Phase 3 reference verification log (2026-12-04)
+Method: each arXiv abstract page was opened (HTTP 200) by a fetch agent and title/authors/date/venue fields were transcribed. Only the abstract page was read, never a full text. Two pages were not readable (Now Publishers: HTTP 403; PMC12873273: reCAPTCHA interstitial) and remain **unverified**.
+
+| Ph.2 # | Verified title / authors / date | Venue field on page | Correction to `docs/RELATED_WORK_PHASE2.md` |
+|---|---|---|---|
+| 1 | Guaranteed Dynamic Scheduling of Ultra-Reliable Low-Latency Traffic via Conformal Prediction; Cohen, Park, Simeone, Popovski, Shamai; arXiv 15 Feb 2023 | IEEE Signal Processing Letters 30:473-477, Apr 2023 (DOI 10.1109/LSP.2023.3264939, as listed on the page) | Venue now verified (Phase 2: "not verified"). |
+| 2 | Adaptive Conformal Inference Under Distribution Shift; Gibbs, Candes; arXiv 1 Jun 2021 | page shows no journal ref (NeurIPS 2021 venue was from a search result, not from this page) | NeurIPS 2021 remains search-result sourced. |
+| 3 | Conformal Inference for Online Prediction with Arbitrary Distribution Shifts; Gibbs, Candes; arXiv 17 Aug 2022 | no journal ref shown | The "JMLR 2024" claim in Phase 2 is **not confirmed** by the page. |
+| 5 | Hierarchical Digital Twin for Efficient 6G Network Orchestration...; Jia, Wang, Shen; 19 Mar 2024 | no journal ref shown | "IEEE TCOM 2025" **not confirmed**; authors now known. Abstract: user association and power allocation in HetNets. No UQ. |
+| 6 | NDT for 6G and Beyond: An End-to-End View...; Tran et al. (15 authors); 2 Jun 2025 | no journal ref shown | "IEEE OJ-COMS 2025" **not confirmed**. Survey. |
+| 7 | A Modular DTaaS Architecture for Predictive Slice Management in 6G Systems; Bilen, Ozdem; 3 Nov 2025 (v3 Jan 2026) | none | Preprint. No UQ in abstract. |
+| 8 | **Actual title:** Towards a Robust Transport Network With Self-adaptive Network Digital Twin; Modesto et al.; 28 Jul 2025 | Comments: published at Elsevier Computer Networks, DOI 10.1016/j.comnet.2025.111967 | Phase 2 gave a descriptive title, not the paper title; venue now verified from the arXiv comment field. Abstract: concept-drift detection + retraining for delay/jitter prediction. |
+| 9 | Risk-Aware Safe Hierarchical Learning for Robust eMBB-URLLC Resource Allocation in O-RAN; Hussain, Gurer, Kalem, Coleri; 18 Nov 2026 | "Submitted to IEEE Trans. Communications" | Preprint under review. Conformal upper bounds on traffic demand (confirmed in abstract). |
+| 10 | PCDT: A Predictive Cognitive Digital Twin Framework...; Sengendo, Kassler, Granelli; 7 Oct 2026 | Accepted at IEEE GLOBECOM 2026 (comment field) | Phase 2 said the forecast layer gives a *distribution*; the abstract does **not** mention uncertainty/UQ. Claim withdrawn. |
+| 18a | Digital Twin Networks for 6G Wireless Systems...; Oikonomidis et al.; 12 Aug 2026 | none | Survey; mentions zero-trust as an open challenge. |
+| 18b | 6G Digital Twin Networks: From Theory to Practice; Lin et al.; 5 Dec 2022 | "submitted for publication" | Overview paper. |
+| 4 | Angelopoulos & Bates, Foundations and Trends in ML 16(4) | Now Publishers page HTTP 403 | **Unverified this session.** |
+| 11 | Cyber-Twin THz study, PMC12873273 | reCAPTCHA | **Unverified**; should be dropped from claims unless opened. |
+Not re-checked in Phase 3: entries 12-17 (MANET trust, NSGA-II, absorption model), Holm 1979, Vovk Mondrian conformal references.
+No abstract mentioned multi-hop routing; none mentioned trust except 18a (zero-trust, as an open challenge). This supports (does not prove) the Phase 2 gap statement for the *combination*; it says nothing about work not searched.
+
+## Additional search (2026-12-04, snippets only, nothing opened) - prior work on multipath + redundancy selection
+Two web searches (multipath routing with FEC/ARQ/duplication; K-shortest-path with adaptive FEC) returned, among others: arXiv 2208.11978 "Joint Scheduling and Coding for Reliable, Latency-bounded Transmission over Parallel Wireless Links"; arXiv 0901.1479 "Exploiting the Path Propagation Time Differences in Multipath Transmission with FEC"; arXiv cs/0607077 and cs/0611086 (capillary multipath routing with FEC, reliable multipath routing for real-time streaming); arXiv 1906.06184 "A Holistic Survey of Wireless Multipath Video Streaming". Titles are as shown in the search results; authors/venues were NOT verified. Consequence: joint multipath selection with FEC/ARQ redundancy is an established research area; **no novelty is claimed for U-noUQ-meanTrust's mechanism**. Whether an identical K-shortest-path x (packet size, FEC group, ARQ rounds, dual) enumeration exists was not established by these searches (the search tool reported none, which is not evidence of absence).

@@ -1,0 +1,64 @@
+{
+ "name": "pilot_dev_stud",
+ "split": "dev",
+ "scenarios": [
+  "poor_low",
+  "changing_quality",
+  "node_failure"
+ ],
+ "seeds": [
+  100,
+  101,
+  102,
+  103,
+  104,
+  105,
+  106,
+  107,
+  108,
+  109
+ ],
+ "configs": [
+  "D",
+  "U-noUQ",
+  "U-full",
+  "U-stud"
+ ],
+ "targets": [
+  0.99
+ ],
+ "phy": false,
+ "extra_kwargs": {},
+ "uq_default": {
+  "alpha": 0.1,
+  "gamma": 0.01,
+  "q": 0.01,
+  "cal_window": 30,
+  "min_cal": 8,
+  "fallback_width": 0.05,
+  "window_s": 2.0,
+  "min_obs": 3
+ },
+ "n_runs": 120,
+ "errors": 0,
+ "wall_s": 31.2,
+ "python": "3.10.11",
+ "argv": [
+  "experiments/phase2/run_experiment.py",
+  "--name",
+  "pilot_dev_stud",
+  "--split",
+  "dev",
+  "--seeds",
+  "10",
+  "--configs",
+  "D",
+  "U-noUQ",
+  "U-full",
+  "U-stud",
+  "--targets",
+  "0.99",
+  "--procs",
+  "4"
+ ]
+}

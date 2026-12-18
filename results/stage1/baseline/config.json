@@ -1,0 +1,68 @@
+{
+  "created": "2026-12-07T09:44:55+0530",
+  "seed": 0,
+  "split": "BOSSBase test 9001-10000 (fixed by legacy scripts/train_robust.py)",
+  "n_images": 1000,
+  "resolution": 64,
+  "resize": "cv2 INTER_LINEAR (legacy)",
+  "configs": [
+    [
+      "best",
+      "api"
+    ],
+    [
+      "robust_w50",
+      "api"
+    ],
+    [
+      "robust_w50",
+      "block2"
+    ],
+    [
+      "robust_w50",
+      "block4"
+    ]
+  ],
+  "payload_message_bytes": {
+    "5B": 5,
+    "20B": 20
+  },
+  "payload_mode": "MODE_PLAIN (no encryption) to isolate the channel",
+  "attacks": [
+    "none",
+    "jpeg90",
+    "jpeg70",
+    "resize50",
+    "median3",
+    "noise0.02",
+    "jpeg90c",
+    "jpeg70c"
+  ],
+  "checkpoint_hashes": {
+    "best_encoder.pth": {
+      "sha256_local": "58921e130ba657fbb43b9881a6b1320e3d2adc686fc9471ba8aeea8b18698225",
+      "sha256_original": "58921e130ba657fbb43b9881a6b1320e3d2adc686fc9471ba8aeea8b18698225",
+      "identical": true
+    },
+    "best_decoder.pth": {
+      "sha256_local": "6d399113163cdf67750ebb6e131fa9fdeb4dff3241d22bb7d80f8ee1007f7f44",
+      "sha256_original": "6d399113163cdf67750ebb6e131fa9fdeb4dff3241d22bb7d80f8ee1007f7f44",
+      "identical": true
+    },
+    "robust_w50_encoder_epoch4.pth": {
+      "sha256_local": "f39b8e01ac8397ec7254460bcb6d1066ad4df3441fe55a51ad0fac69c5cc6105",
+      "sha256_original": "f39b8e01ac8397ec7254460bcb6d1066ad4df3441fe55a51ad0fac69c5cc6105",
+      "identical": true
+    },
+    "robust_w50_decoder_epoch4.pth": {
+      "sha256_local": "6d4a26bb51229cc610d10e57b19e8dbae32af4ddeae8a137c0b40c60b807ba80",
+      "sha256_original": "6d4a26bb51229cc610d10e57b19e8dbae32af4ddeae8a137c0b40c60b807ba80",
+      "identical": true
+    }
+  },
+  "git": {
+    "branch": "stage1/rahyx2-gpu-baseline",
+    "head": "cb155625454b9da6e10040a0b1d8598319866430"
+  },
+  "note": "legacy 'best' was trained with a random 80/20 split of all 10000 images (train.py), so test covers 9001-10000 overlap its training set; robust_w50 trained on 1-8000 only."
+}

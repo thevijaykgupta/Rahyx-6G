@@ -1,0 +1,25 @@
+Decision profile on validation seeds 1000-1029 (mean over scenarios of per-scenario means)
+
+other scenarios (10)
+           delivery  energy_j_per_offered_msg  dual_frac  mean_fec_on  mean_rounds  mean_psize  mean_route_hops  route_changes  tx_copies_per_msg  infeasible_decisions
+config                                                                                                                                                                 
+D             0.984                     0.910      0.066        0.410        3.990     626.720            6.000          0.443             23.274                 0.000
+D-oracle      0.952                     0.770      0.000        0.000        3.017     512.000            6.004          2.080             21.800                 0.000
+U-full        0.998                     1.546      0.821        0.789        4.000     799.147            6.000          0.800             32.857                 2.423
+U-noUQ        0.990                     1.027      0.165        0.686        4.000     696.960            6.000          0.397             23.879                 0.010
+U-noUQ-K1     0.990                     1.026      0.159        0.691        4.000     696.160            6.000          0.377             23.856                 0.077
+
+poor-link scenarios (4)
+           delivery  energy_j_per_offered_msg  dual_frac  mean_fec_on  mean_rounds  mean_psize  mean_route_hops  route_changes  tx_copies_per_msg  infeasible_decisions
+config                                                                                                                                                                 
+D             0.647                     2.001      0.541        0.967          4.0     480.667            6.071         12.408            107.323                11.183
+D-oracle      0.885                     1.432      0.254        0.790          4.0     519.333            6.075          8.275             55.560                 4.408
+U-full        0.662                     2.453      0.852        1.000          4.0     812.533            6.088         13.658             69.977                14.017
+U-noUQ        0.694                     2.207      0.939        0.960          4.0     448.533            6.018         12.358            123.031                10.525
+U-noUQ-K1     0.625                     2.053      0.571        0.972          4.0     513.467            6.027         10.800            102.014                12.125
+
+Paired macro delivery gain U-noUQ - D by group (per-seed mean over the group's scenarios)
+  other scenarios (10): delivery +0.0062 ±0.0048; energy/offered +0.117 ±0.012 J
+  poor-link scenarios (4): delivery +0.0469 ±0.0297; energy/offered +0.206 ±0.033 J
+
+Run-level delivered-message counts: U-noUQ more in 23.1% of runs, fewer in 7.9%, equal in 69.0%

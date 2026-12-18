@@ -1,0 +1,75 @@
+{
+ "name": "e_phy_thz_ris_rerun",
+ "split": "eval",
+ "scenarios": [
+  "thz_ris"
+ ],
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19
+ ],
+ "configs": [
+  "D",
+  "D+",
+  "U-full",
+  "U-noUQ",
+  "U-K1"
+ ],
+ "targets": [
+  0.99
+ ],
+ "phy": true,
+ "extra_kwargs": {},
+ "uq_default": {
+  "alpha": 0.1,
+  "gamma": 0.01,
+  "q": 0.01,
+  "cal_window": 30,
+  "min_cal": 8,
+  "fallback_width": 0.05,
+  "window_s": 2.0,
+  "min_obs": 3
+ },
+ "n_runs": 100,
+ "errors": 0,
+ "wall_s": 93.2,
+ "python": "3.10.11",
+ "argv": [
+  "experiments/phase2/run_experiment.py",
+  "--name",
+  "e_phy_thz_ris_rerun",
+  "--split",
+  "eval",
+  "--seeds",
+  "20",
+  "--phy",
+  "--scenarios",
+  "thz_ris",
+  "--configs",
+  "D",
+  "D+",
+  "U-full",
+  "U-noUQ",
+  "U-K1",
+  "--procs",
+  "2"
+ ]
+}
